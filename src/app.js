@@ -104,8 +104,10 @@ document.onkeydown = e => { if (e.target.matches('input,textarea,select') || e.m
 // 새 답을 받아 왔는지 알려 주는 파일. 느리거나 실패해도 위 기능은 그대로 쓸 수 있다.
 async function status() {
   const el = $('#fresh'), slow = setTimeout(() => { el.textContent = '새 답이 있는지 확인하는 중이에요. 기다리지 않고 바로 써도 돼요.'; }, 1500);
+  const end = AbortSignal.timeout(6000);
   try {
-    const r = await fetch('status.json', { cache: 'no-cache', signal: AbortSignal.timeout(6000) }); if (!r.ok) throw new Error(r.status);
+    const once = async () => { const x = await fetch('status.json', { cache: 'no-cache', signal: end }); if (!x.ok) throw new Error(x.status); return x; };
+    const r = await once().catch(async e => { if (end.aborted) throw e; await new Promise(ok => setTimeout(ok, 1200)); return once(); }); // 잠깐 끊긴 것일 수 있어 한 번 더
     const s = await r.json(); el.textContent = s.ok ? el.dataset.ok : `${s.message} 지금은 ${day(D.week)} 주 답을 보여 드려요.`; el.classList.toggle('warn', !s.ok);
   } catch { el.textContent = `새 답이 있는지 확인하지 못했어요. ${day(D.week)} 주 답을 보여 드려요.`; el.classList.add('warn'); } finally { clearTimeout(slow); }
 }
