@@ -84,13 +84,29 @@ export function extract(api) {
       }
     }
   }
-  const perfumes = [...out.values()].filter(P => P.brand || !LINE.test(P.name)).map(P => {
-    const n = {}; for (const s of P.said) for (const t of s.things) (n[t] ??= new Set()).add(s.model);
-    const m = {}; for (const s of P.said) for (const t of s.miss) m[t] = 1;
-    P.things = Object.entries(n).map(([id, s]) => [id, s.size]).sort((a, b) => b[1] - a[1]);
-    P.miss = Object.keys(m); P.said.sort((a, b) => b.week.localeCompare(a.week) || b.things.length - a.things.length); return P;
+  const byWeek = Object.groupBy(answers, x => x.a.week_start), weekly = Object.fromEntries(Object.entries(byWeek).map(([w, xs]) => [w, { facts: facts(xs), stages: stages(xs) }]));
+  return { ...total([...out.values()].filter(P => P.brand || !LINE.test(P.name)), weekly), questions: api.results.filter(r => r.question.categories.includes(cat)).map(r => ({ slug: r.question.slug, text: r.question.text })) };
+}
+// 같은 AI의 새 버전은 같은 곳으로 센다
+export const seat = model => (/^anthropic/.test(model) ? 'Claude' : /^google/.test(model) ? 'Gemini' : /^openai/.test(model) ? 'ChatGPT' : ({ 'serpapi/google-ai-overview': 'Google AI Overviews', 'serpapi/google-ai-mode': 'Google AI Mode', 'serpapi/naver-ai-mode': 'Naver AI Tab', 'serpapi/naver-ai-overview': 'Naver AI Briefing', 'serpapi/bing-copilot': 'Microsoft Copilot' })[model] ?? model);
+// 향수마다 냄새를 말한 AI 수를 세고, 주마다 센 숫자를 더한다
+function total(list, weekly) {
+  const perfumes = list.map(P => {
+    const said = P.said.map(s => ({ ...s, by: seat(s.model) })).sort((a, b) => b.week.localeCompare(a.week) || b.things.length - a.things.length), n = {};
+    for (const s of said) for (const t of s.things) (n[t] ??= new Set()).add(s.by);
+    return { ...P, said, things: Object.entries(n).map(([id, s]) => [id, s.size]).sort((a, b) => b[1] - a[1]), miss: [...new Set(said.flatMap(s => s.miss))] };
   }).sort((a, b) => b.said.length - a.said.length || b.things.length - a.things.length);
-  return { perfumes, facts: facts(answers), stages: stages(answers), questions: api.results.filter(r => r.question.categories.includes(cat)).map(r => ({ slug: r.question.slug, text: r.question.text })) };
+  const sum = { facts: {}, stages: {} }; for (const { facts: f, stages: g } of Object.values(weekly)) {
+    for (const k in f) sum.facts[k] = (sum.facts[k] ?? 0) + f[k]; for (const k in g) { const t = sum.stages[k] ??= [0, 0]; t[0] += g[k][0]; t[1] += g[k][1]; } }
+  return { perfumes, ...sum, weekly };
+}
+// 새 주의 결과에 지난 주들을 더한다. 같은 AI가 같은 질문에 다시 답했으면 새 답만 남기고, 반년(26주)이 지난 답은 뺀다
+export function merge(now, old, week) {
+  const from = new Date(new Date(week + 'T00:00Z').getTime() - 26 * 7 * 864e5).toISOString().slice(0, 10), by = new Map(now.perfumes.map(p => [p.id, { ...p, said: [...p.said] }]));
+  for (const p of old.perfumes) { const q = by.get(p.id); if (!q) { by.set(p.id, p); continue; } for (const s of p.said) if (!q.said.some(x => seat(x.model) === seat(s.model) && x.q === s.q)) q.said.push(s); }
+  const list = [...by.values()].map(p => ({ ...p, said: p.said.filter(s => s.week > from) })).filter(p => p.said.length);
+  const weekly = Object.fromEntries(Object.entries({ ...old.weekly, ...now.weekly }).filter(([w]) => w > from)), qs = new Map([...(old.questions ?? []), ...now.questions].map(q => [q.slug, q]));
+  return { ...total(list, weekly), questions: [...qs.values()].filter(q => now.questions.some(x => x.slug === q.slug) || list.some(p => p.said.some(s => s.q === q.slug))) };
 }
 // 냄새마다 '시작하는 냄새'로 말한 문장 수와 '남는 냄새'로 말한 문장 수. 병의 층과 맡는 순서를 이 숫자로 정한다.
 export function stages(answers) {

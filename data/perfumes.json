@@ -18,7 +18,8 @@
       "towel",
       "soap"
      ],
-     "miss": []
+     "miss": [],
+     "by": "Claude"
     },
     {
      "model": "serpapi/google-ai-overview",
@@ -33,7 +34,8 @@
      ],
      "miss": [
       "꽃"
-     ]
+     ],
+     "by": "Google AI Overviews"
     },
     {
      "model": "google/gemini-3.5-flash-lite",
@@ -46,7 +48,8 @@
       "towel",
       "soap"
      ],
-     "miss": []
+     "miss": [],
+     "by": "Gemini"
     },
     {
      "model": "serpapi/google-ai-overview",
@@ -61,7 +64,8 @@
      ],
      "miss": [
       "꽃"
-     ]
+     ],
+     "by": "Google AI Overviews"
     },
     {
      "model": "google/gemini-3.5-flash-lite",
@@ -76,7 +80,8 @@
      ],
      "miss": [
       "꽃"
-     ]
+     ],
+     "by": "Gemini"
     },
     {
      "model": "serpapi/google-ai-overview",
@@ -91,7 +96,8 @@
      ],
      "miss": [
       "꽃"
-     ]
+     ],
+     "by": "Google AI Overviews"
     },
     {
      "model": "serpapi/naver-ai-overview",
@@ -104,7 +110,8 @@
       "towel",
       "soap"
      ],
-     "miss": []
+     "miss": [],
+     "by": "Naver AI Briefing"
     },
     {
      "model": "serpapi/naver-ai-overview",
@@ -116,7 +123,8 @@
      "things": [
       "soap"
      ],
-     "miss": []
+     "miss": [],
+     "by": "Naver AI Briefing"
     },
     {
      "model": "serpapi/naver-ai-overview",
@@ -128,7 +136,8 @@
      "things": [
       "soap"
      ],
-     "miss": []
+     "miss": [],
+     "by": "Naver AI Briefing"
     },
     {
      "model": "anthropic/claude-haiku-5.5",
@@ -140,7 +149,8 @@
      "things": [
       "towel"
      ],
-     "miss": []
+     "miss": [],
+     "by": "Claude"
     }
    ],
    "things": [
@@ -176,7 +186,8 @@
      ],
      "miss": [
       "바다"
-     ]
+     ],
+     "by": "Gemini"
     },
     {
      "model": "serpapi/naver-ai-mode",
@@ -191,7 +202,8 @@
      ],
      "miss": [
       "꽃"
-     ]
+     ],
+     "by": "Naver AI Tab"
     },
     {
      "model": "google/gemini-3.5-flash-lite",
@@ -204,7 +216,8 @@
       "towel",
       "soap"
      ],
-     "miss": []
+     "miss": [],
+     "by": "Gemini"
     },
     {
      "model": "openai/gpt-6-luna",
@@ -217,7 +230,8 @@
       "towel",
       "powder"
      ],
-     "miss": []
+     "miss": [],
+     "by": "ChatGPT"
     },
     {
      "model": "google/gemini-3.5-flash-lite",
@@ -231,7 +245,8 @@
      ],
      "miss": [
       "꽃"
-     ]
+     ],
+     "by": "Gemini"
     },
     {
      "model": "serpapi/google-ai-overview",
@@ -245,7 +260,8 @@
      ],
      "miss": [
       "꽃"
-     ]
+     ],
+     "by": "Google AI Overviews"
     },
     {
      "model": "google/gemini-3.6-flash",
@@ -258,7 +274,8 @@
       "towel",
       "soap"
      ],
-     "miss": []
+     "miss": [],
+     "by": "Gemini"
     },
     {
      "model": "serpapi/google-ai-overview",
@@ -272,7 +289,8 @@
      ],
      "miss": [
       "꽃"
-     ]
+     ],
+     "by": "Google AI Overviews"
     },
     {
      "model": "openai/gpt-5.6-luna",
@@ -285,17 +303,18 @@
       "towel",
       "soap"
      ],
-     "miss": []
+     "miss": [],
+     "by": "ChatGPT"
     }
    ],
    "things": [
     [
      "towel",
-     6
+     4
     ],
     [
      "soap",
-     4
+     3
     ],
     [
      "powder",
@@ -326,7 +345,8 @@
      ],
      "miss": [
       "꽃"
-     ]
+     ],
+     "by": "Naver AI Tab"
     },
     {
      "model": "openai/gpt-6-luna",
@@ -341,7 +361,8 @@
      "miss": [
       "바다",
       "허브"
-     ]
+     ],
+     "by": "ChatGPT"
     },
     {
      "model": "google/gemini-3.5-flash-lite",
@@ -355,7 +376,8 @@
      ],
      "miss": [
       "바다"
-     ]
+     ],
+     "by": "Gemini"
     },
     {
      "model": "openai/gpt-6-luna",
@@ -370,7 +392,8 @@
      "miss": [
       "바다",
       "허브"
-     ]
+     ],
+     "by": "ChatGPT"
     },
     {
      "model": "google/gemini-3.5-flash-lite",
@@ -385,7 +408,8 @@
      "miss": [
       "바다",
       "허브"
-     ]
+     ],
+     "by": "Gemini"
     },
     {
      "model": "serpapi/google-ai-overview",
@@ -399,7 +423,8 @@
      ],
      "miss": [
       "바다"
-     ]
+     ],
+     "by": "Google AI Overviews"
     },
     {
      "model": "serpapi/naver-ai-overview",
@@ -413,7 +438,8 @@
      ],
      "miss": [
       "바다"
-     ]
+     ],
+     "by": "Naver AI Briefing"
     },
     {
      "model": "google/gemini-3.6-flash",
@@ -427,13 +453,14 @@
      ],
      "miss": [
       "바다"
-     ]
+     ],
+     "by": "Gemini"
     }
    ],
    "things": [
     [
      "pencil",
-     6
+     5
     ],
     [
      "peel",
@@ -441,9 +468,9 @@
     ]
    ],
    "miss": [
+    "꽃",
     "바다",
-    "허브",
-    "꽃"
+    "허브"
    ]
   },
   {
@@ -465,7 +492,8 @@
       "pepper",
       "wallet"
      ],
-     "miss": []
+     "miss": [],
+     "by": "Gemini"
     },
     {
      "model": "serpapi/google-ai-overview",
@@ -479,7 +507,8 @@
       "pepper",
       "wallet"
      ],
-     "miss": []
+     "miss": [],
+     "by": "Google AI Overviews"
     },
     {
      "model": "google/gemini-3.5-flash-lite",
@@ -492,7 +521,8 @@
       "incense",
       "wallet"
      ],
-     "miss": []
+     "miss": [],
+     "by": "Gemini"
     },
     {
      "model": "serpapi/google-ai-overview",
@@ -505,7 +535,8 @@
       "incense",
       "wallet"
      ],
-     "miss": []
+     "miss": [],
+     "by": "Google AI Overviews"
     },
     {
      "model": "serpapi/naver-ai-overview",
@@ -518,7 +549,8 @@
       "pencil",
       "incense"
      ],
-     "miss": []
+     "miss": [],
+     "by": "Naver AI Briefing"
     },
     {
      "model": "anthropic/claude-haiku-5.5",
@@ -530,7 +562,8 @@
      "things": [
       "pencil"
      ],
-     "miss": []
+     "miss": [],
+     "by": "Claude"
     }
    ],
    "things": [
@@ -543,11 +576,11 @@
      3
     ],
     [
-     "wallet",
+     "pepper",
      2
     ],
     [
-     "pepper",
+     "wallet",
      2
     ]
    ],
@@ -572,7 +605,8 @@
       "incense",
       "mint"
      ],
-     "miss": []
+     "miss": [],
+     "by": "Claude"
     },
     {
      "model": "google/gemini-3.5-flash-lite",
@@ -587,7 +621,8 @@
      ],
      "miss": [
       "앰버"
-     ]
+     ],
+     "by": "Gemini"
     },
     {
      "model": "openai/gpt-6-luna",
@@ -600,7 +635,8 @@
       "pencil",
       "peel"
      ],
-     "miss": []
+     "miss": [],
+     "by": "ChatGPT"
     },
     {
      "model": "serpapi/google-ai-overview",
@@ -615,7 +651,8 @@
      ],
      "miss": [
       "앰버"
-     ]
+     ],
+     "by": "Google AI Overviews"
     },
     {
      "model": "google/gemini-3.5-flash-lite",
@@ -627,7 +664,8 @@
      "things": [
       "pencil"
      ],
-     "miss": []
+     "miss": [],
+     "by": "Gemini"
     },
     {
      "model": "serpapi/naver-ai-overview",
@@ -639,7 +677,8 @@
      "things": [
       "pencil"
      ],
-     "miss": []
+     "miss": [],
+     "by": "Naver AI Briefing"
     }
    ],
    "things": [
@@ -682,7 +721,8 @@
       "towel",
       "soap"
      ],
-     "miss": []
+     "miss": [],
+     "by": "Google AI Overviews"
     },
     {
      "model": "anthropic/claude-haiku-5.5",
@@ -695,7 +735,8 @@
       "towel",
       "soap"
      ],
-     "miss": []
+     "miss": [],
+     "by": "Claude"
     },
     {
      "model": "google/gemini-3.5-flash-lite",
@@ -708,7 +749,8 @@
       "towel",
       "soap"
      ],
-     "miss": []
+     "miss": [],
+     "by": "Gemini"
     },
     {
      "model": "serpapi/google-ai-overview",
@@ -720,7 +762,8 @@
      "things": [
       "towel"
      ],
-     "miss": []
+     "miss": [],
+     "by": "Google AI Overviews"
     },
     {
      "model": "openai/gpt-6-luna",
@@ -732,7 +775,8 @@
      "things": [
       "towel"
      ],
-     "miss": []
+     "miss": [],
+     "by": "ChatGPT"
     }
    ],
    "things": [
@@ -768,7 +812,8 @@
       "pencil",
       "towel"
      ],
-     "miss": []
+     "miss": [],
+     "by": "Claude"
     },
     {
      "model": "serpapi/naver-ai-mode",
@@ -780,7 +825,8 @@
      "things": [
       "pencil"
      ],
-     "miss": []
+     "miss": [],
+     "by": "Naver AI Tab"
     },
     {
      "model": "serpapi/google-ai-mode",
@@ -793,7 +839,8 @@
       "pencil",
       "towel"
      ],
-     "miss": []
+     "miss": [],
+     "by": "Google AI Mode"
     },
     {
      "model": "google/gemini-3.6-flash",
@@ -805,7 +852,8 @@
      "things": [
       "pencil"
      ],
-     "miss": []
+     "miss": [],
+     "by": "Gemini"
     },
     {
      "model": "google/gemini-3.7-flash",
@@ -818,13 +866,14 @@
       "pencil",
       "towel"
      ],
-     "miss": []
+     "miss": [],
+     "by": "Gemini"
     }
    ],
    "things": [
     [
      "pencil",
-     5
+     4
     ],
     [
      "towel",
@@ -851,7 +900,8 @@
       "vanilla",
       "chestnut"
      ],
-     "miss": []
+     "miss": [],
+     "by": "Claude"
     },
     {
      "model": "openai/gpt-6-luna",
@@ -865,7 +915,8 @@
       "vanilla",
       "chestnut"
      ],
-     "miss": []
+     "miss": [],
+     "by": "ChatGPT"
     },
     {
      "model": "serpapi/naver-ai-overview",
@@ -878,7 +929,8 @@
       "vanilla",
       "chestnut"
      ],
-     "miss": []
+     "miss": [],
+     "by": "Naver AI Briefing"
     },
     {
      "model": "serpapi/google-ai-overview",
@@ -890,7 +942,8 @@
      "things": [
       "chestnut"
      ],
-     "miss": []
+     "miss": [],
+     "by": "Google AI Overviews"
     }
    ],
    "things": [
@@ -927,7 +980,8 @@
      ],
      "miss": [
       "허브"
-     ]
+     ],
+     "by": "Claude"
     },
     {
      "model": "openai/gpt-6-luna",
@@ -941,7 +995,8 @@
      ],
      "miss": [
       "허브"
-     ]
+     ],
+     "by": "ChatGPT"
     },
     {
      "model": "serpapi/google-ai-overview",
@@ -956,7 +1011,8 @@
      ],
      "miss": [
       "허브"
-     ]
+     ],
+     "by": "Google AI Overviews"
     },
     {
      "model": "serpapi/naver-ai-overview",
@@ -970,7 +1026,8 @@
      ],
      "miss": [
       "허브"
-     ]
+     ],
+     "by": "Naver AI Briefing"
     }
    ],
    "things": [
@@ -1005,7 +1062,8 @@
      ],
      "miss": [
       "담배 잎"
-     ]
+     ],
+     "by": "Claude"
     },
     {
      "model": "google/gemini-3.5-flash-lite",
@@ -1019,7 +1077,8 @@
      ],
      "miss": [
       "담배 잎"
-     ]
+     ],
+     "by": "Gemini"
     },
     {
      "model": "openai/gpt-6-luna",
@@ -1033,7 +1092,8 @@
      ],
      "miss": [
       "담배 잎"
-     ]
+     ],
+     "by": "ChatGPT"
     },
     {
      "model": "serpapi/naver-ai-overview",
@@ -1047,7 +1107,8 @@
      ],
      "miss": [
       "담배 잎"
-     ]
+     ],
+     "by": "Naver AI Briefing"
     }
    ],
    "things": [
@@ -1080,7 +1141,8 @@
      "miss": [
       "바다",
       "허브"
-     ]
+     ],
+     "by": "Google AI Overviews"
     },
     {
      "model": "google/gemini-3.6-flash",
@@ -1095,7 +1157,8 @@
      ],
      "miss": [
       "바다"
-     ]
+     ],
+     "by": "Gemini"
     },
     {
      "model": "serpapi/google-ai-overview",
@@ -1109,7 +1172,8 @@
      ],
      "miss": [
       "바다"
-     ]
+     ],
+     "by": "Google AI Overviews"
     }
    ],
    "things": [
@@ -1151,7 +1215,8 @@
      ],
      "miss": [
       "라벤더"
-     ]
+     ],
+     "by": "ChatGPT"
     },
     {
      "model": "google/gemini-3.5-flash-lite",
@@ -1166,7 +1231,8 @@
      ],
      "miss": [
       "라벤더"
-     ]
+     ],
+     "by": "Gemini"
     },
     {
      "model": "serpapi/google-ai-overview",
@@ -1178,7 +1244,8 @@
      "things": [
       "pencil"
      ],
-     "miss": []
+     "miss": [],
+     "by": "Google AI Overviews"
     }
    ],
    "things": [
@@ -1216,7 +1283,8 @@
       "pencil",
       "peel"
      ],
-     "miss": []
+     "miss": [],
+     "by": "Gemini"
     },
     {
      "model": "serpapi/naver-ai-mode",
@@ -1230,7 +1298,8 @@
      ],
      "miss": [
       "꽃"
-     ]
+     ],
+     "by": "Naver AI Tab"
     },
     {
      "model": "anthropic/claude-sonnet-5",
@@ -1245,7 +1314,8 @@
      ],
      "miss": [
       "담배 잎"
-     ]
+     ],
+     "by": "Claude"
     }
    ],
    "things": [
@@ -1286,7 +1356,8 @@
      "miss": [
       "술",
       "담배 잎"
-     ]
+     ],
+     "by": "Gemini"
     },
     {
      "model": "google/gemini-3.6-flash",
@@ -1302,7 +1373,8 @@
      "miss": [
       "술",
       "담배 잎"
-     ]
+     ],
+     "by": "Gemini"
     },
     {
      "model": "openai/gpt-5.6-luna",
@@ -1317,13 +1389,14 @@
      "miss": [
       "술",
       "담배 잎"
-     ]
+     ],
+     "by": "ChatGPT"
     }
    ],
    "things": [
     [
      "pencil",
-     3
+     2
     ],
     [
      "vanilla",
@@ -1354,7 +1427,8 @@
      ],
      "miss": [
       "꽃"
-     ]
+     ],
+     "by": "Google AI Overviews"
     },
     {
      "model": "google/gemini-3.5-flash-lite",
@@ -1368,7 +1442,8 @@
      ],
      "miss": [
       "꽃"
-     ]
+     ],
+     "by": "Gemini"
     },
     {
      "model": "google/gemini-3.6-flash",
@@ -1381,13 +1456,14 @@
       "soap",
       "powder"
      ],
-     "miss": []
+     "miss": [],
+     "by": "Gemini"
     }
    ],
    "things": [
     [
      "soap",
-     3
+     2
     ],
     [
      "powder",
@@ -1416,7 +1492,8 @@
      ],
      "miss": [
       "허브"
-     ]
+     ],
+     "by": "Claude"
     },
     {
      "model": "google/gemini-3.5-flash-lite",
@@ -1430,7 +1507,8 @@
      ],
      "miss": [
       "허브"
-     ]
+     ],
+     "by": "Gemini"
     },
     {
      "model": "openai/gpt-6-luna",
@@ -1442,7 +1520,8 @@
      "things": [
       "peel"
      ],
-     "miss": []
+     "miss": [],
+     "by": "ChatGPT"
     }
    ],
    "things": [
@@ -1474,7 +1553,8 @@
       "towel",
       "apple"
      ],
-     "miss": []
+     "miss": [],
+     "by": "Claude"
     },
     {
      "model": "serpapi/naver-ai-mode",
@@ -1490,7 +1570,8 @@
      ],
      "miss": [
       "꽃"
-     ]
+     ],
+     "by": "Naver AI Tab"
     }
    ],
    "things": [
@@ -1536,7 +1617,8 @@
      ],
      "miss": [
       "라벤더"
-     ]
+     ],
+     "by": "Gemini"
     },
     {
      "model": "google/gemini-3.5-flash-lite",
@@ -1549,24 +1631,25 @@
       "vanilla",
       "apple"
      ],
-     "miss": []
+     "miss": [],
+     "by": "Gemini"
     }
    ],
    "things": [
-    [
-     "vanilla",
-     1
-    ],
-    [
-     "apple",
-     1
-    ],
     [
      "pencil",
      1
     ],
     [
+     "vanilla",
+     1
+    ],
+    [
      "pepper",
+     1
+    ],
+    [
+     "apple",
      1
     ]
    ],
@@ -1594,7 +1677,8 @@
      ],
      "miss": [
       "꽃"
-     ]
+     ],
+     "by": "ChatGPT"
     },
     {
      "model": "serpapi/naver-ai-overview",
@@ -1608,7 +1692,8 @@
      ],
      "miss": [
       "꽃"
-     ]
+     ],
+     "by": "Naver AI Briefing"
     }
    ],
    "things": [
@@ -1651,7 +1736,8 @@
       "earlgrey",
       "pepper"
      ],
-     "miss": []
+     "miss": [],
+     "by": "Gemini"
     },
     {
      "model": "serpapi/google-ai-overview",
@@ -1665,7 +1751,8 @@
       "earlgrey",
       "pepper"
      ],
-     "miss": []
+     "miss": [],
+     "by": "Google AI Overviews"
     }
    ],
    "things": [
@@ -1703,7 +1790,8 @@
      ],
      "miss": [
       "라벤더"
-     ]
+     ],
+     "by": "Gemini"
     },
     {
      "model": "serpapi/naver-ai-mode",
@@ -1716,7 +1804,8 @@
       "pencil",
       "peel"
      ],
-     "miss": []
+     "miss": [],
+     "by": "Naver AI Tab"
     }
    ],
    "things": [
@@ -1755,7 +1844,8 @@
       "earlgrey",
       "wallet"
      ],
-     "miss": []
+     "miss": [],
+     "by": "ChatGPT"
     },
     {
      "model": "anthropic/claude-sonnet-5",
@@ -1769,7 +1859,8 @@
      ],
      "miss": [
       "앰버"
-     ]
+     ],
+     "by": "Claude"
     }
    ],
    "things": [
@@ -1810,7 +1901,8 @@
      ],
      "miss": [
       "과일"
-     ]
+     ],
+     "by": "Google AI Overviews"
     },
     {
      "model": "serpapi/naver-ai-overview",
@@ -1824,7 +1916,8 @@
      ],
      "miss": [
       "과일"
-     ]
+     ],
+     "by": "Naver AI Briefing"
     }
    ],
    "things": [
@@ -1863,7 +1956,8 @@
       "incense",
       "pepper"
      ],
-     "miss": []
+     "miss": [],
+     "by": "Gemini"
     },
     {
      "model": "google/gemini-3.7-flash",
@@ -1876,17 +1970,18 @@
       "pencil",
       "incense"
      ],
-     "miss": []
+     "miss": [],
+     "by": "Gemini"
     }
    ],
    "things": [
     [
      "pencil",
-     2
+     1
     ],
     [
      "incense",
-     2
+     1
     ],
     [
      "pepper",
@@ -1914,7 +2009,8 @@
      "miss": [
       "꽃",
       "라벤더"
-     ]
+     ],
+     "by": "Claude"
     },
     {
      "model": "serpapi/naver-ai-mode",
@@ -1926,7 +2022,8 @@
      "things": [
       "towel"
      ],
-     "miss": []
+     "miss": [],
+     "by": "Naver AI Tab"
     }
    ],
    "things": [
@@ -1962,7 +2059,8 @@
      ],
      "miss": [
       "꽃"
-     ]
+     ],
+     "by": "Gemini"
     },
     {
      "model": "serpapi/google-ai-overview",
@@ -1976,7 +2074,8 @@
      ],
      "miss": [
       "꽃"
-     ]
+     ],
+     "by": "Google AI Overviews"
     }
    ],
    "things": [
@@ -2013,7 +2112,8 @@
      "miss": [
       "꽃",
       "과일"
-     ]
+     ],
+     "by": "Gemini"
     },
     {
      "model": "serpapi/naver-ai-overview",
@@ -2027,7 +2127,8 @@
      ],
      "miss": [
       "꽃"
-     ]
+     ],
+     "by": "Naver AI Briefing"
     }
    ],
    "things": [
@@ -2062,7 +2163,8 @@
       "towel",
       "soap"
      ],
-     "miss": []
+     "miss": [],
+     "by": "Gemini"
     },
     {
      "model": "anthropic/claude-sonnet-5",
@@ -2074,7 +2176,8 @@
      "things": [
       "soap"
      ],
-     "miss": []
+     "miss": [],
+     "by": "Claude"
     }
    ],
    "things": [
@@ -2106,7 +2209,8 @@
       "towel",
       "vanilla"
      ],
-     "miss": []
+     "miss": [],
+     "by": "Claude"
     },
     {
      "model": "openai/gpt-5.6-luna",
@@ -2119,7 +2223,8 @@
       "towel",
       "vanilla"
      ],
-     "miss": []
+     "miss": [],
+     "by": "ChatGPT"
     }
    ],
    "things": [
@@ -2152,7 +2257,8 @@
      ],
      "miss": [
       "무화과"
-     ]
+     ],
+     "by": "Gemini"
     },
     {
      "model": "google/gemini-3.6-flash",
@@ -2166,13 +2272,14 @@
      ],
      "miss": [
       "무화과"
-     ]
+     ],
+     "by": "Gemini"
     }
    ],
    "things": [
     [
      "peel",
-     2
+     1
     ]
    ],
    "miss": [
@@ -2197,7 +2304,8 @@
      ],
      "miss": [
       "라벤더"
-     ]
+     ],
+     "by": "ChatGPT"
     },
     {
      "model": "openai/gpt-6-luna",
@@ -2212,7 +2320,8 @@
      "miss": [
       "꽃",
       "앰버"
-     ]
+     ],
+     "by": "ChatGPT"
     }
    ],
    "things": [
@@ -2245,7 +2354,8 @@
      ],
      "miss": [
       "꽃"
-     ]
+     ],
+     "by": "Gemini"
     },
     {
      "model": "openai/gpt-5.6-luna",
@@ -2259,7 +2369,8 @@
      ],
      "miss": [
       "꽃"
-     ]
+     ],
+     "by": "ChatGPT"
     }
    ],
    "things": [
@@ -2288,7 +2399,8 @@
      "things": [
       "soap"
      ],
-     "miss": []
+     "miss": [],
+     "by": "Naver AI Tab"
     },
     {
      "model": "serpapi/naver-ai-overview",
@@ -2300,7 +2412,8 @@
      "things": [
       "soap"
      ],
-     "miss": []
+     "miss": [],
+     "by": "Naver AI Briefing"
     }
    ],
    "things": [
@@ -2331,7 +2444,8 @@
       "incense",
       "pepper"
      ],
-     "miss": []
+     "miss": [],
+     "by": "Naver AI Tab"
     }
    ],
    "things": [
@@ -2377,7 +2491,8 @@
       "incense",
       "wallet"
      ],
-     "miss": []
+     "miss": [],
+     "by": "Naver AI Tab"
     }
    ],
    "things": [
@@ -2421,7 +2536,8 @@
      ],
      "miss": [
       "꽃"
-     ]
+     ],
+     "by": "Gemini"
     }
    ],
    "things": [
@@ -2467,7 +2583,8 @@
      ],
      "miss": [
       "꽃"
-     ]
+     ],
+     "by": "Gemini"
     }
    ],
    "things": [
@@ -2513,7 +2630,8 @@
      ],
      "miss": [
       "꽃"
-     ]
+     ],
+     "by": "Naver AI Tab"
     }
    ],
    "things": [
@@ -2559,7 +2677,8 @@
      "miss": [
       "꽃",
       "앰버"
-     ]
+     ],
+     "by": "Claude"
     }
    ],
    "things": [
@@ -2601,7 +2720,8 @@
      ],
      "miss": [
       "꽃"
-     ]
+     ],
+     "by": "Naver AI Tab"
     }
    ],
    "things": [
@@ -2640,7 +2760,8 @@
       "towel",
       "soap"
      ],
-     "miss": []
+     "miss": [],
+     "by": "Google AI Overviews"
     }
    ],
    "things": [
@@ -2679,7 +2800,8 @@
      ],
      "miss": [
       "꽃"
-     ]
+     ],
+     "by": "Naver AI Tab"
     }
    ],
    "things": [
@@ -2721,7 +2843,8 @@
      "miss": [
       "꽃",
       "과일"
-     ]
+     ],
+     "by": "Gemini"
     }
    ],
    "things": [
@@ -2761,7 +2884,8 @@
       "vanilla",
       "pepper"
      ],
-     "miss": []
+     "miss": [],
+     "by": "Gemini"
     }
    ],
    "things": [
@@ -2800,7 +2924,8 @@
      ],
      "miss": [
       "꽃"
-     ]
+     ],
+     "by": "Naver AI Tab"
     }
    ],
    "things": [
@@ -2841,7 +2966,8 @@
      ],
      "miss": [
       "꽃"
-     ]
+     ],
+     "by": "Naver AI Tab"
     }
    ],
    "things": [
@@ -2881,7 +3007,8 @@
      ],
      "miss": [
       "바다"
-     ]
+     ],
+     "by": "Claude"
     }
    ],
    "things": [
@@ -2917,7 +3044,8 @@
      ],
      "miss": [
       "꽃"
-     ]
+     ],
+     "by": "Gemini"
     }
    ],
    "things": [
@@ -2951,7 +3079,8 @@
       "peel",
       "towel"
      ],
-     "miss": []
+     "miss": [],
+     "by": "ChatGPT"
     }
    ],
    "things": [
@@ -2985,7 +3114,8 @@
      ],
      "miss": [
       "꽃"
-     ]
+     ],
+     "by": "ChatGPT"
     }
    ],
    "things": [
@@ -3019,7 +3149,8 @@
       "peel",
       "earlgrey"
      ],
-     "miss": []
+     "miss": [],
+     "by": "Naver AI Tab"
     }
    ],
    "things": [
@@ -3051,7 +3182,8 @@
       "peel",
       "earlgrey"
      ],
-     "miss": []
+     "miss": [],
+     "by": "Naver AI Briefing"
     }
    ],
    "things": [
@@ -3083,7 +3215,8 @@
       "peel",
       "earlgrey"
      ],
-     "miss": []
+     "miss": [],
+     "by": "Naver AI Briefing"
     }
    ],
    "things": [
@@ -3115,7 +3248,8 @@
       "pencil",
       "powder"
      ],
-     "miss": []
+     "miss": [],
+     "by": "Claude"
     }
    ],
    "things": [
@@ -3147,7 +3281,8 @@
       "pencil",
       "peel"
      ],
-     "miss": []
+     "miss": [],
+     "by": "ChatGPT"
     }
    ],
    "things": [
@@ -3179,7 +3314,8 @@
       "pencil",
       "towel"
      ],
-     "miss": []
+     "miss": [],
+     "by": "Naver AI Tab"
     }
    ],
    "things": [
@@ -3214,7 +3350,8 @@
      "miss": [
       "앰버",
       "라벤더"
-     ]
+     ],
+     "by": "Claude"
     }
    ],
    "things": [
@@ -3251,7 +3388,8 @@
      ],
      "miss": [
       "꽃"
-     ]
+     ],
+     "by": "Naver AI Tab"
     }
    ],
    "things": [
@@ -3285,7 +3423,8 @@
       "towel",
       "powder"
      ],
-     "miss": []
+     "miss": [],
+     "by": "Gemini"
     }
    ],
    "things": [
@@ -3319,7 +3458,8 @@
      ],
      "miss": [
       "꽃"
-     ]
+     ],
+     "by": "Gemini"
     }
    ],
    "things": [
@@ -3353,7 +3493,8 @@
       "pencil",
       "vanilla"
      ],
-     "miss": []
+     "miss": [],
+     "by": "Gemini"
     }
    ],
    "things": [
@@ -3385,7 +3526,8 @@
       "pencil",
       "towel"
      ],
-     "miss": []
+     "miss": [],
+     "by": "Google AI Overviews"
     }
    ],
    "things": [
@@ -3419,7 +3561,8 @@
      ],
      "miss": [
       "꽃"
-     ]
+     ],
+     "by": "Naver AI Tab"
     }
    ],
    "things": [
@@ -3455,7 +3598,8 @@
      ],
      "miss": [
       "앰버"
-     ]
+     ],
+     "by": "Naver AI Briefing"
     }
    ],
    "things": [
@@ -3489,7 +3633,8 @@
       "peel",
       "earlgrey"
      ],
-     "miss": []
+     "miss": [],
+     "by": "ChatGPT"
     }
    ],
    "things": [
@@ -3521,7 +3666,8 @@
       "peel",
       "towel"
      ],
-     "miss": []
+     "miss": [],
+     "by": "Claude"
     }
    ],
    "things": [
@@ -3556,7 +3702,8 @@
      "miss": [
       "꽃",
       "바다"
-     ]
+     ],
+     "by": "Gemini"
     }
    ],
    "things": [
@@ -3593,7 +3740,8 @@
      ],
      "miss": [
       "술"
-     ]
+     ],
+     "by": "Gemini"
     }
    ],
    "things": [
@@ -3629,7 +3777,8 @@
      ],
      "miss": [
       "꽃"
-     ]
+     ],
+     "by": "ChatGPT"
     }
    ],
    "things": [
@@ -3666,7 +3815,8 @@
      "miss": [
       "꽃",
       "과일"
-     ]
+     ],
+     "by": "ChatGPT"
     }
    ],
    "things": [
@@ -3704,7 +3854,8 @@
      "miss": [
       "꽃",
       "앰버"
-     ]
+     ],
+     "by": "Naver AI Tab"
     }
    ],
    "things": [
@@ -3739,7 +3890,8 @@
       "vanilla",
       "pepper"
      ],
-     "miss": []
+     "miss": [],
+     "by": "Naver AI Briefing"
     }
    ],
    "things": [
@@ -3771,7 +3923,8 @@
       "peel",
       "towel"
      ],
-     "miss": []
+     "miss": [],
+     "by": "Naver AI Tab"
     }
    ],
    "things": [
@@ -3803,7 +3956,8 @@
       "peel",
       "earlgrey"
      ],
-     "miss": []
+     "miss": [],
+     "by": "Naver AI Briefing"
     }
    ],
    "things": [
@@ -3835,7 +3989,8 @@
       "soap",
       "powder"
      ],
-     "miss": []
+     "miss": [],
+     "by": "Claude"
     }
    ],
    "things": [
@@ -3867,7 +4022,8 @@
       "pencil",
       "towel"
      ],
-     "miss": []
+     "miss": [],
+     "by": "Naver AI Tab"
     }
    ],
    "things": [
@@ -3899,7 +4055,8 @@
       "towel",
       "powder"
      ],
-     "miss": []
+     "miss": [],
+     "by": "Naver AI Tab"
     }
    ],
    "things": [
@@ -3931,7 +4088,8 @@
       "towel",
       "powder"
      ],
-     "miss": []
+     "miss": [],
+     "by": "Naver AI Briefing"
     }
    ],
    "things": [
@@ -3963,7 +4121,8 @@
       "pencil",
       "towel"
      ],
-     "miss": []
+     "miss": [],
+     "by": "Claude"
     }
    ],
    "things": [
@@ -3997,7 +4156,8 @@
      ],
      "miss": [
       "앰버"
-     ]
+     ],
+     "by": "Gemini"
     }
    ],
    "things": [
@@ -4033,7 +4193,8 @@
      ],
      "miss": [
       "허브"
-     ]
+     ],
+     "by": "Google AI Mode"
     }
    ],
    "things": [
@@ -4067,7 +4228,8 @@
       "vanilla",
       "pepper"
      ],
-     "miss": []
+     "miss": [],
+     "by": "Google AI Mode"
     }
    ],
    "things": [
@@ -4099,7 +4261,8 @@
       "towel",
       "incense"
      ],
-     "miss": []
+     "miss": [],
+     "by": "Google AI Mode"
     }
    ],
    "things": [
@@ -4131,7 +4294,8 @@
       "pencil",
       "peel"
      ],
-     "miss": []
+     "miss": [],
+     "by": "Naver AI Tab"
     }
    ],
    "things": [
@@ -4164,7 +4328,8 @@
      ],
      "miss": [
       "꽃"
-     ]
+     ],
+     "by": "Claude"
     }
    ],
    "things": [
@@ -4195,7 +4360,8 @@
      ],
      "miss": [
       "꽃"
-     ]
+     ],
+     "by": "Gemini"
     }
    ],
    "things": [
@@ -4226,7 +4392,8 @@
      ],
      "miss": [
       "허브"
-     ]
+     ],
+     "by": "Gemini"
     }
    ],
    "things": [
@@ -4257,7 +4424,8 @@
      ],
      "miss": [
       "꽃"
-     ]
+     ],
+     "by": "Gemini"
     }
    ],
    "things": [
@@ -4289,7 +4457,8 @@
      "miss": [
       "꽃",
       "앰버"
-     ]
+     ],
+     "by": "Claude"
     }
    ],
    "things": [
@@ -4322,7 +4491,8 @@
      "miss": [
       "꽃",
       "과일"
-     ]
+     ],
+     "by": "Naver AI Tab"
     }
    ],
    "things": [
@@ -4354,7 +4524,8 @@
      ],
      "miss": [
       "꽃"
-     ]
+     ],
+     "by": "Naver AI Tab"
     }
    ],
    "things": [
@@ -4386,7 +4557,8 @@
      "miss": [
       "꽃",
       "과일"
-     ]
+     ],
+     "by": "Naver AI Briefing"
     }
    ],
    "things": [
@@ -4418,7 +4590,8 @@
      ],
      "miss": [
       "앰버"
-     ]
+     ],
+     "by": "Gemini"
     }
    ],
    "things": [
@@ -4450,7 +4623,8 @@
      "miss": [
       "꽃",
       "앰버"
-     ]
+     ],
+     "by": "ChatGPT"
     }
    ],
    "things": [
@@ -4482,7 +4656,8 @@
      ],
      "miss": [
       "라벤더"
-     ]
+     ],
+     "by": "Google AI Overviews"
     }
    ],
    "things": [
@@ -4515,7 +4690,8 @@
       "꽃",
       "무화과",
       "허브"
-     ]
+     ],
+     "by": "Naver AI Tab"
     }
    ],
    "things": [
@@ -4548,7 +4724,8 @@
      ],
      "miss": [
       "꽃"
-     ]
+     ],
+     "by": "Naver AI Tab"
     }
    ],
    "things": [
@@ -4580,7 +4757,8 @@
      "miss": [
       "꽃",
       "과일"
-     ]
+     ],
+     "by": "Claude"
     }
    ],
    "things": [
@@ -4612,7 +4790,8 @@
      ],
      "miss": [
       "앰버"
-     ]
+     ],
+     "by": "Claude"
     }
    ],
    "things": [
@@ -4641,7 +4820,8 @@
      "things": [
       "vanilla"
      ],
-     "miss": []
+     "miss": [],
+     "by": "ChatGPT"
     }
    ],
    "things": [
@@ -4668,7 +4848,8 @@
      "things": [
       "powder"
      ],
-     "miss": []
+     "miss": [],
+     "by": "Google AI Overviews"
     }
    ],
    "things": [
@@ -4695,7 +4876,8 @@
      "things": [
       "pepper"
      ],
-     "miss": []
+     "miss": [],
+     "by": "Google AI Overviews"
     }
    ],
    "things": [
@@ -4722,7 +4904,8 @@
      "things": [
       "pencil"
      ],
-     "miss": []
+     "miss": [],
+     "by": "Naver AI Tab"
     }
    ],
    "things": [
@@ -4751,7 +4934,8 @@
      ],
      "miss": [
       "술"
-     ]
+     ],
+     "by": "Naver AI Briefing"
     }
    ],
    "things": [
@@ -4782,7 +4966,8 @@
      ],
      "miss": [
       "꽃"
-     ]
+     ],
+     "by": "Claude"
     }
    ],
    "things": [
@@ -4813,7 +4998,8 @@
      ],
      "miss": [
       "과일"
-     ]
+     ],
+     "by": "Google AI Overviews"
     }
    ],
    "things": [
@@ -4844,7 +5030,8 @@
      ],
      "miss": [
       "꽃"
-     ]
+     ],
+     "by": "Google AI Overviews"
     }
    ],
    "things": [
@@ -4873,7 +5060,8 @@
      "things": [
       "pencil"
      ],
-     "miss": []
+     "miss": [],
+     "by": "Naver AI Tab"
     }
    ],
    "things": [
@@ -4902,7 +5090,8 @@
      ],
      "miss": [
       "꽃"
-     ]
+     ],
+     "by": "Naver AI Tab"
     }
    ],
    "things": [
@@ -4933,7 +5122,8 @@
      ],
      "miss": [
       "꽃"
-     ]
+     ],
+     "by": "Claude"
     }
    ],
    "things": [
@@ -4965,7 +5155,8 @@
      "miss": [
       "술",
       "담배 잎"
-     ]
+     ],
+     "by": "ChatGPT"
     }
    ],
    "things": [
@@ -4997,7 +5188,8 @@
      ],
      "miss": [
       "바다"
-     ]
+     ],
+     "by": "ChatGPT"
     }
    ],
    "things": [
@@ -5029,7 +5221,8 @@
      "miss": [
       "꽃",
       "무화과"
-     ]
+     ],
+     "by": "Google AI Overviews"
     }
    ],
    "things": [
@@ -5059,7 +5252,8 @@
      "things": [
       "earlgrey"
      ],
-     "miss": []
+     "miss": [],
+     "by": "Naver AI Briefing"
     }
    ],
    "things": [
@@ -5086,7 +5280,8 @@
      "things": [
       "powder"
      ],
-     "miss": []
+     "miss": [],
+     "by": "Naver AI Briefing"
     }
    ],
    "things": [
@@ -5113,7 +5308,8 @@
      "things": [
       "towel"
      ],
-     "miss": []
+     "miss": [],
+     "by": "Naver AI Briefing"
     }
    ],
    "things": [
@@ -5140,7 +5336,8 @@
      "things": [
       "pencil"
      ],
-     "miss": []
+     "miss": [],
+     "by": "Claude"
     }
    ],
    "things": [
@@ -5167,7 +5364,8 @@
      "things": [
       "soap"
      ],
-     "miss": []
+     "miss": [],
+     "by": "Gemini"
     }
    ],
    "things": [
@@ -5194,7 +5392,8 @@
      "things": [
       "soap"
      ],
-     "miss": []
+     "miss": [],
+     "by": "ChatGPT"
     }
    ],
    "things": [
@@ -5221,7 +5420,8 @@
      "things": [
       "soap"
      ],
-     "miss": []
+     "miss": [],
+     "by": "ChatGPT"
     }
    ],
    "things": [
@@ -5250,7 +5450,8 @@
      ],
      "miss": [
       "꽃"
-     ]
+     ],
+     "by": "Naver AI Tab"
     }
    ],
    "things": [
@@ -5281,7 +5482,8 @@
      ],
      "miss": [
       "라벤더"
-     ]
+     ],
+     "by": "Naver AI Briefing"
     }
    ],
    "things": [
@@ -5310,7 +5512,8 @@
      "things": [
       "towel"
      ],
-     "miss": []
+     "miss": [],
+     "by": "ChatGPT"
     }
    ],
    "things": [
@@ -5340,7 +5543,8 @@
      "miss": [
       "허브",
       "과일"
-     ]
+     ],
+     "by": "Gemini"
     }
    ],
    "things": [
@@ -5372,7 +5576,8 @@
      ],
      "miss": [
       "꽃"
-     ]
+     ],
+     "by": "Gemini"
     }
    ],
    "things": [
@@ -5403,7 +5608,8 @@
      ],
      "miss": [
       "꽃"
-     ]
+     ],
+     "by": "Google AI Mode"
     }
    ],
    "things": [
@@ -5480,6 +5686,126 @@
    0,
    4
   ]
+ },
+ "weekly": {
+  "2026-12-20": {
+   "facts": {
+    "answers": 48,
+    "admits": 0,
+    "recs": 48,
+    "goSmell": 30
+   },
+   "stages": {
+    "towel": [
+     2,
+     14
+    ],
+    "peel": [
+     11,
+     3
+    ],
+    "pencil": [
+     0,
+     16
+    ],
+    "soap": [
+     0,
+     5
+    ],
+    "earlgrey": [
+     3,
+     0
+    ],
+    "apple": [
+     2,
+     0
+    ],
+    "incense": [
+     0,
+     7
+    ],
+    "mint": [
+     1,
+     0
+    ],
+    "pepper": [
+     2,
+     5
+    ],
+    "vanilla": [
+     1,
+     9
+    ],
+    "chestnut": [
+     0,
+     1
+    ],
+    "wallet": [
+     0,
+     2
+    ],
+    "pear": [
+     1,
+     0
+    ],
+    "powder": [
+     0,
+     4
+    ]
+   }
+  },
+  "2026-09-27": {
+   "facts": {
+    "answers": 6,
+    "admits": 0,
+    "recs": 6,
+    "goSmell": 1
+   },
+   "stages": {
+    "pencil": [
+     0,
+     1
+    ],
+    "towel": [
+     0,
+     1
+    ],
+    "soap": [
+     0,
+     1
+    ]
+   }
+  },
+  "2026-10-25": {
+   "facts": {
+    "answers": 16,
+    "admits": 0,
+    "recs": 8,
+    "goSmell": 2
+   },
+   "stages": {
+    "towel": [
+     0,
+     3
+    ],
+    "incense": [
+     0,
+     1
+    ],
+    "peel": [
+     2,
+     1
+    ],
+    "pencil": [
+     0,
+     1
+    ],
+    "vanilla": [
+     0,
+     1
+    ]
+   }
+  }
  },
  "questions": [
   {

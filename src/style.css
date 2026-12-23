@@ -62,10 +62,10 @@ h2{font-size:min(8.4vw,42px)}
 .sq.todo{background:#e9e7ec}.sq.todo svg{opacity:.45}
 .small .sq{width:48px;padding:5px}.small .sq svg{width:38px;margin:0 auto}.small .sq span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 .small .eq i{display:none}
-/* 실물 사진, 없으면 냄새 층을 쌓은 병 */
-.photo,.bottle{display:block}
+/* 실물을 보고 그린 병, 모양을 모르면 냄새 층을 쌓은 병 */
+.drawn,.bottle{display:block}
 .pic{flex:none;width:clamp(74px,24vw,116px);aspect-ratio:3/4;display:grid;place-items:center}
-.pic .bottle{height:100%;width:100%}.pic .photo{width:auto;height:auto;max-width:100%;max-height:100%;outline:3px solid var(--ink)}
+.pic .bottle,.pic .drawn{height:100%;width:100%;object-fit:contain}
 .small .pic{width:48px;height:64px}
 .ask{display:block;margin-top:22px;font-weight:600}
 #ask{appearance:none;width:100%;max-width:30em;min-height:52px;margin-top:6px;padding:0 44px 0 14px;font:600 16px/1.3 var(--b);color:var(--ink);background:#f1eff4 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M4 7l6 7 6-7' fill='none' stroke='%231b1424' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right 14px center/18px;border:0;border-radius:0;text-overflow:ellipsis}
@@ -94,18 +94,14 @@ blockquote{margin-top:10px;max-width:33em}blockquote::before{content:'“'}block
 .ais tbody td::before{content:'';position:absolute;inset:3px;background:#f1eff4}.ais td.on::before{background:var(--c)}
 .ais td.on::after{content:'';position:absolute;left:50%;top:50%;width:13px;height:13px;margin:-6.5px;border-radius:50%;background:var(--ink)}
 /* 선반: 병 바닥을 굵은 선에 맞춰 세운다 */
-.shelf ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 0;margin-top:22px}
-.shelf li{font-size:13px;line-height:1.35;color:#5a5264}.shelf li>a{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:206px;text-decoration:none;color:var(--ink)}
-.shelf .photo{width:auto;height:auto;max-width:78%;max-height:160px;outline:3px solid var(--ink)}
-.shelf b{align-self:stretch;border-top:8px solid var(--ink);padding:8px 0 0;font-size:16px;line-height:1.3;height:38px;white-space:nowrap}.shelf .by{display:block}
-@media (min-width:600px){.shelf ul{grid-template-columns:repeat(5,minmax(0,1fr))}.shelf li>a{height:190px}.shelf .photo{max-height:140px}.shelf b{font-size:15px}.shelf .by{padding-right:10px;font-size:12px}}
+#all{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 0;margin-top:20px}
+#all a{display:block;height:100%;text-decoration:none}
+#all .drawn,#all .bottle{width:82%;height:auto;aspect-ratio:200/260;margin:0 auto -3.4%}
+#all b{position:relative;display:block;border-top:7px solid var(--ink);padding:9px 8px 0 0;font-size:14px;line-height:1.3;font-weight:600;overflow-wrap:anywhere}#all b small{display:block;font-weight:400;font-size:13px;color:#5a5264}
+#all a:hover b{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+@media (min-width:600px){#all{grid-template-columns:repeat(5,minmax(0,1fr))}}
 .links a{display:inline-block;padding:5px 0;margin-right:12px}
 #find{width:100%;height:56px;background:#f1eff4;padding:0 16px;margin-top:16px;font-size:18px}
-#all{margin-top:8px}
-#all a{display:flex;align-items:center;gap:12px;min-height:52px;text-decoration:none;border-bottom:1px solid #d9d5de}
-#all a:hover{background:#f1eff4}
-#all b{font-weight:600;flex:1;line-height:1.3;padding:8px 0}#all b small{display:block;font-weight:400;font-size:14px;color:#5a5264}
-#all .ic{display:flex}#all .ic svg{width:34px}
 footer{padding:64px 16px 90px;max-width:760px;font-size:15px}footer p+p{margin-top:8px}
 .warn{font-weight:600}
 .home{display:block;font:400 22px/1 var(--d);text-decoration:none;padding:18px 16px}
@@ -113,7 +109,7 @@ footer{padding:64px 16px 90px;max-width:760px;font-size:15px}footer p+p{margin-t
 .top{padding:18px 16px 34px;max-width:900px}.top h1{font-size:min(12vw,72px)}.top h1 small{display:block;font:600 18px/1.3 var(--b);letter-spacing:0;margin-bottom:6px}.top p{margin-top:12px;max-width:32em}
 .next{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center}.next a:not(.btn){min-height:44px;line-height:44px}
 .look{display:flex;gap:26px;margin-top:26px;align-items:flex-start}.look figure{flex:0 1 auto;max-width:168px;min-width:0}.look figcaption{font-size:14px;line-height:1.4;margin-top:12px}
-.look .photo{width:auto;height:auto;max-width:100%;max-height:224px;outline:4px solid var(--ink)}.look .bottle{width:168px;max-width:100%;height:224px}.by a{padding:4px 0}
+.look .drawn,.look .bottle{width:168px;max-width:100%;height:224px;object-fit:contain}
 .st{font-weight:700;margin:0 0 4px!important}
 .band{background:var(--c);display:grid;grid-template-columns:128px 1fr;gap:16px;align-items:center;padding:26px 16px}
 .band>a svg{width:100%;display:block}.band>a .eyes{width:112%;margin:0 -6% -9%}.band>a .mouth{width:58%;margin:-2% auto 0}.band .q{display:none}.band h2{font-size:32px}.band p{margin-top:6px;max-width:32em}.band blockquote{font-size:16px}.band .src{color:var(--ink)}
@@ -138,7 +134,7 @@ table{border-collapse:collapse;width:100%;margin-top:14px;font-size:16px}th,td{t
  .home-page main section:first-child{padding-top:34px}
  .sq{width:112px;font-size:14px}.sq svg{width:78px}
  .band{grid-template-columns:220px minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,4vw,72px);padding:34px clamp(16px,6vw,96px)}.band h2{font-size:46px}.band .q{display:block}.band blockquote{font-size:19px}
- .sheet .top{max-width:none;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(28px,4vw,72px);align-items:end;padding-bottom:48px}.look{margin:0;gap:36px}.look figure{max-width:260px}.look .photo{max-height:340px}.look .bottle{width:240px;height:340px}
+ .sheet .top{max-width:none;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(28px,4vw,72px);align-items:end;padding-bottom:48px}.look{margin:0;gap:36px}.look figure{max-width:260px}.look .drawn,.look .bottle{width:260px;height:340px}
  .pic{width:132px}.ais{font-size:16px}
  .top,.wide,.sheet .home,.sheet footer{padding-left:clamp(16px,6vw,96px)}
 }

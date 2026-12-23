@@ -4,3 +4,4 @@ dist/
 data/raw_results.json
 data/reviews_seen.json
 shots/
+data/past/

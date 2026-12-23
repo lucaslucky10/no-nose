@@ -51,7 +51,8 @@ def play(new):
     pg.select_option('#ask', q); names = pg.eval_on_selector_all('#top h3 a', "a=>a.map(x=>[...x.childNodes].filter(n=>n.nodeType===3).map(n=>n.data).join('').trim())"); yield '질문을 고르면 그 답에 나온 향수만', len(names) == 3 and set(names) <= want
     pg.reload(); pg.wait_for_timeout(300); yield '고른 질문을 기억함', pg.input_value('#ask') == q
     pg.goto(U + f'#y=pencil&s={q}'); pg.reload(); pg.wait_for_timeout(300); yield '받은 링크에 질문도 담김', pg.input_value('#ask') == q
-    pg.goto(U + 'p/santal-33/'); yield '실물 사진이 뜸', pg.evaluate("async()=>{const i=document.querySelector('.look .photo');await i.decode();return i.naturalWidth>100}") if pg.locator('.look .photo').count() else True
+    pg.goto(U + 'p/santal-33/'); yield '향수 쪽에 그린 병이 뜸', pg.evaluate("async()=>{const i=document.querySelector('.look .drawn');await i.decode();return i.naturalWidth>100}")
+    pg.goto(U); s = pg.evaluate("async()=>{const a=[...document.querySelectorAll('#all img')];let bad=0;await Promise.all(a.map(async i=>{i.loading='eager';try{await i.decode()}catch{bad++}}));return [a.length,bad]}"); yield f'목록의 그린 병 {s[0]}개가 모두 뜸', s[0] > 0 and s[1] == 0
 def limits(new):
     pg = new(390, 844); a, hate = dead(); pg.goto(U + f'#y={a}&n={".".join(hate)}'); pg.wait_for_timeout(300); yield '남은 향수가 없을 때 안내', '없어요' in pg.inner_text('#rt') and '풀기' in pg.inner_text('#top')
     pg.click(f'[data-free={hate[-1]}]'); yield '풀면 다시 나옴', pg.locator('#top li.big').count() > 0
