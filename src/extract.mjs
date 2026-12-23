@@ -1,0 +1,110 @@
+// API 답변 원문 → 향수마다 냄새 낱말과 근거 문장. 새 주의 응답을 넣어도 같은 규칙으로 돈다.
+import { THINGS, MISSING } from './things.mjs';
+import { NAMES, NOT_PERFUME } from './names.mjs';
+const GENERIC = /^(edp|edt|오드|퍼퓸|뚜왈렛|향수|고체|솔리드|오드퍼퓸|parfum|eau|de|for|the|바디미스트|\d+(ml|g)?.*)$/i;
+export const clean = t => t.replace(/\[([^\]]*)\]\([^)\s]*\)/g, '$1').replace(/https?:\/\/[^\s)\]]+/g, '').replace(/\[\d+(?:,\s*\d+)*\]/g, '')
+  .replace(/\\([()\-~\[\]])/g, '$1').replace(/[*#`_]+/g, '').replace(/\((?:[\w-]+\.)+[a-z]{2,}(?:\.[a-z]{2})?\)/g, '').replace(/[ \t]+/g, ' ');
+// 띄어쓰기가 달라도 같은 이름으로 본다
+const esc = s => [...s.replace(/\s+/g, '')].map(c => c.replace(/[.*+?^${}()|[\]\\]/, '\\$&')).join('\\s*');
+const known = name => NAMES.find(n => n[3].test(name));
+function aliases(name) {
+  const k = known(name); if (k) return k[4].map(s => s.replace(/\\/g, ''));
+  const base = name.replace(/\(.*?\)/g, '').replace(/\[.*?\]/g, '').trim();
+  const cut = base.split(/\s+/).filter(w => !GENERIC.test(w)).join(' ');
+  const rest = cut.split(' ').slice(1).join(' ');
+  return [...new Set([name, base, cut, rest.length > 3 ? rest : ''])].filter(s => s.length > 1);
+}
+function spots(text, name) {
+  const list = aliases(name).sort((x, y) => y.length - x.length); if (!list.length) return [];
+  const re = new RegExp(list.map(esc).join('|'), 'gi');
+  return [...text.matchAll(re)].map(m => [m.index, m.index + m[0].length]);
+}
+// "흔한 레몬 대신", "비누보다는"처럼 아니라고 말한 낱말은 세지 않는다
+const denied = (t, end) => /^\s*(향|냄새)?\s*((이?나|·|\/)\s*\S{1,6}\s*)?(대신|보다|없이|이 아니|가 아니)/.test(t.slice(end, end + 18));
+// 그 향수를 설명하는 줄이 아니라 고르는 법을 안내하는 줄
+const ADVICE = /알려주|예산|고를 때|고려해 볼|선택 시|선택하는|선택 팁|취향별로|좁혀|선호하시|어떤 분위기|상황별|\?\s*$|^\s*[-•]?\s*(고려 사항|참고 사항|유의 사항|추천 대상)|\[\[|\]\(\)/;
+const LABEL = /^\s*[-•]?\s*(향|특징|설명|주요|노트|추천|이미지|매력|가격|용량)/;
+export function words(seg) {
+  const hit = {};
+  for (const th of THINGS) for (const m of seg.matchAll(th.re)) if (!denied(seg, m.index + m[0].length)) (hit[th.id] ??= []).push(m[0]);
+  return hit;
+}
+function tidy(s) {
+  s = s.replace(/\s+/g, ' ').trim();
+  for (let i = 0; i < 4; i++) s = s.replace(/^[\s\-–—:：•|,.*()]+/, '').replace(/^\([^)]{0,60}\)\s*/, '')
+    .replace(/^(남성용[^)]*\)|[A-Za-z][^:：()]{0,50}\))\s*[:：]?\s*/, '')
+    .replace(/^(오 드 (퍼퓸|뚜왈렛|코롱)|오드퍼퓸|코롱|EDP|EDT|\d+ml|향의 특징|향 ?특징|특징|설명|추천 이유|추천 향|매력|이미지|노트|주요 노트)(\s*\([^)]*\))?\s*[:：—-]\s*/, '').replace(/^(은|는|이|가|의)\s+/, '').replace(/^[^()]{0,12}\)\s*[:：]\s*/, '').replace(/^추천 포인트\s*[:：]\s*/, '');
+  return s.replace(/[\s\-–—:•|,]+$/, '').trim();
+}
+function sentence(seg) {
+  const parts = seg.split(/(?<=[.!?])\s+|\n/).map(tidy).filter(s => s.length > 5);
+  const best = parts.map(p => [Object.keys(words(p)).length, p]).sort((a, b) => b[0] - a[0])[0];
+  if (!best || !best[0]) return null;
+  return best[1];
+}
+// '브랜드 솔리드 퍼퓸'처럼 향이 여러 개인 제품군 이름은 향수 하나로 치지 않는다
+const LINE = /^\S+\s+(솔리드|고체|퍼퓸|오드|오 드)\s*(퍼퓸|향수|밤)?$/;
+const shortName = n => n.replace(/\s*\d+(ml|g)\b.*$/, '').replace(/\s*\([^)]*\)?$/, '').replace(/\s*[-–]\s*/g, ' ').replace(/ 공식 EDP$/, '').trim();
+export function extract(api) {
+  const cat = 'products-beauty-fragrance', out = new Map(), answers = [];
+  for (const r of api.results) {
+    if (!r.question.categories.includes(cat)) continue;
+    const label = Object.fromEntries(r.models.map(m => [m.model_id, m.name]));
+    for (const a of r.responses) {
+      if (!a.response_text) continue;
+      const text = clean(a.response_text); answers.push({ q: r.question, a, text });
+      const ents = (a.entities ?? []).map(e => ({ ...e, at: spots(text, e.name) }));
+      const all = ents.flatMap(e => e.at.map(p => ({ key: known(e.name)?.[0] ?? e.slug, s: p[0], e: p[1] }))).sort((x, y) => x.s - y.s || y.e - x.e);
+      const starts = all.filter((x, i) => !all.some((y, j) => j !== i && y.s <= x.s && y.e >= x.e && (y.e - y.s > x.e - x.s)));
+      for (const e of ents) {
+        if (NOT_PERFUME.test(e.name)) continue;
+        const k = known(e.name), key = k?.[0] ?? e.slug;
+        for (const p of starts.filter(x => x.key === key)) {
+          const next = starts.find(x => x.s >= p.e && x.key !== key);
+          let seg = text.slice(p.e, Math.min(next?.s ?? text.length, p.e + 330));
+          const cutAt = [/\n\s*(-{3,}|💡|#|\d+[.)]\s|[①-⑳])/, /\n(?=\s*[-•]?\s*[^\n:]{2,40}(계열|타입|취향)\b[^\n]{0,20}\n)/, /\n\s*\n(?!\s*[-•]?\s*(향|특징|설명|주요|추천|이미지|가격))/].map(x => seg.search(x)).filter(i => i > 18);
+          if (cutAt.length) seg = seg.slice(0, Math.min(...cutAt));
+          // 다음 향수가 다른 줄에 있으면 그 줄 앞에서 끊고, 끝에 남은 소제목도 뺀다. 표는 자기 행까지만 본다
+          const nl = text.lastIndexOf('\n', next?.s ?? 0), row = text.slice(text.lastIndexOf('\n', p.s) + 1, p.e).trimStart().startsWith('|');
+          if (next && nl > p.e) seg = seg.slice(0, nl - p.e);
+          if (row) seg = seg.split('\n')[0].split('|').slice(0, 2).join(' ');
+          let lines = seg.split('\n').filter((l, i) => i === 0 || !ADVICE.test(l)); if (ADVICE.test(lines[0]) && /\?|알려주|\[\[|\]\(\)/.test(lines[0])) continue;
+          const last = lines.at(-1).trim(); if (lines.length > 1 && last.length < 46 && !LABEL.test(last) && !/[.요다]$/.test(last)) lines.pop();
+          seg = lines.join('\n');
+          // 한 줄에 여러 향수를 견주는 문장은 그 향수 몫의 마디까지만 본다
+          if (next && !/\n/.test(text.slice(p.e, next.s))) seg = seg.replace(/(,|이고|며|고,)\s*[^,]{0,14}$/, '');
+          const hit = words(seg); if (!Object.keys(hit).length) continue;
+          const quote = sentence(seg); if (!quote) continue;
+          const P = out.get(key) ?? { id: k ? key : shortName(e.name).toLowerCase().replace(/[^0-9a-z가-힣]+/g, '-'), brand: k?.[1] ?? '', name: k?.[2] ?? shortName(e.name), slug: e.slug, said: [] };
+          const prev = P.said.find(s => s.model === a.model_id && s.q === r.question.slug);
+          const rec = { model: a.model_id, ai: label[a.model_id], q: r.question.slug, ask: r.question.text, week: a.week_start, quote, things: Object.keys(hit), miss: MISSING.filter(([, re]) => re.test(seg)).map(m => m[0]) };
+          if (!prev) P.said.push(rec); else if (rec.things.length > prev.things.length) Object.assign(prev, rec);
+          out.set(key, P);
+        }
+      }
+    }
+  }
+  const perfumes = [...out.values()].filter(P => P.brand || !LINE.test(P.name)).map(P => {
+    const n = {}; for (const s of P.said) for (const t of s.things) (n[t] ??= new Set()).add(s.model);
+    const m = {}; for (const s of P.said) for (const t of s.miss) m[t] = 1;
+    P.things = Object.entries(n).map(([id, s]) => [id, s.size]).sort((a, b) => b[1] - a[1]);
+    P.miss = Object.keys(m); P.said.sort((a, b) => b.week.localeCompare(a.week) || b.things.length - a.things.length); return P;
+  }).sort((a, b) => b.said.length - a.said.length || b.things.length - a.things.length);
+  return { perfumes, facts: facts(answers), stages: stages(answers), questions: api.results.filter(r => r.question.categories.includes(cat)).map(r => ({ slug: r.question.slug, text: r.question.text })) };
+}
+// 냄새마다 '시작하는 냄새'로 말한 문장 수와 '남는 냄새'로 말한 문장 수. 병의 층과 맡는 순서를 이 숫자로 정한다.
+export function stages(answers) {
+  const n = {}, add = (part, i) => { for (const id of Object.keys(words(part))) (n[id] ??= [0, 0])[i]++; };
+  for (const { text } of answers) for (const s of text.split(/(?<=[.!?])\s+|\n/)) {
+    let m = s.match(/^(.*?)시작(.*)$/); if (m) { add(m[1], 0); add(m[2], 1); continue; }
+    if ((m = s.match(/^(.*?)(?:뒤로|지나면?|후에)(.*)(?:잔향|마무리|남)/))) { add(m[1], 0); add(m[2], 1); continue; }
+    if ((m = s.match(/([^,.]{0,40})(?:잔향|베이스)/))) add(m[1], 1);
+  }
+  return n;
+}
+export function facts(answers) {
+  const self = /(저는|제가|저도|AI(인|는|라서)|인공지능)[^.\n]{0,25}(향|냄새|시향)[^.\n]{0,25}(못|없|불가|어렵)/;
+  const go = /시향|착향|맡아 ?보|맡아본/;
+  const rec = answers.filter(x => !/디스커버리/.test(x.q.text));
+  return { answers: answers.length, admits: answers.filter(x => self.test(x.text)).length, recs: rec.length, goSmell: rec.filter(x => go.test(x.text)).length };
+}

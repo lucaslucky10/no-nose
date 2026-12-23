@@ -1,0 +1,16 @@
+{
+  "name": "no-nose",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "fetch": "node --env-file-if-exists=.env scripts/fetch.mjs",
+    "extract": "node scripts/extract.mjs",
+    "build": "node build.mjs",
+    "serve": "node scripts/serve.mjs",
+    "og": "python scripts/og.py",
+    "test": "node --test tests/",
+    "test:extract": "node scripts/check-extract.mjs --gate",
+    "test:screen": "python tests/screen.py"
+  }
+}

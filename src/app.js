@@ -1,0 +1,117 @@
+import { rank, encode, decode } from './match.js';
+import { row, full, day, h } from './view.js'; import { card } from './card.js';
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+const D = JSON.parse($('#data').textContent), T = Object.fromEntries(D.things.map(t => [t.id, t])), IDS = D.things.map(t => t.id);
+const KEY = 'no-nose-1', calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const load = () => { try { return JSON.parse(localStorage.getItem(KEY)) ?? {}; } catch { return {}; } };
+const store = o => { try { localStorage.setItem(KEY, JSON.stringify(o)); return true; } catch { return false; } };
+const old = load(), guest = decode(location.hash, IDS), mine = Object.fromEntries(Object.entries(old.picks ?? {}).filter(([id]) => T[id]));
+let isGuest = Object.keys(guest).length > 0, picks = isGuest ? guest : mine, now = 0, busy = false;
+const ask = $('#ask'), known = s => (s && [...ask.options].some(o => o.value === s) ? s : '');
+ask.value = known(isGuest ? new URLSearchParams(location.hash.slice(1)).get('s') : old.ask);
+const pool = () => (ask.value ? D.perfumes.filter(p => p.qs.includes(ask.value)) : D.perfumes), sorted = () => rank(pool(), picks);
+const face = $('.face'), say = $('.say');
+const next = () => { for (let i = 1; i <= IDS.length; i++) { const j = (now + i) % IDS.length; if (!(IDS[j] in picks)) return j; } return -1; };
+const save = () => { if (!isGuest) store({ picks, ask: ask.value, week: D.week, ids: D.perfumes.map(p => p.id) }); };
+
+function show(i, drop = true) {
+  now = i; const t = T[IDS[i]];
+  document.documentElement.style.setProperty('--bg', t.bg);
+  $('.nose use').setAttribute('href', '#i-' + t.id);
+  $('.face').setAttribute('aria-label', `코 자리에 ${t.name}이 달린 얼굴`);
+  $('.item b').textContent = t.name; $('.item span').textContent = t.how;
+  $('.why p').innerHTML = `AI 답에 ‘${h(t.word)}’ 같은 말이 나온 향수 ${t.n}개를 이 물건으로 바꿨어요. ${h(t.why)}${t.src ? ` <a href="${t.src}">근거(위키백과)</a>` : ''}`;
+  $('.why').open = false; if (drop && !calm) { const n = $('.nose'); n.classList.remove('drop'); void n.offsetWidth; n.classList.add('drop'); }
+  mood('open'); $$('.tray button').forEach((b, j) => b.setAttribute('aria-current', j === i));
+}
+const mood = m => { face.dataset.mood = m; };
+function answer(v) {
+  if (busy) return; const id = IDS[now]; if (v === null) picks[id] = 0; else picks[id] = v;
+  save(); draw(); if (v) navigator.vibrate?.(v > 0 ? 25 : [18, 40, 18]); const n = next();
+  if (v) { mood(v > 0 ? 'like' : 'hate'); say.textContent = v > 0 ? `${T[id].name}, 좋은 냄새군요.` : `${T[id].name}이 든 향수는 뺄게요.`.replace(/([가-힣])이 든/, (_, c) => c + ((c.charCodeAt(0) - 44032) % 28 ? '이' : '가') + ' 든'); }
+  busy = true; setTimeout(() => { busy = false; if (n < 0) { mood('like'); say.textContent = '다 맡았어요. 고른 향수를 보세요.'; } else { show(n); say.textContent = left(); } }, v ? (calm ? 500 : 850) : 120);
+}
+function sniff() {
+  if (busy) return; busy = true; mood('sniff'); sound(); say.textContent = '킁킁. 저는 아무 냄새도 안 나요. 맡아 보고 좋으면 오른쪽, 싫으면 왼쪽으로 코를 밀어 주세요.';
+  setTimeout(() => { busy = false; mood('open'); }, 1500);
+}
+const left = () => { const n = sorted().list.length; return Object.values(picks).some(Boolean) ? `향수 ${D.perfumes.length}개가 ${n}개로 줄었어요.` : D.hello; };
+let more = false;
+function draw() {
+  const like = IDS.filter(i => picks[i] === 1), hate = IDS.filter(i => picks[i] === -1), picked = like.length + hate.length;
+  $$('.tray button').forEach((b, j) => { const v = picks[IDS[j]]; b.dataset.v = v === 1 ? 'y' : v === -1 ? 'n' : v === 0 ? 'x' : ''; b.setAttribute('aria-label', T[IDS[j]].name + (v === 1 ? ', 좋아요' : v === -1 ? ', 싫어요' : v === 0 ? ', 집에 없음' : '')); });
+  const { list, dropped } = sorted(), go = $('.go'); $('#card').hidden = true; $('.draw').hidden = !list.length;
+  go.hidden = !picked; go.textContent = list.length ? `남은 향수 ${list.length}개 보기` : '결과 보기';
+  $('.tools').hidden = !picked; $('#out').hidden = !dropped.length;
+  if (!picked) { $('#rt').textContent = ask.value ? '이 질문에 AI가 답한 향수' : D.rt; $('#rs').textContent = D.rs; $('#top').innerHTML = list.slice(0, 3).map(x => row(x, T, '', true)).join(''); $('#rest').innerHTML = more && ask.value ? list.slice(3, 33).map(x => row(x, T, '')).join('') : ''; $('.more').hidden = more || !ask.value || list.length < 4; $('.more').textContent = `다음 ${list.length - 3}개 더 보기`; return; }
+  $('#rt').textContent = !list.length ? '남은 향수가 없어요' : isGuest ? '맡아 본 사람에게 어울리는 향수' : like.length ? '이 향수부터 맡아 보세요' : '싫은 냄새를 뺀 향수';
+  $('#rs').textContent = [like.length && `좋아요 ${like.map(i => T[i].name).join(', ')}`, hate.length && `싫어요 ${hate.map(i => T[i].name).join(', ')}`].filter(Boolean).join('. ') + '.';
+  $('#top').innerHTML = list.length ? list.slice(0, 3).map(x => row(x, T, '', true)).join('') : `<li class="none"><p>${ask.value ? '이 질문에 나온 향수 가운데는 없어요. 질문을 풀면 다른 향수가 나올 수 있어요.' : '좋아한 냄새가 든 향수에 싫어한 냄새도 같이 들어 있어요. 싫어요 하나를 풀면 다시 나와요.'}</p>${ask.value ? '<button data-all>모든 질문에서 찾기</button>' : ''}${hate.map(i => `<button data-free="${i}">${T[i].name} 풀기</button>`).join('')}</li>`;
+  $('#rest').innerHTML = more ? list.slice(3, 33).map(x => row(x, T, '')).join('') : '';
+  $('.more').hidden = more || list.length < 4; $('.more').textContent = `다음 ${Math.min(30, list.length - 3)}개 더 보기`;
+  $('#out summary').textContent = `뺀 향수 ${dropped.length}개`;
+  $('#out ul').innerHTML = dropped.map(({ p, bad }) => `<li>${h(full(p))} <span>${bad.map(i => T[i].name).join(', ')}</span></li>`).join('');
+}
+const link = () => location.href.split('#')[0] + '#' + encode(picks) + (ask.value ? '&s=' + ask.value : '');
+async function copy(text, ok) {
+  try { await navigator.clipboard.writeText(text); note(ok); } catch { const b = $('#memo'); b.hidden = false; b.value = text; b.focus(); b.select(); note('자동 복사가 막혀 있어요. 아래 글을 길게 눌러 복사하세요.'); }
+}
+const note = t => { $('.note').textContent = t; };
+$('.yes').onclick = () => answer(1); $('.no').onclick = () => answer(-1); $('.skip').onclick = () => answer(null);
+ask.onchange = () => { more = false; save(); draw(); };
+$('.tray').onclick = e => { const b = e.target.closest('button'); if (b && !busy) { say.textContent = ''; show(+b.dataset.i); } };
+$('.more').onclick = () => { more = true; draw(); };
+$('#top').onclick = e => { if (e.target.matches('[data-all]')) { ask.value = ''; ask.onchange(); return; } const id = e.target.dataset?.free; if (id) { delete picks[id]; save(); draw(); show(IDS.indexOf(id)); } };
+$('.go').onclick = () => $('#result').scrollIntoView({ behavior: calm ? 'auto' : 'smooth' });
+// 받은 결과를 보다가 누르면 내가 전에 고른 것으로 돌아가고, 내 결과에서 누르면 비운다
+$('.reset').onclick = () => { ask.value = isGuest ? known(old.ask) : ''; picks = isGuest ? mine : {}; isGuest = false; more = false; $('.reset').textContent = '처음부터'; save(); history.replaceState(null, '', location.pathname); draw(); show(Math.max(0, IDS.findIndex(i => !(i in picks)))); say.textContent = left(); note(''); scrollTo(0, 0); };
+$('.memo').onclick = () => {
+  const { list } = sorted(), hate = IDS.filter(i => picks[i] === -1).map(i => T[i].word);
+  copy(['시향할 향수', ...list.slice(0, 3).map((x, i) => `${i + 1}. ${full(x.p)}`), hate.length ? `피할 향: ${hate.join(', ')}` : '', link()].filter(Boolean).join('\n'), '복사했어요. 매장 직원에게 그대로 보여 주면 돼요.');
+};
+$('.share').onclick = async () => { if (navigator.share) { try { await navigator.share({ title: 'AI는 코가 없다', url: link() }); return; } catch (e) { if (e.name === 'AbortError') return; } } copy(link(), '결과 링크를 복사했어요.'); };
+let file;
+$('.draw').onclick = async () => {
+  const b = $('.draw'), box = $('#card'); b.disabled = true; note('그림을 그리는 중이에요.');
+  try {
+    const blob = await card({ like: IDS.filter(i => picks[i] === 1), hate: IDS.filter(i => picks[i] === -1), list: sorted().list, T, host: (location.host + location.pathname).replace(/\/(index\.html)?$/, '') });
+    file = new File([blob], '내 코가 고른 향수.png', { type: 'image/png' }); const u = URL.createObjectURL(blob), i = $('#card img');
+    i.src = u; i.alt = `내 코가 고른 향수: ${sorted().list.slice(0, 3).map(x => full(x.p)).join(', ')}`; $('#card a').href = u; $('.send').hidden = !navigator.canShare?.({ files: [file] }); box.hidden = false; note(''); await i.decode(); box.scrollIntoView({ block: 'nearest', behavior: calm ? 'auto' : 'smooth' });
+  } catch { note('이 브라우저에서는 그림을 만들지 못했어요. 결과 링크를 보내 주세요.'); } finally { b.disabled = false; }
+};
+$('.send').onclick = () => navigator.share({ files: [file] }).catch(() => {});
+// 코를 옆으로 끌면 대답, 그냥 누르면 킁킁
+const nose = $('.nose'); let from = null, dx = 0, moved = false;
+nose.onpointerdown = e => { if (busy || e.button) return; from = e.clientX; dx = 0; moved = false; nose.classList.remove('drop'); nose.setPointerCapture(e.pointerId); };
+nose.onpointermove = e => { if (from === null) return; dx = e.clientX - from; if (Math.abs(dx) > 8) moved = true; if (!moved) return; nose.classList.add('drag'); nose.style.transform = `translateX(${dx}px) rotate(${dx / 14}deg)`; mood(Math.abs(dx) < 70 ? 'open' : dx > 0 ? 'like' : 'hate'); };
+const drop = ok => { if (from === null) return; from = null; nose.classList.remove('drag'); nose.style.transform = ''; if (ok && Math.abs(dx) >= 70) answer(dx > 0 ? 1 : -1); else if (moved) mood('open'); };
+nose.onpointerup = () => drop(true); nose.onpointercancel = () => drop(false); nose.onclick = () => { if (!moved) sniff(); moved = false; };
+let ac;
+function sound() { // 숨 들이마시는 소리 두 번
+  try {
+    ac ??= new AudioContext(); const n = Math.round(ac.sampleRate * .2), b = ac.createBuffer(1, n, ac.sampleRate), a = b.getChannelData(0); for (let i = 0; i < n; i++) a[i] = (Math.random() * 2 - 1) * Math.sin(Math.PI * i / n) ** 2;
+    for (const d of [0, .32]) { const t = ac.currentTime + d, s = ac.createBufferSource(), f = ac.createBiquadFilter(), g = ac.createGain(); s.buffer = b; f.type = 'bandpass'; f.frequency.setValueAtTime(900, t); f.frequency.linearRampToValueAtTime(2400, t + .2); g.gain.value = .12; s.connect(f).connect(g).connect(ac.destination); s.start(t); }
+  } catch { /* 소리가 안 나도 괜찮다 */ }
+}
+const find = $('#find'), rows = $$('#all li');
+find.oninput = () => {
+  const q = find.value.replace(/\s/g, '').toLowerCase(); let n = 0;
+  for (const r of rows) { const ok = r.dataset.k.includes(q); r.hidden = !ok; n += ok; }
+  $('#cnt').textContent = !q ? `${rows.length}개` : n ? `${n}개 찾음` : `‘${find.value.trim()}’은 이번 주 AI 답에 나오지 않았어요. 브랜드 이름만 넣어 보세요.`;
+};
+document.onkeydown = e => { if (e.target.matches('input,textarea,select') || e.metaKey || e.ctrlKey) return; if (e.key === 'ArrowRight') answer(1); if (e.key === 'ArrowLeft') answer(-1); };
+
+// 새 답을 받아 왔는지 알려 주는 파일. 느리거나 실패해도 위 기능은 그대로 쓸 수 있다.
+async function status() {
+  const el = $('#fresh'), slow = setTimeout(() => { el.textContent = '새 답이 있는지 확인하는 중이에요. 기다리지 않고 바로 써도 돼요.'; }, 1500);
+  try {
+    const r = await fetch('status.json', { cache: 'no-cache', signal: AbortSignal.timeout(6000) }); if (!r.ok) throw new Error(r.status);
+    const s = await r.json(); el.textContent = s.ok ? el.dataset.ok : `${s.message} 지금은 ${day(D.week)} 주 답을 보여 드려요.`; el.classList.toggle('warn', !s.ok);
+  } catch { el.textContent = `새 답이 있는지 확인하지 못했어요. ${day(D.week)} 주 답을 보여 드려요.`; el.classList.add('warn'); } finally { clearTimeout(slow); }
+}
+draw();
+const had = Object.values(picks).filter(Boolean).length, fresh = old.ids ? D.perfumes.filter(p => !old.ids.includes(p.id)).length : 0, first = next();
+if (isGuest) { say.textContent = '다른 사람이 맡아 본 결과예요.'; $('.reset').textContent = '나도 맡아 보기'; }
+else if (had) say.textContent = old.week !== D.week && fresh ? `지난번에 맡은 ${had}개를 기억해요. 그 뒤로 향수 ${fresh}개가 새로 들어왔어요.` : `지난번에 맡은 ${had}개를 기억하고 있어요. 이어서 맡아 보세요.`;
+if (first >= 0) show(had ? first : 0); else mood('like');
+save(); status(); document.documentElement.classList.add('ready');

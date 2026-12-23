@@ -1,0 +1,5534 @@
+{
+ "week": "2026-12-20",
+ "perfumes": [
+  {
+   "id": "byredo-blanche",
+   "brand": "바이레도",
+   "name": "블랑쉬",
+   "slug": "바이레도-블랑쉬-바디-미스트",
+   "said": [
+    {
+     "model": "anthropic/claude-haiku-5.5",
+     "ai": "Claude Haiku 5.5",
+     "q": "beauty-fragrance-best-seasonal-fragrance",
+     "ask": "여름에 뿌리기 좋은 시원한 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "바디 미스트: 빨래한 면 셔츠 같은 뽀송뽀송하고 깨끗한 비누향이 특징이고, 니치향수 입문용으로도 자주 추천됩니다.",
+     "things": [
+      "towel",
+      "soap"
+     ],
+     "miss": []
+    },
+    {
+     "model": "serpapi/google-ai-overview",
+     "ai": "Google AI Overviews",
+     "q": "beauty-fragrance-best-seasonal-fragrance",
+     "ask": "여름에 뿌리기 좋은 시원한 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "깨끗한 알데하이드와 화이트 로즈, 머스크가 조화를 이루어 햇볕에 잘 마른 흰 셔츠나 세탁 비누 향이 납니다.",
+     "things": [
+      "towel",
+      "soap"
+     ],
+     "miss": [
+      "꽃"
+     ]
+    },
+    {
+     "model": "google/gemini-3.5-flash-lite",
+     "ai": "Gemini 3.5 Flash-Lite",
+     "q": "perfumes-someone-buying-first-fragrance-ko",
+     "ask": "향수 입문자에게 좋은 향수는?",
+     "week": "2026-12-20",
+     "quote": "깨끗한 흰 세탁물이나 비누향을 연상시키는 대표적인 향수입니다.",
+     "things": [
+      "towel",
+      "soap"
+     ],
+     "miss": []
+    },
+    {
+     "model": "serpapi/google-ai-overview",
+     "ai": "Google AI Overviews",
+     "q": "perfumes-someone-buying-first-fragrance-ko",
+     "ask": "향수 입문자에게 좋은 향수는?",
+     "week": "2026-12-20",
+     "quote": "화이트 로즈, 알데하이드, 머스크가 조합된 갓 세탁한 이불 같은 산뜻한 비누 향",
+     "things": [
+      "towel",
+      "soap"
+     ],
+     "miss": [
+      "꽃"
+     ]
+    },
+    {
+     "model": "google/gemini-3.5-flash-lite",
+     "ai": "Gemini 3.5 Flash-Lite",
+     "q": "beauty-fragrance-best-scent-family",
+     "ask": "은은한 비누향 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "맑고 투명한 세제·빨래 비누향",
+     "things": [
+      "towel",
+      "soap"
+     ],
+     "miss": [
+      "꽃"
+     ]
+    },
+    {
+     "model": "serpapi/google-ai-overview",
+     "ai": "Google AI Overviews",
+     "q": "beauty-fragrance-best-scent-family",
+     "ask": "은은한 비누향 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "막 세탁한 흰 셔츠처럼 맑고 순수한 세탁 비누향에 잔잔한 머스크와 플로럴이 어우러져 호불호가 적고 사계절 내내 데일리로 쓰기 좋습니다.",
+     "things": [
+      "towel",
+      "soap"
+     ],
+     "miss": [
+      "꽃"
+     ]
+    },
+    {
+     "model": "serpapi/naver-ai-overview",
+     "ai": "Naver AI Briefing",
+     "q": "beauty-fragrance-best-scent-family",
+     "ask": "은은한 비누향 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "갓 세탁한 흰 셔츠나 깨끗한 호텔 침구에서 연상되는 고급스럽고 깨끗한 비누향을 지니고 있습니다.",
+     "things": [
+      "towel",
+      "soap"
+     ],
+     "miss": []
+    },
+    {
+     "model": "serpapi/naver-ai-overview",
+     "ai": "Naver AI Briefing",
+     "q": "beauty-fragrance-best-seasonal-fragrance",
+     "ask": "여름에 뿌리기 좋은 시원한 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "씻고 나온 듯한 비누향의 정석으로, 가볍고 깨끗한 인상을 주어 더운 날에도 무겁지 않습니다.",
+     "things": [
+      "soap"
+     ],
+     "miss": []
+    },
+    {
+     "model": "serpapi/naver-ai-overview",
+     "ai": "Naver AI Briefing",
+     "q": "perfumes-someone-buying-first-fragrance-ko",
+     "ask": "향수 입문자에게 좋은 향수는?",
+     "week": "2026-12-20",
+     "quote": "상쾌하거나 비누 같은 깨끗한 느낌으로, 부담 없이 사용하기 좋습니다.",
+     "things": [
+      "soap"
+     ],
+     "miss": []
+    },
+    {
+     "model": "anthropic/claude-haiku-5.5",
+     "ai": "Claude Haiku 5.5",
+     "q": "beauty-fragrance-best-scent-family",
+     "ask": "은은한 비누향 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "세탁한 깨끗한 옷이나 막 샤워한 뒤의 피부 같은 느낌을 주는 향입니다.",
+     "things": [
+      "towel"
+     ],
+     "miss": []
+    }
+   ],
+   "things": [
+    [
+     "towel",
+     4
+    ],
+    [
+     "soap",
+     4
+    ]
+   ],
+   "miss": [
+    "꽃"
+   ]
+  },
+  {
+   "id": "lazy-sunday-morning",
+   "brand": "메종 마르지엘라",
+   "name": "레이지 선데이 모닝",
+   "slug": "메종-마르지엘라-레플리카-레이지-선데이-모닝",
+   "said": [
+    {
+     "model": "google/gemini-3.5-flash-lite",
+     "ai": "Gemini 3.5 Flash-Lite",
+     "q": "beauty-fragrance-best-seasonal-fragrance",
+     "ask": "여름에 뿌리기 좋은 시원한 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "햇살이 내리쬐는 주말 아침, 뽀얗게 세탁된 하얀 면 이불에서 날 법한 깨끗하고 포근한 비누·머스크 향입니다.",
+     "things": [
+      "towel",
+      "soap"
+     ],
+     "miss": [
+      "바다"
+     ]
+    },
+    {
+     "model": "serpapi/naver-ai-mode",
+     "ai": "Naver AI Tab",
+     "q": "perfumes-someone-buying-first-fragrance-ko",
+     "ask": "향수 입문자에게 좋은 향수는?",
+     "week": "2026-12-20",
+     "quote": "은방울꽃과 배, 머스크가 어우러지지만, 비누나 세탁물 같은 향을 싫어한다면 평범하게 느껴질 수도 있습니다.",
+     "things": [
+      "towel",
+      "soap"
+     ],
+     "miss": [
+      "꽃"
+     ]
+    },
+    {
+     "model": "google/gemini-3.5-flash-lite",
+     "ai": "Gemini 3.5 Flash-Lite",
+     "q": "beauty-fragrance-best-scent-family",
+     "ask": "은은한 비누향 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "깨끗하게 세탁된 하얀 코튼 시트 위로 햇살이 내리쬐는 듯한 포근한 비누·머스크향입니다.",
+     "things": [
+      "towel",
+      "soap"
+     ],
+     "miss": []
+    },
+    {
+     "model": "openai/gpt-6-luna",
+     "ai": "GPT-6 Luna",
+     "q": "beauty-fragrance-best-scent-family",
+     "ask": "은은한 비누향 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "비누보다는 햇볕에 말린 깨끗한 침구와 보송한 살냄새에 가까워요.",
+     "things": [
+      "towel",
+      "powder"
+     ],
+     "miss": []
+    },
+    {
+     "model": "google/gemini-3.5-flash-lite",
+     "ai": "Gemini 3.5 Flash-Lite",
+     "q": "perfumes-someone-buying-first-fragrance-ko",
+     "ask": "향수 입문자에게 좋은 향수는?",
+     "week": "2026-12-20",
+     "quote": "갓 빨래를 마친 호텔 침구류나 포근한 햇살이 생각나는 부드러운 플로럴 머스크 향입니다.",
+     "things": [
+      "towel"
+     ],
+     "miss": [
+      "꽃"
+     ]
+    },
+    {
+     "model": "serpapi/google-ai-overview",
+     "ai": "Google AI Overviews",
+     "q": "beauty-fragrance-best-scent-family",
+     "ask": "은은한 비누향 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "햇살 아래 잘 마른 침구처럼 부드럽고 포근한 머스크와 은방울꽃 향이 피부에 자연스럽게 스며들어 은은한 살냄새를 연출합니다.",
+     "things": [
+      "towel"
+     ],
+     "miss": [
+      "꽃"
+     ]
+    },
+    {
+     "model": "google/gemini-3.6-flash",
+     "ai": "Gemini 3.6 Flash",
+     "q": "beauty-fragrance-transactional-niche-fragrance",
+     "ask": "10만원대로 살 수 있는 니치 향수 추천해 줘",
+     "week": "2026-10-25",
+     "quote": "햇살 드는 주말 아침의 깨끗한 침구, 부드러운 하얀 비누 향.",
+     "things": [
+      "towel",
+      "soap"
+     ],
+     "miss": []
+    },
+    {
+     "model": "serpapi/google-ai-overview",
+     "ai": "Google AI Overviews",
+     "q": "beauty-fragrance-transactional-niche-fragrance",
+     "ask": "10만원대로 살 수 있는 니치 향수 추천해 줘",
+     "week": "2026-10-25",
+     "quote": "깨끗한 화이트 머스크와 은은한 아이리스, 릴리 향이 부드럽게 감싸는 향수입니다.",
+     "things": [
+      "towel"
+     ],
+     "miss": [
+      "꽃"
+     ]
+    },
+    {
+     "model": "openai/gpt-5.6-luna",
+     "ai": "GPT-5.6 Luna",
+     "q": "perfumes-offer-luxurious-scents-affordable-prices-ko",
+     "ask": "합리적인 가격에 고급스러운 향수는?",
+     "week": "2026-09-27",
+     "quote": "깨끗한 린넨, 비누, 은은한 머스크 느낌",
+     "things": [
+      "towel",
+      "soap"
+     ],
+     "miss": []
+    }
+   ],
+   "things": [
+    [
+     "towel",
+     6
+    ],
+    [
+     "soap",
+     4
+    ],
+    [
+     "powder",
+     1
+    ]
+   ],
+   "miss": [
+    "바다",
+    "꽃"
+   ]
+  },
+  {
+   "id": "wood-sage-sea-salt",
+   "brand": "조 말론 런던",
+   "name": "우드 세이지 앤 씨 솔트",
+   "slug": "조-말론-jo-malone-wood-sage-sea-salt",
+   "said": [
+    {
+     "model": "serpapi/naver-ai-mode",
+     "ai": "Naver AI Tab",
+     "q": "beauty-fragrance-best-niche-fragrance",
+     "ask": "남들과 다른 독특하고 고급스러운 니치 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "오 드 코롱으로, 꽃향기와 나무 향에 시트러스와 아로마틱한 느낌을 더했어요.",
+     "things": [
+      "pencil",
+      "peel"
+     ],
+     "miss": [
+      "꽃"
+     ]
+    },
+    {
+     "model": "openai/gpt-6-luna",
+     "ai": "GPT-6 Luna",
+     "q": "beauty-fragrance-best-seasonal-fragrance",
+     "ask": "여름에 뿌리기 좋은 시원한 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "소금기 어린 바다 향에 세이지의 우디함이 더해져, 해변 산책 같은 분위기를 내요.",
+     "things": [
+      "pencil"
+     ],
+     "miss": [
+      "바다",
+      "허브"
+     ]
+    },
+    {
+     "model": "google/gemini-3.5-flash-lite",
+     "ai": "Gemini 3.5 Flash-Lite",
+     "q": "perfumes-someone-buying-first-fragrance-ko",
+     "ask": "향수 입문자에게 좋은 향수는?",
+     "week": "2026-12-20",
+     "quote": "바닷가 소금기와 짭조름하면서도 맑은 우디함이 어우러진 향입니다.",
+     "things": [
+      "pencil"
+     ],
+     "miss": [
+      "바다"
+     ]
+    },
+    {
+     "model": "openai/gpt-6-luna",
+     "ai": "GPT-6 Luna",
+     "q": "perfumes-someone-buying-first-fragrance-ko",
+     "ask": "향수 입문자에게 좋은 향수는?",
+     "week": "2026-12-20",
+     "quote": "바닷바람 같은 짭짤함과 세이지의 우디한 향이 어우러져요.",
+     "things": [
+      "pencil"
+     ],
+     "miss": [
+      "바다",
+      "허브"
+     ]
+    },
+    {
+     "model": "google/gemini-3.5-flash-lite",
+     "ai": "Gemini 3.5 Flash-Lite",
+     "q": "beauty-fragrance-best-general",
+     "ask": "남자 향수 인기 있는 거 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "거친 해변의 느낌과 짭조름한 바다 공기, 세련된 우디(세이지)가 조화된 중성적인 향수.",
+     "things": [
+      "pencil"
+     ],
+     "miss": [
+      "바다",
+      "허브"
+     ]
+    },
+    {
+     "model": "serpapi/google-ai-overview",
+     "ai": "Google AI Overviews",
+     "q": "beauty-fragrance-best-general",
+     "ask": "남자 향수 인기 있는 거 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "Cologne: 시원한 바다 소금기와 은은한 우디 향이 조화를 이루어 무겁지 않고 사계절 내내 가볍게 뿌리기 좋습니다.",
+     "things": [
+      "pencil"
+     ],
+     "miss": [
+      "바다"
+     ]
+    },
+    {
+     "model": "serpapi/naver-ai-overview",
+     "ai": "Naver AI Briefing",
+     "q": "beauty-fragrance-best-general",
+     "ask": "남자 향수 인기 있는 거 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "바닷바람의 짭조름함과 부드러운 우디 향이 특징",
+     "things": [
+      "pencil"
+     ],
+     "miss": [
+      "바다"
+     ]
+    },
+    {
+     "model": "google/gemini-3.6-flash",
+     "ai": "Gemini 3.6 Flash",
+     "q": "beauty-fragrance-transactional-niche-fragrance",
+     "ask": "10만원대로 살 수 있는 니치 향수 추천해 줘",
+     "week": "2026-10-25",
+     "quote": "바닷가 바위와 소금 바람, 우디한 흙향이 느껴지는 포근하고 세련된 향.",
+     "things": [
+      "pencil"
+     ],
+     "miss": [
+      "바다"
+     ]
+    }
+   ],
+   "things": [
+    [
+     "pencil",
+     6
+    ],
+    [
+     "peel",
+     1
+    ]
+   ],
+   "miss": [
+    "바다",
+    "허브",
+    "꽃"
+   ]
+  },
+  {
+   "id": "santal-33",
+   "brand": "르 라보",
+   "name": "상탈 33",
+   "slug": "le-labo-santal-33-2",
+   "said": [
+    {
+     "model": "google/gemini-3.5-flash-lite",
+     "ai": "Gemini 3.5 Flash-Lite",
+     "q": "beauty-fragrance-best-seasonal-fragrance-2",
+     "ask": "겨울에 어울리는 따뜻한 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "샌달우드와 시더우드의 크리미하고 드라이한 나무 향에 스파이스와 레더리한 잔향이 더해져 시크하면서도 따뜻한 분위기를 연출합니다.",
+     "things": [
+      "pencil",
+      "incense",
+      "pepper",
+      "wallet"
+     ],
+     "miss": []
+    },
+    {
+     "model": "serpapi/google-ai-overview",
+     "ai": "Google AI Overviews",
+     "q": "beauty-fragrance-best-perfume-types",
+     "ask": "향이 오래가는 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "우디·스파이시 계열로 건조한 나무와 가죽 뉘앙스가 살에 붙으며 은근히 오래가요.",
+     "things": [
+      "pencil",
+      "pepper",
+      "wallet"
+     ],
+     "miss": []
+    },
+    {
+     "model": "google/gemini-3.5-flash-lite",
+     "ai": "Gemini 3.5 Flash-Lite",
+     "q": "beauty-fragrance-best-perfume-types",
+     "ask": "향이 오래가는 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "풍성한 샌달우드(단향)와 가죽 향이 어우러져, 특유의 포근하면서도 진한 잔향이 살에 밀착되어 오래도록 남아 있습니다.",
+     "things": [
+      "incense",
+      "wallet"
+     ],
+     "miss": []
+    },
+    {
+     "model": "serpapi/google-ai-overview",
+     "ai": "Google AI Overviews",
+     "q": "beauty-fragrance-best-general",
+     "ask": "남자 향수 인기 있는 거 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "스모키한 샌달우드와 가죽 향이 어우러진 감각적인 니치 향수로, 흔하지 않고 묵직한 분위기를 연출하고 싶을 때 제격입니다.",
+     "things": [
+      "incense",
+      "wallet"
+     ],
+     "miss": []
+    },
+    {
+     "model": "serpapi/naver-ai-overview",
+     "ai": "Naver AI Briefing",
+     "q": "beauty-fragrance-best-general",
+     "ask": "남자 향수 인기 있는 거 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "샌달우드를 중심으로 한 독특하고 개성 있는 우디 향",
+     "things": [
+      "pencil",
+      "incense"
+     ],
+     "miss": []
+    },
+    {
+     "model": "anthropic/claude-haiku-5.5",
+     "ai": "Claude Haiku 5.5",
+     "q": "beauty-fragrance-best-solid-perfume",
+     "ask": "휴대하기 좋은 고체 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "우디 계열을 좋아하는 분께 추천되는 제품입니다.",
+     "things": [
+      "pencil"
+     ],
+     "miss": []
+    }
+   ],
+   "things": [
+    [
+     "pencil",
+     4
+    ],
+    [
+     "incense",
+     3
+    ],
+    [
+     "wallet",
+     2
+    ],
+    [
+     "pepper",
+     2
+    ]
+   ],
+   "miss": []
+  },
+  {
+   "id": "bleu-de-chanel",
+   "brand": "샤넬",
+   "name": "블루 드 샤넬",
+   "slug": "bleu-de-chanel",
+   "said": [
+    {
+     "model": "anthropic/claude-haiku-5.5",
+     "ai": "Claude Haiku 5.5",
+     "q": "beauty-fragrance-best-perfume-types",
+     "ask": "향이 오래가는 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "레몬, 민트 등 시트러스로 시작해 샌달우드, 베티버, 시더 등 우디 베이스로 이어지는 향입니다.",
+     "things": [
+      "pencil",
+      "peel",
+      "incense",
+      "mint"
+     ],
+     "miss": []
+    },
+    {
+     "model": "google/gemini-3.5-flash-lite",
+     "ai": "Gemini 3.5 Flash-Lite",
+     "q": "beauty-fragrance-best-general",
+     "ask": "남자 향수 인기 있는 거 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "시원한 시트러스로 시작해 고급스러운 우디와 앰버 향으로 마무리됩니다.",
+     "things": [
+      "pencil",
+      "peel"
+     ],
+     "miss": [
+      "앰버"
+     ]
+    },
+    {
+     "model": "openai/gpt-6-luna",
+     "ai": "GPT-6 Luna",
+     "q": "beauty-fragrance-best-general",
+     "ask": "남자 향수 인기 있는 거 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "깔끔한 시트러스·우디 계열.",
+     "things": [
+      "pencil",
+      "peel"
+     ],
+     "miss": []
+    },
+    {
+     "model": "serpapi/google-ai-overview",
+     "ai": "Google AI Overviews",
+     "q": "beauty-fragrance-best-general",
+     "ask": "남자 향수 인기 있는 거 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "오 드 빠르펭: 깔끔한 시트러스에 따뜻한 샌달우드와 앰버 잔향이 더해져 정장이나 오피스 룩에 찰떡같이 어울리는 세련된 데일리 향수입니다.",
+     "things": [
+      "peel",
+      "incense"
+     ],
+     "miss": [
+      "앰버"
+     ]
+    },
+    {
+     "model": "google/gemini-3.5-flash-lite",
+     "ai": "Gemini 3.5 Flash-Lite",
+     "q": "beauty-fragrance-best-perfume-types",
+     "ask": "향이 오래가는 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "샤넬 라인업 중에서도 오드뚜왈렛이나 오드퍼퓸보다 퍼퓸(Parfum) 버전이 훨씬 묵직하고 깊은 우디 아로마틱 향을 내어 지속 시간이 깁니다.",
+     "things": [
+      "pencil"
+     ],
+     "miss": []
+    },
+    {
+     "model": "serpapi/naver-ai-overview",
+     "ai": "Naver AI Briefing",
+     "q": "beauty-fragrance-best-perfume-types",
+     "ask": "향이 오래가는 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "오 드 퍼퓸(EDP)은 오 드 뚜왈렛(EDT)보다 농도가 진해 5 ~ 7시간 이상 은은하게 오래가며 부드러운 우디 잔향이 깊게 남습니다.",
+     "things": [
+      "pencil"
+     ],
+     "miss": []
+    }
+   ],
+   "things": [
+    [
+     "pencil",
+     4
+    ],
+    [
+     "peel",
+     4
+    ],
+    [
+     "incense",
+     2
+    ],
+    [
+     "mint",
+     1
+    ]
+   ],
+   "miss": [
+    "앰버"
+   ]
+  },
+  {
+   "id": "warm-cotton",
+   "brand": "클린",
+   "name": "웜 코튼",
+   "slug": "클린-웜-코튼-edp",
+   "said": [
+    {
+     "model": "serpapi/google-ai-overview",
+     "ai": "Google AI Overviews",
+     "q": "beauty-fragrance-best-scent-family",
+     "ask": "은은한 비누향 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "톡 쏘는 상쾌한 시트러스와 함께 보송보송한 섬유유연제 및 빨래 비누 향이 선명하게 느껴져 깔끔하고 청량한 인상을 줍니다.",
+     "things": [
+      "peel",
+      "towel",
+      "soap"
+     ],
+     "miss": []
+    },
+    {
+     "model": "anthropic/claude-haiku-5.5",
+     "ai": "Claude Haiku 5.5",
+     "q": "beauty-fragrance-best-scent-family",
+     "ask": "은은한 비누향 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "욕조에서 거품 목욕을 하는 듯한 느낌으로 알려져 있고, the definition of a clean, soapy scent라는 평가를 받습니다.",
+     "things": [
+      "towel",
+      "soap"
+     ],
+     "miss": []
+    },
+    {
+     "model": "google/gemini-3.5-flash-lite",
+     "ai": "Gemini 3.5 Flash-Lite",
+     "q": "beauty-fragrance-best-scent-family",
+     "ask": "은은한 비누향 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "뽀송뽀송한 섬유유연제 & 코튼 비누향",
+     "things": [
+      "towel",
+      "soap"
+     ],
+     "miss": []
+    },
+    {
+     "model": "serpapi/google-ai-overview",
+     "ai": "Google AI Overviews",
+     "q": "beauty-fragrance-best-seasonal-fragrance-2",
+     "ask": "겨울에 어울리는 따뜻한 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "과하게 무겁거나 달지 않고 갓 세탁한 이불·니트처럼 편하게 쓰기 좋아 데일리로 손이 가요.",
+     "things": [
+      "towel"
+     ],
+     "miss": []
+    },
+    {
+     "model": "openai/gpt-6-luna",
+     "ai": "GPT-6 Luna",
+     "q": "perfumes-someone-buying-first-fragrance-ko",
+     "ask": "향수 입문자에게 좋은 향수는?",
+     "week": "2026-12-20",
+     "quote": "갓 세탁한 면 시트 같은 포근하고 깨끗한 향이에요.",
+     "things": [
+      "towel"
+     ],
+     "miss": []
+    }
+   ],
+   "things": [
+    [
+     "towel",
+     4
+    ],
+    [
+     "soap",
+     3
+    ],
+    [
+     "peel",
+     1
+    ]
+   ],
+   "miss": []
+  },
+  {
+   "id": "chamo",
+   "brand": "탬버린즈",
+   "name": "카모",
+   "slug": "탬버린즈-퍼퓸-밤-suede-pear-chamo-등",
+   "said": [
+    {
+     "model": "anthropic/claude-haiku-5.5",
+     "ai": "Claude Haiku 5.5",
+     "q": "beauty-fragrance-best-solid-perfume",
+     "ask": "휴대하기 좋은 고체 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "우디·머스크 계열이고, 손목이나 귀밑에 가볍게 바르기 좋습니다.",
+     "things": [
+      "pencil",
+      "towel"
+     ],
+     "miss": []
+    },
+    {
+     "model": "serpapi/naver-ai-mode",
+     "ai": "Naver AI Tab",
+     "q": "beauty-fragrance-best-solid-perfume",
+     "ask": "휴대하기 좋은 고체 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "카모마일과 나무 향을 중심으로",
+     "things": [
+      "pencil"
+     ],
+     "miss": []
+    },
+    {
+     "model": "serpapi/google-ai-mode",
+     "ai": "Google AI Mode",
+     "q": "beauty-fragrance-transactional-niche-fragrance",
+     "ask": "10만원대로 살 수 있는 니치 향수 추천해 줘",
+     "week": "2026-10-25",
+     "quote": "진득한 카모마일과 부드러운 나무결, 달콤한 머스크가 섞여 중독적이고 편안한 잔향을 줍니다.",
+     "things": [
+      "pencil",
+      "towel"
+     ],
+     "miss": []
+    },
+    {
+     "model": "google/gemini-3.6-flash",
+     "ai": "Gemini 3.6 Flash",
+     "q": "beauty-fragrance-transactional-niche-fragrance",
+     "ask": "10만원대로 살 수 있는 니치 향수 추천해 줘",
+     "week": "2026-10-25",
+     "quote": "진득한 카모마일, 꿀처럼 달콤한 국화, 단단한 블론드 우드가 믹스된 포근하고 세련된 향.",
+     "things": [
+      "pencil"
+     ],
+     "miss": []
+    },
+    {
+     "model": "google/gemini-3.7-flash",
+     "ai": "Gemini 3.7 Flash",
+     "q": "perfumes-offer-luxurious-scents-affordable-prices-ko",
+     "ask": "합리적인 가격에 고급스러운 향수는?",
+     "week": "2026-09-27",
+     "quote": "카모마일의 쌉싸름함과 꿀처럼 부드러운 머스크, 블론드 우드의 조화.",
+     "things": [
+      "pencil",
+      "towel"
+     ],
+     "miss": []
+    }
+   ],
+   "things": [
+    [
+     "pencil",
+     5
+    ],
+    [
+     "towel",
+     3
+    ]
+   ],
+   "miss": []
+  },
+  {
+   "id": "by-the-fireplace",
+   "brand": "메종 마르지엘라",
+   "name": "바이 더 파이어플레이스",
+   "slug": "maison-margiela-by-the-fireplace",
+   "said": [
+    {
+     "model": "anthropic/claude-haiku-5.5",
+     "ai": "Claude Haiku 5.5",
+     "q": "beauty-fragrance-best-seasonal-fragrance-2",
+     "ask": "겨울에 어울리는 따뜻한 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "훈제 나무, 구운 밤, 정향, 바닐라 조합으로 산장 벽난로 앞에 있는 듯한 느낌을 줍니다.",
+     "things": [
+      "pencil",
+      "vanilla",
+      "chestnut"
+     ],
+     "miss": []
+    },
+    {
+     "model": "openai/gpt-6-luna",
+     "ai": "GPT-6 Luna",
+     "q": "beauty-fragrance-best-seasonal-fragrance-2",
+     "ask": "겨울에 어울리는 따뜻한 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "구운 밤, 스모키한 나무, 바닐라 느낌.",
+     "things": [
+      "pencil",
+      "vanilla",
+      "chestnut"
+     ],
+     "miss": []
+    },
+    {
+     "model": "serpapi/naver-ai-overview",
+     "ai": "Naver AI Briefing",
+     "q": "beauty-fragrance-best-seasonal-fragrance-2",
+     "ask": "겨울에 어울리는 따뜻한 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "군밤, 바닐라, 스모키 우드의 조합",
+     "things": [
+      "vanilla",
+      "chestnut"
+     ],
+     "miss": []
+    },
+    {
+     "model": "serpapi/google-ai-overview",
+     "ai": "Google AI Overviews",
+     "q": "beauty-fragrance-best-perfume-types",
+     "ask": "향이 오래가는 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "스모키·스위트 계열로 체스트넛과 따뜻한 잔향이 돋보여 가을·겨울에 쓰기 좋습니다.",
+     "things": [
+      "chestnut"
+     ],
+     "miss": []
+    }
+   ],
+   "things": [
+    [
+     "chestnut",
+     4
+    ],
+    [
+     "vanilla",
+     3
+    ],
+    [
+     "pencil",
+     2
+    ]
+   ],
+   "miss": []
+  },
+  {
+   "id": "tacit",
+   "brand": "이솝",
+   "name": "테싯",
+   "slug": "이솝-테싯",
+   "said": [
+    {
+     "model": "anthropic/claude-haiku-5.5",
+     "ai": "Claude Haiku 5.5",
+     "q": "beauty-fragrance-best-seasonal-fragrance",
+     "ask": "여름에 뿌리기 좋은 시원한 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "흔한 레몬 대신 유자와 바질이 어우러진 개성 있는 아로마틱 향입니다.",
+     "things": [
+      "peel"
+     ],
+     "miss": [
+      "허브"
+     ]
+    },
+    {
+     "model": "openai/gpt-6-luna",
+     "ai": "GPT-6 Luna",
+     "q": "beauty-fragrance-best-seasonal-fragrance",
+     "ask": "여름에 뿌리기 좋은 시원한 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "유자·바질·베티버 조합이라 상큼하면서도 풀잎처럼 차분해요.",
+     "things": [
+      "peel"
+     ],
+     "miss": [
+      "허브"
+     ]
+    },
+    {
+     "model": "serpapi/google-ai-overview",
+     "ai": "Google AI Overviews",
+     "q": "beauty-fragrance-transactional-niche-fragrance",
+     "ask": "10만원대로 살 수 있는 니치 향수 추천해 줘",
+     "week": "2026-10-25",
+     "quote": "시트러스 향으로 시작해 마음이 편안해지는 유자, 바질, 그리고 묵직한 우디 향으로 이어집니다.",
+     "things": [
+      "pencil",
+      "peel"
+     ],
+     "miss": [
+      "허브"
+     ]
+    },
+    {
+     "model": "serpapi/naver-ai-overview",
+     "ai": "Naver AI Briefing",
+     "q": "beauty-fragrance-transactional-niche-fragrance",
+     "ask": "10만원대로 살 수 있는 니치 향수 추천해 줘",
+     "week": "2026-10-25",
+     "quote": "바질과 유자의 싱그러움, 숲속 같은 편안함",
+     "things": [
+      "peel"
+     ],
+     "miss": [
+      "허브"
+     ]
+    }
+   ],
+   "things": [
+    [
+     "peel",
+     4
+    ],
+    [
+     "pencil",
+     1
+    ]
+   ],
+   "miss": [
+    "허브"
+   ]
+  },
+  {
+   "id": "tobacco-vanille",
+   "brand": "톰 포드",
+   "name": "토바코 바닐",
+   "slug": "tom-ford-tobacco-vanille-2",
+   "said": [
+    {
+     "model": "anthropic/claude-haiku-5.5",
+     "ai": "Claude Haiku 5.5",
+     "q": "beauty-fragrance-best-seasonal-fragrance-2",
+     "ask": "겨울에 어울리는 따뜻한 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "담배잎, 향신료, 통카빈, 코코아, 바닐라가 어우러집니다.",
+     "things": [
+      "vanilla"
+     ],
+     "miss": [
+      "담배 잎"
+     ]
+    },
+    {
+     "model": "google/gemini-3.5-flash-lite",
+     "ai": "Gemini 3.5 Flash-Lite",
+     "q": "beauty-fragrance-best-seasonal-fragrance-2",
+     "ask": "겨울에 어울리는 따뜻한 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "묵직한 토바코(담배 잎) 향과 진하고 달콤한 바닐라, 향신료가 블렌딩된 향수입니다.",
+     "things": [
+      "vanilla"
+     ],
+     "miss": [
+      "담배 잎"
+     ]
+    },
+    {
+     "model": "openai/gpt-6-luna",
+     "ai": "GPT-6 Luna",
+     "q": "beauty-fragrance-best-seasonal-fragrance-2",
+     "ask": "겨울에 어울리는 따뜻한 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "담뱃잎·바닐라·생강·코코아가 어우러진 묵직한 향이라, 추운 날 저녁이나 특별한 자리에 추천해요.",
+     "things": [
+      "vanilla"
+     ],
+     "miss": [
+      "담배 잎"
+     ]
+    },
+    {
+     "model": "serpapi/naver-ai-overview",
+     "ai": "Naver AI Briefing",
+     "q": "beauty-fragrance-best-seasonal-fragrance-2",
+     "ask": "겨울에 어울리는 따뜻한 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "따뜻한 담배 잎의 스모키함과 바닐라, 카카오의 달콤함",
+     "things": [
+      "vanilla"
+     ],
+     "miss": [
+      "담배 잎"
+     ]
+    }
+   ],
+   "things": [
+    [
+     "vanilla",
+     4
+    ]
+   ],
+   "miss": [
+    "담배 잎"
+   ]
+  },
+  {
+   "id": "mirto-di-panarea",
+   "brand": "아쿠아 디 파르마",
+   "name": "미르토 디 파나레아",
+   "slug": "아쿠아-디-파르마-미르토-디-파나레아",
+   "said": [
+    {
+     "model": "serpapi/google-ai-overview",
+     "ai": "Google AI Overviews",
+     "q": "beauty-fragrance-best-seasonal-fragrance",
+     "ask": "여름에 뿌리기 좋은 시원한 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "상큼한 레몬·베르가못 시트러스에 바질과 바다 노트가 더해져 청량하고 쾌활한 지중해 휴양지를 떠올리게 합니다.",
+     "things": [
+      "peel",
+      "earlgrey"
+     ],
+     "miss": [
+      "바다",
+      "허브"
+     ]
+    },
+    {
+     "model": "google/gemini-3.6-flash",
+     "ai": "Gemini 3.6 Flash",
+     "q": "beauty-fragrance-transactional-niche-fragrance",
+     "ask": "10만원대로 살 수 있는 니치 향수 추천해 줘",
+     "week": "2026-10-25",
+     "quote": "이탈리아 지중해 바닷바람과 청량한 시트러스, 은은한 고급 비누 향.",
+     "things": [
+      "peel",
+      "soap"
+     ],
+     "miss": [
+      "바다"
+     ]
+    },
+    {
+     "model": "serpapi/google-ai-overview",
+     "ai": "Google AI Overviews",
+     "q": "beauty-fragrance-transactional-niche-fragrance",
+     "ask": "10만원대로 살 수 있는 니치 향수 추천해 줘",
+     "week": "2026-10-25",
+     "quote": "상큼한 이탈리아 시트러스와 미르토(도금양), 해풍의 청량함이 가득 담긴 향수입니다.",
+     "things": [
+      "peel"
+     ],
+     "miss": [
+      "바다"
+     ]
+    }
+   ],
+   "things": [
+    [
+     "peel",
+     2
+    ],
+    [
+     "earlgrey",
+     1
+    ],
+    [
+     "soap",
+     1
+    ]
+   ],
+   "miss": [
+    "바다",
+    "허브"
+   ]
+  },
+  {
+   "id": "sauvage-elixir",
+   "brand": "디올",
+   "name": "소바쥬 엘릭서",
+   "slug": "디올-소바주-엘릭시르",
+   "said": [
+    {
+     "model": "openai/gpt-6-luna",
+     "ai": "GPT-6 Luna",
+     "q": "beauty-fragrance-best-perfume-types",
+     "ask": "향이 오래가는 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "스파이시한 자몽과 라벤더, 우디 향.",
+     "things": [
+      "pencil",
+      "peel",
+      "pepper"
+     ],
+     "miss": [
+      "라벤더"
+     ]
+    },
+    {
+     "model": "google/gemini-3.5-flash-lite",
+     "ai": "Gemini 3.5 Flash-Lite",
+     "q": "beauty-fragrance-best-perfume-types",
+     "ask": "향이 오래가는 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "일반 소바주 라인과 비교할 수 없을 정도로 고농축된 스파이시, 라벤더, 우디 향입니다.",
+     "things": [
+      "pencil",
+      "pepper"
+     ],
+     "miss": [
+      "라벤더"
+     ]
+    },
+    {
+     "model": "serpapi/google-ai-overview",
+     "ai": "Google AI Overviews",
+     "q": "beauty-fragrance-best-perfume-types",
+     "ask": "향이 오래가는 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "아로매틱·우디 계열로 초고농도 느낌의 지속력과 확산력이 꼽히는 대표 주자예요.",
+     "things": [
+      "pencil"
+     ],
+     "miss": []
+    }
+   ],
+   "things": [
+    [
+     "pencil",
+     3
+    ],
+    [
+     "pepper",
+     2
+    ],
+    [
+     "peel",
+     1
+    ]
+   ],
+   "miss": [
+    "라벤더"
+   ]
+  },
+  {
+   "id": "artisan",
+   "brand": "존 바바토스",
+   "name": "아티산",
+   "slug": "john-varvatos-artisan",
+   "said": [
+    {
+     "model": "google/gemini-3.5-flash-lite",
+     "ai": "Gemini 3.5 Flash-Lite",
+     "q": "perfumes-someone-buying-first-fragrance-ko",
+     "ask": "향수 입문자에게 좋은 향수는?",
+     "week": "2026-12-20",
+     "quote": "상큼한 시트러스로 시작해 은은한 우디 잔향으로 끝나 부담 없이 쓰기 좋습니다.",
+     "things": [
+      "pencil",
+      "peel"
+     ],
+     "miss": []
+    },
+    {
+     "model": "serpapi/naver-ai-mode",
+     "ai": "Naver AI Tab",
+     "q": "beauty-fragrance-best-general",
+     "ask": "남자 향수 인기 있는 거 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "감귤과 오렌지꽃 향이 어우러져 산뜻한 향을 선호하는 분께 잘 맞아요.",
+     "things": [
+      "peel"
+     ],
+     "miss": [
+      "꽃"
+     ]
+    },
+    {
+     "model": "anthropic/claude-sonnet-5",
+     "ai": "Claude Sonnet 5",
+     "q": "perfumes-offer-luxurious-scents-affordable-prices-ko",
+     "ask": "합리적인 가격에 고급스러운 향수는?",
+     "week": "2026-09-27",
+     "quote": "이국적인 재료들이 만드는 복합적이고 세련된 중간향이 특징이며, 따뜻한 우디에 담배잎의 건조함과 머스크의 관능미가 절묘한 조화를 이루어 가격 대비 매우 고급스러운 느낌을 줍니다.",
+     "things": [
+      "pencil",
+      "towel"
+     ],
+     "miss": [
+      "담배 잎"
+     ]
+    }
+   ],
+   "things": [
+    [
+     "pencil",
+     2
+    ],
+    [
+     "peel",
+     2
+    ],
+    [
+     "towel",
+     1
+    ]
+   ],
+   "miss": [
+    "꽃",
+    "담배 잎"
+   ]
+  },
+  {
+   "id": "jazz-club",
+   "brand": "메종 마르지엘라",
+   "name": "재즈 클럽",
+   "slug": "maison-margiela-replica-jazz-club",
+   "said": [
+    {
+     "model": "google/gemini-3.5-flash-lite",
+     "ai": "Gemini 3.5 Flash-Lite",
+     "q": "beauty-fragrance-best-seasonal-fragrance-2",
+     "ask": "겨울에 어울리는 따뜻한 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "묵직한 우디 노트에 달콤한 럼(Rum)과 담배 잎(토바코) 향이 감도는 바이브 있는 향수입니다.",
+     "things": [
+      "pencil"
+     ],
+     "miss": [
+      "술",
+      "담배 잎"
+     ]
+    },
+    {
+     "model": "google/gemini-3.6-flash",
+     "ai": "Gemini 3.6 Flash",
+     "q": "beauty-fragrance-transactional-niche-fragrance",
+     "ask": "10만원대로 살 수 있는 니치 향수 추천해 줘",
+     "week": "2026-10-25",
+     "quote": "럼과 칵테일, 타바코, 바닐라가 어우러진 따뜻하고 스모키한 우디 향.",
+     "things": [
+      "pencil",
+      "vanilla"
+     ],
+     "miss": [
+      "술",
+      "담배 잎"
+     ]
+    },
+    {
+     "model": "openai/gpt-5.6-luna",
+     "ai": "GPT-5.6 Luna",
+     "q": "perfumes-offer-luxurious-scents-affordable-prices-ko",
+     "ask": "합리적인 가격에 고급스러운 향수는?",
+     "week": "2026-09-27",
+     "quote": "럼, 담배잎, 우디 향이 섞인 분위기 있는 향",
+     "things": [
+      "pencil"
+     ],
+     "miss": [
+      "술",
+      "담배 잎"
+     ]
+    }
+   ],
+   "things": [
+    [
+     "pencil",
+     3
+    ],
+    [
+     "vanilla",
+     1
+    ]
+   ],
+   "miss": [
+    "술",
+    "담배 잎"
+   ]
+  },
+  {
+   "id": "freesia",
+   "brand": "산타 마리아 노벨라",
+   "name": "프리지아",
+   "slug": "산타마리아노벨라-프리지아",
+   "said": [
+    {
+     "model": "serpapi/google-ai-overview",
+     "ai": "Google AI Overviews",
+     "q": "beauty-fragrance-best-scent-family",
+     "ask": "은은한 비누향 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "맑고 투명한 프리지아 생화 향에 뽀송한 파우더리 비누 잔향이 더해져 방금 샤워하고 나온 듯 단정하고 우아한 느낌을 줍니다.",
+     "things": [
+      "soap",
+      "powder"
+     ],
+     "miss": [
+      "꽃"
+     ]
+    },
+    {
+     "model": "google/gemini-3.5-flash-lite",
+     "ai": "Gemini 3.5 Flash-Lite",
+     "q": "beauty-fragrance-best-scent-family",
+     "ask": "은은한 비누향 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "깨끗하고 싱그러운 꽃비누향의 정석.",
+     "things": [
+      "soap"
+     ],
+     "miss": [
+      "꽃"
+     ]
+    },
+    {
+     "model": "google/gemini-3.6-flash",
+     "ai": "Gemini 3.6 Flash",
+     "q": "beauty-fragrance-transactional-niche-fragrance",
+     "ask": "10만원대로 살 수 있는 니치 향수 추천해 줘",
+     "week": "2026-10-25",
+     "quote": "파우더리하면서도 깨끗하고 고급스러운 비누 향.",
+     "things": [
+      "soap",
+      "powder"
+     ],
+     "miss": []
+    }
+   ],
+   "things": [
+    [
+     "soap",
+     3
+    ],
+    [
+     "powder",
+     2
+    ]
+   ],
+   "miss": [
+    "꽃"
+   ]
+  },
+  {
+   "id": "lime-basil-mandarin",
+   "brand": "조 말론 런던",
+   "name": "라임 바질 앤 만다린",
+   "slug": "조말론-라임-바질-앤-맨다린",
+   "said": [
+    {
+     "model": "anthropic/claude-haiku-5.5",
+     "ai": "Claude Haiku 5.5",
+     "q": "beauty-fragrance-best-seasonal-fragrance",
+     "ask": "여름에 뿌리기 좋은 시원한 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "라임에 바질의 허브향이 더해져 달콤하지 않고 세련되고 청량한 느낌을 줍니다.",
+     "things": [
+      "peel"
+     ],
+     "miss": [
+      "허브"
+     ]
+    },
+    {
+     "model": "google/gemini-3.5-flash-lite",
+     "ai": "Gemini 3.5 Flash-Lite",
+     "q": "beauty-fragrance-best-seasonal-fragrance",
+     "ask": "여름에 뿌리기 좋은 시원한 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "톡 쏘는 라임과 알싸한 바질, 만다린이 조화된 향.",
+     "things": [
+      "peel"
+     ],
+     "miss": [
+      "허브"
+     ]
+    },
+    {
+     "model": "openai/gpt-6-luna",
+     "ai": "GPT-6 Luna",
+     "q": "beauty-fragrance-transactional-niche-fragrance",
+     "ask": "10만원대로 살 수 있는 니치 향수 추천해 줘",
+     "week": "2026-10-25",
+     "quote": "시트러스 계열의 깔끔하고 경쾌한 향을 원할 때 추천해요.",
+     "things": [
+      "peel"
+     ],
+     "miss": []
+    }
+   ],
+   "things": [
+    [
+     "peel",
+     3
+    ]
+   ],
+   "miss": [
+    "허브"
+   ]
+  },
+  {
+   "id": "light-blue",
+   "brand": "돌체앤가바나",
+   "name": "라이트 블루",
+   "slug": "돌체앤가바나-라이트-블루",
+   "said": [
+    {
+     "model": "anthropic/claude-haiku-5.5",
+     "ai": "Claude Haiku 5.5",
+     "q": "beauty-fragrance-best-seasonal-fragrance",
+     "ask": "여름에 뿌리기 좋은 시원한 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "시칠리아 레몬과 사과 향 위에 부드러운 시더와 머스크가 얹힌 구성으로, 데일리로 쓰기 쉬운 시트러스 향입니다.",
+     "things": [
+      "pencil",
+      "peel",
+      "towel",
+      "apple"
+     ],
+     "miss": []
+    },
+    {
+     "model": "serpapi/naver-ai-mode",
+     "ai": "Naver AI Tab",
+     "q": "beauty-fragrance-best-seasonal-fragrance",
+     "ask": "여름에 뿌리기 좋은 시원한 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "처음 뿌렸을 때 사과와 시트러스 향이 느껴지고, 시간이 지나면 자스민과 대나무 향이 올라와요.",
+     "things": [
+      "pencil",
+      "peel",
+      "apple"
+     ],
+     "miss": [
+      "꽃"
+     ]
+    }
+   ],
+   "things": [
+    [
+     "pencil",
+     2
+    ],
+    [
+     "peel",
+     2
+    ],
+    [
+     "apple",
+     2
+    ],
+    [
+     "towel",
+     1
+    ]
+   ],
+   "miss": [
+    "꽃"
+   ]
+  },
+  {
+   "id": "layton",
+   "brand": "퍼퓸 드 말리",
+   "name": "레이튼",
+   "slug": "parfums-de-marly-layton-2",
+   "said": [
+    {
+     "model": "google/gemini-3.5-flash-lite",
+     "ai": "Gemini 3.5 Flash-Lite",
+     "q": "beauty-fragrance-best-niche-fragrance",
+     "ask": "남들과 다른 독특하고 고급스러운 니치 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "그중 '레이튼'은 달콤한 바닐라와 사과의 과즙미로 시작해 고급스러운 우디와 스파이시함으로 마무리되어 남녀 모두에게 매혹적으로 다가갑니다.",
+     "things": [
+      "pencil",
+      "vanilla",
+      "pepper",
+      "apple"
+     ],
+     "miss": [
+      "라벤더"
+     ]
+    },
+    {
+     "model": "google/gemini-3.5-flash-lite",
+     "ai": "Gemini 3.5 Flash-Lite",
+     "q": "beauty-fragrance-best-perfume-types",
+     "ask": "향이 오래가는 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "사과, 바닐라, 카다몬 등의 향신료가 조화를 이루는 오리엔탈 푸제르 계열로, 바닐라와 레진(수지) 베이스 덕분에 10시간 이상 거뜬히 지속됩니다.",
+     "things": [
+      "vanilla",
+      "apple"
+     ],
+     "miss": []
+    }
+   ],
+   "things": [
+    [
+     "vanilla",
+     1
+    ],
+    [
+     "apple",
+     1
+    ],
+    [
+     "pencil",
+     1
+    ],
+    [
+     "pepper",
+     1
+    ]
+   ],
+   "miss": [
+    "라벤더"
+   ]
+  },
+  {
+   "id": "hibiscus-mahajad",
+   "brand": "메종 크리벨리",
+   "name": "히비스커스 마하자드",
+   "slug": "hibiscus-mahajád",
+   "said": [
+    {
+     "model": "openai/gpt-6-luna",
+     "ai": "GPT-6 Luna",
+     "q": "beauty-fragrance-best-niche-fragrance",
+     "ask": "남들과 다른 독특하고 고급스러운 니치 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "히비스커스 차와 장미의 화려함에 민트, 바닐라, 가죽이 어우러져요.",
+     "things": [
+      "vanilla",
+      "wallet",
+      "mint"
+     ],
+     "miss": [
+      "꽃"
+     ]
+    },
+    {
+     "model": "serpapi/naver-ai-overview",
+     "ai": "Naver AI Briefing",
+     "q": "beauty-fragrance-best-niche-fragrance",
+     "ask": "남들과 다른 독특하고 고급스러운 니치 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "이국적인 꽃 향과 스파이스의 조화",
+     "things": [
+      "pepper"
+     ],
+     "miss": [
+      "꽃"
+     ]
+    }
+   ],
+   "things": [
+    [
+     "vanilla",
+     1
+    ],
+    [
+     "wallet",
+     1
+    ],
+    [
+     "mint",
+     1
+    ],
+    [
+     "pepper",
+     1
+    ]
+   ],
+   "miss": [
+    "꽃"
+   ]
+  },
+  {
+   "id": "sauvage",
+   "brand": "디올",
+   "name": "소바쥬",
+   "slug": "소바쥬-오-드-뚜왈렛-오-드-퍼퓸",
+   "said": [
+    {
+     "model": "google/gemini-3.5-flash-lite",
+     "ai": "Gemini 3.5 Flash-Lite",
+     "q": "beauty-fragrance-best-general",
+     "ask": "남자 향수 인기 있는 거 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "강렬한 스파이시함과 청량한 베르가못, 묵직한 우디함이 어우러져 남성미를 극대화해주는 향수.",
+     "things": [
+      "pencil",
+      "earlgrey",
+      "pepper"
+     ],
+     "miss": []
+    },
+    {
+     "model": "serpapi/google-ai-overview",
+     "ai": "Google AI Overviews",
+     "q": "beauty-fragrance-best-general",
+     "ask": "남자 향수 인기 있는 거 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "상쾌한 베르가못과 스파이시한 우디 노트가 어우러져 호불호가 적고 남자다운 매력을 가장 직관적으로 보여주는 스테디셀러입니다.",
+     "things": [
+      "pencil",
+      "earlgrey",
+      "pepper"
+     ],
+     "miss": []
+    }
+   ],
+   "things": [
+    [
+     "pencil",
+     2
+    ],
+    [
+     "earlgrey",
+     2
+    ],
+    [
+     "pepper",
+     2
+    ]
+   ],
+   "miss": []
+  },
+  {
+   "id": "legend",
+   "brand": "몽블랑",
+   "name": "레전드",
+   "slug": "몽블랑-레전드-오-드-뚜왈렛",
+   "said": [
+    {
+     "model": "google/gemini-3.5-flash-lite",
+     "ai": "Gemini 3.5 Flash-Lite",
+     "q": "beauty-fragrance-best-general",
+     "ask": "남자 향수 인기 있는 거 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "프레시한 라벤더와 과일 향 조합으로 시작해 남성적인 머스크 우디향으로 이어지는 클래식한 향수.",
+     "things": [
+      "pencil",
+      "towel"
+     ],
+     "miss": [
+      "라벤더"
+     ]
+    },
+    {
+     "model": "serpapi/naver-ai-mode",
+     "ai": "Naver AI Tab",
+     "q": "beauty-fragrance-best-general",
+     "ask": "남자 향수 인기 있는 거 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "시트러스와 우디 향이 어우러져 차분한 향을 원하는 분께 추천합니다.",
+     "things": [
+      "pencil",
+      "peel"
+     ],
+     "miss": []
+    }
+   ],
+   "things": [
+    [
+     "pencil",
+     2
+    ],
+    [
+     "towel",
+     1
+    ],
+    [
+     "peel",
+     1
+    ]
+   ],
+   "miss": [
+    "라벤더"
+   ]
+  },
+  {
+   "id": "explorer",
+   "brand": "몽블랑",
+   "name": "익스플로러",
+   "slug": "몽블랑-익스플로러",
+   "said": [
+    {
+     "model": "openai/gpt-6-luna",
+     "ai": "GPT-6 Luna",
+     "q": "beauty-fragrance-best-general",
+     "ask": "남자 향수 인기 있는 거 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "베르가못·우디·레더 느낌의 차분한 향.",
+     "things": [
+      "pencil",
+      "earlgrey",
+      "wallet"
+     ],
+     "miss": []
+    },
+    {
+     "model": "anthropic/claude-sonnet-5",
+     "ai": "Claude Sonnet 5",
+     "q": "perfumes-offer-luxurious-scents-affordable-prices-ko",
+     "ask": "합리적인 가격에 고급스러운 향수는?",
+     "week": "2026-09-27",
+     "quote": "레더의 고급스러운 스모키함이 올라오면서 풍부한 향의 레이어 형성되는 것이 특징이고, 베이스 노트로 술라웨시 패출리, 앰브록시스, 아키갈라우드가 사용되어 파출리의 흙내음과 앰브록시스의 따뜻함이 만드는 신비로운 잔향이 고급스러운 인상을 줍니다.",
+     "things": [
+      "wallet"
+     ],
+     "miss": [
+      "앰버"
+     ]
+    }
+   ],
+   "things": [
+    [
+     "wallet",
+     2
+    ],
+    [
+     "pencil",
+     1
+    ],
+    [
+     "earlgrey",
+     1
+    ]
+   ],
+   "miss": [
+    "앰버"
+   ]
+  },
+  {
+   "id": "aventus",
+   "brand": "크리드",
+   "name": "어벤투스",
+   "slug": "creed-aventus-eau-de-parfum-100ml",
+   "said": [
+    {
+     "model": "serpapi/google-ai-overview",
+     "ai": "Google AI Overviews",
+     "q": "beauty-fragrance-best-general",
+     "ask": "남자 향수 인기 있는 거 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "상큼한 파인애플·베르가못 과일 향으로 시작해 고급스러운 우디 머스크로 마무리되며, 특별한 날 존재감을 드러내기 좋은 하이엔드 향수입니다.",
+     "things": [
+      "pencil",
+      "earlgrey",
+      "towel"
+     ],
+     "miss": [
+      "과일"
+     ]
+    },
+    {
+     "model": "serpapi/naver-ai-overview",
+     "ai": "Naver AI Briefing",
+     "q": "beauty-fragrance-best-general",
+     "ask": "남자 향수 인기 있는 거 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "파인애플과 블랙커런트의 프루티함과 우디한 마무리가 특징",
+     "things": [
+      "pencil"
+     ],
+     "miss": [
+      "과일"
+     ]
+    }
+   ],
+   "things": [
+    [
+     "pencil",
+     2
+    ],
+    [
+     "earlgrey",
+     1
+    ],
+    [
+     "towel",
+     1
+    ]
+   ],
+   "miss": [
+    "과일"
+   ]
+  },
+  {
+   "id": "santal-cream",
+   "brand": "논픽션",
+   "name": "상탈 크림",
+   "slug": "논픽션-상탈-크림",
+   "said": [
+    {
+     "model": "google/gemini-3.6-flash",
+     "ai": "Gemini 3.6 Flash",
+     "q": "beauty-fragrance-transactional-niche-fragrance",
+     "ask": "10만원대로 살 수 있는 니치 향수 추천해 줘",
+     "week": "2026-10-25",
+     "quote": "신선한 스파이스와 세드라, 부드러운 샌달우드가 어우러진 은은한 우디 향.",
+     "things": [
+      "pencil",
+      "incense",
+      "pepper"
+     ],
+     "miss": []
+    },
+    {
+     "model": "google/gemini-3.7-flash",
+     "ai": "Gemini 3.7 Flash",
+     "q": "perfumes-offer-luxurious-scents-affordable-prices-ko",
+     "ask": "합리적인 가격에 고급스러운 향수는?",
+     "week": "2026-09-27",
+     "quote": "베티버, 샌달우드, 카다멈이 어우러진 차분하고 부드러운 우디 향.",
+     "things": [
+      "pencil",
+      "incense"
+     ],
+     "miss": []
+    }
+   ],
+   "things": [
+    [
+     "pencil",
+     2
+    ],
+    [
+     "incense",
+     2
+    ],
+    [
+     "pepper",
+     1
+    ]
+   ],
+   "miss": []
+  },
+  {
+   "id": "cool-water",
+   "brand": "다비도프",
+   "name": "쿨 워터",
+   "slug": "쿨-워터",
+   "said": [
+    {
+     "model": "anthropic/claude-haiku-5.5",
+     "ai": "Claude Haiku 5.5",
+     "q": "beauty-fragrance-best-seasonal-fragrance",
+     "ask": "여름에 뿌리기 좋은 시원한 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "민트와 라벤더 느낌의 청량함이 특징입니다.",
+     "things": [
+      "mint"
+     ],
+     "miss": [
+      "꽃",
+      "라벤더"
+     ]
+    },
+    {
+     "model": "serpapi/naver-ai-mode",
+     "ai": "Naver AI Tab",
+     "q": "beauty-fragrance-best-seasonal-fragrance",
+     "ask": "여름에 뿌리기 좋은 시원한 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "머스크 향이 특징입니다.",
+     "things": [
+      "towel"
+     ],
+     "miss": []
+    }
+   ],
+   "things": [
+    [
+     "mint",
+     1
+    ],
+    [
+     "towel",
+     1
+    ]
+   ],
+   "miss": [
+    "꽃",
+    "라벤더"
+   ]
+  },
+  {
+   "id": "miss-dior-blooming-bouquet",
+   "brand": "디올",
+   "name": "미스 디올 블루밍 부케",
+   "slug": "블루밍-부케-blooming-bouquet",
+   "said": [
+    {
+     "model": "google/gemini-3.5-flash-lite",
+     "ai": "Gemini 3.5 Flash-Lite",
+     "q": "perfumes-someone-buying-first-fragrance-ko",
+     "ask": "향수 입문자에게 좋은 향수는?",
+     "week": "2026-12-20",
+     "quote": "잔잔한 작약과 장미향, 화이트 머스크가 어우러져 사랑스럽고 화사한 분위기를 내는 입문용 베스트셀러입니다.",
+     "things": [
+      "towel"
+     ],
+     "miss": [
+      "꽃"
+     ]
+    },
+    {
+     "model": "serpapi/google-ai-overview",
+     "ai": "Google AI Overviews",
+     "q": "perfumes-someone-buying-first-fragrance-ko",
+     "ask": "향수 입문자에게 좋은 향수는?",
+     "week": "2026-12-20",
+     "quote": "베르가못의 싱그러움에 로즈와 피오니가 어우러진 맑은 플로럴 향 (글로우픽 9qsma6aqLZ6BqtsPnZHX0AI31 및 화해 9qsma6aqLZ6BqtsPnZHX0AI32 상위권 스테디셀러)",
+     "things": [
+      "earlgrey"
+     ],
+     "miss": [
+      "꽃"
+     ]
+    }
+   ],
+   "things": [
+    [
+     "towel",
+     1
+    ],
+    [
+     "earlgrey",
+     1
+    ]
+   ],
+   "miss": [
+    "꽃"
+   ]
+  },
+  {
+   "id": "portrait-of-a-lady",
+   "brand": "프레데릭 말",
+   "name": "포트레이트 오브 어 레이디",
+   "slug": "portrait-of-a-lady",
+   "said": [
+    {
+     "model": "google/gemini-3.5-flash-lite",
+     "ai": "Gemini 3.5 Flash-Lite",
+     "q": "beauty-fragrance-best-niche-fragrance",
+     "ask": "남들과 다른 독특하고 고급스러운 니치 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "흔한 생화 장미 향이 아니라, 깊고 어두운 다크 장미 향에 스모키한 인센스(향)와 알싸한 스파이스가 섞여 있어 매우 고혹적입니다.",
+     "things": [
+      "incense",
+      "pepper"
+     ],
+     "miss": [
+      "꽃",
+      "과일"
+     ]
+    },
+    {
+     "model": "serpapi/naver-ai-overview",
+     "ai": "Naver AI Briefing",
+     "q": "beauty-fragrance-best-niche-fragrance",
+     "ask": "남들과 다른 독특하고 고급스러운 니치 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "묵직하면서도 우아한 장미 향에 스파이시함이 느껴져 깊이 있는 존재감을 선사합니다.",
+     "things": [
+      "pepper"
+     ],
+     "miss": [
+      "꽃"
+     ]
+    }
+   ],
+   "things": [
+    [
+     "pepper",
+     2
+    ],
+    [
+     "incense",
+     1
+    ]
+   ],
+   "miss": [
+    "꽃",
+    "과일"
+   ]
+  },
+  {
+   "id": "cotton-hug",
+   "brand": "포맨트",
+   "name": "코튼허그",
+   "slug": "포맨트-시그니처-퍼퓸-코튼허그",
+   "said": [
+    {
+     "model": "google/gemini-3.5-flash-lite",
+     "ai": "Gemini 3.5 Flash-Lite",
+     "q": "beauty-fragrance-best-general",
+     "ask": "남자 향수 인기 있는 거 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "포근한 코튼 향에 은은한 비누 향과 머스크가 섞여 있습니다.",
+     "things": [
+      "towel",
+      "soap"
+     ],
+     "miss": []
+    },
+    {
+     "model": "anthropic/claude-sonnet-5",
+     "ai": "Claude Sonnet 5",
+     "q": "perfumes-offer-luxurious-scents-affordable-prices-ko",
+     "ask": "합리적인 가격에 고급스러운 향수는?",
+     "week": "2026-09-27",
+     "quote": "한국인 취향의 깔끔한 비누향 계열로, 한국인이 선호하는 깔끔한 비누향을 완벽하게 구현한 국산 브랜드 제품입니다.",
+     "things": [
+      "soap"
+     ],
+     "miss": []
+    }
+   ],
+   "things": [
+    [
+     "soap",
+     2
+    ],
+    [
+     "towel",
+     1
+    ]
+   ],
+   "miss": []
+  },
+  {
+   "id": "reserve-skin",
+   "brand": "클린",
+   "name": "리저브 스킨",
+   "slug": "clean-reserve-skin",
+   "said": [
+    {
+     "model": "anthropic/claude-haiku-5.5",
+     "ai": "Claude Haiku 5.5",
+     "q": "beauty-fragrance-best-scent-family",
+     "ask": "은은한 비누향 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "Soft musks blend with praline and tonka bean, creating a sensual clean scent 설명처럼 부드러운 머스크에 따뜻한 바닐라·통카빈 느낌이 더해진 향입니다.",
+     "things": [
+      "towel",
+      "vanilla"
+     ],
+     "miss": []
+    },
+    {
+     "model": "openai/gpt-5.6-luna",
+     "ai": "GPT-5.6 Luna",
+     "q": "perfumes-offer-luxurious-scents-affordable-prices-ko",
+     "ask": "합리적인 가격에 고급스러운 향수는?",
+     "week": "2026-09-27",
+     "quote": "부드러운 머스크, 바닐라, 포근한 피부 향",
+     "things": [
+      "towel",
+      "vanilla"
+     ],
+     "miss": []
+    }
+   ],
+   "things": [
+    [
+     "towel",
+     2
+    ],
+    [
+     "vanilla",
+     2
+    ]
+   ],
+   "miss": []
+  },
+  {
+   "id": "fico-di-amalfi",
+   "brand": "아쿠아 디 파르마",
+   "name": "피코 디 아말피",
+   "slug": "아쿠아-디-파르마-피코-디-아말피",
+   "said": [
+    {
+     "model": "google/gemini-3.5-flash-lite",
+     "ai": "Gemini 3.5 Flash-Lite",
+     "q": "beauty-fragrance-best-seasonal-fragrance",
+     "ask": "여름에 뿌리기 좋은 시원한 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "이탈리아 아말피 해안의 무화과 나무와 상큼한 시트러스가 어우러진 향.",
+     "things": [
+      "peel"
+     ],
+     "miss": [
+      "무화과"
+     ]
+    },
+    {
+     "model": "google/gemini-3.6-flash",
+     "ai": "Gemini 3.6 Flash",
+     "q": "beauty-fragrance-transactional-niche-fragrance",
+     "ask": "10만원대로 살 수 있는 니치 향수 추천해 줘",
+     "week": "2026-10-25",
+     "quote": "달콤 쌉싸름한 무화과 열매와 잎의 향에 시트러스가 더해진 상큼한 향.",
+     "things": [
+      "peel"
+     ],
+     "miss": [
+      "무화과"
+     ]
+    }
+   ],
+   "things": [
+    [
+     "peel",
+     2
+    ]
+   ],
+   "miss": [
+    "무화과"
+   ]
+  },
+  {
+   "id": "libre-intense",
+   "brand": "입생로랑",
+   "name": "리브르 인텐스",
+   "slug": "ysl-리브르-인텐스",
+   "said": [
+    {
+     "model": "openai/gpt-6-luna",
+     "ai": "GPT-6 Luna",
+     "q": "beauty-fragrance-best-perfume-types",
+     "ask": "향이 오래가는 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "오렌지 블라썸·라벤더에 따뜻한 바닐라 느낌.",
+     "things": [
+      "vanilla"
+     ],
+     "miss": [
+      "라벤더"
+     ]
+    },
+    {
+     "model": "openai/gpt-6-luna",
+     "ai": "GPT-6 Luna",
+     "q": "beauty-fragrance-best-seasonal-fragrance-2",
+     "ask": "겨울에 어울리는 따뜻한 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "오키드와 앰버를 중심으로 통카빈·바닐라가 더해져, 달콤함에 세련된 꽃향을 원할 때 잘 어울려요.",
+     "things": [
+      "vanilla"
+     ],
+     "miss": [
+      "꽃",
+      "앰버"
+     ]
+    }
+   ],
+   "things": [
+    [
+     "vanilla",
+     1
+    ]
+   ],
+   "miss": [
+    "라벤더",
+    "꽃",
+    "앰버"
+   ]
+  },
+  {
+   "id": "english-pear-freesia",
+   "brand": "조 말론 런던",
+   "name": "잉글리쉬 페어 앤 프리지아",
+   "slug": "조-말론-jo-malone-english-pear-freesia",
+   "said": [
+    {
+     "model": "google/gemini-3.5-flash-lite",
+     "ai": "Gemini 3.5 Flash-Lite",
+     "q": "perfumes-someone-buying-first-fragrance-ko",
+     "ask": "향수 입문자에게 좋은 향수는?",
+     "week": "2026-12-20",
+     "quote": "싱그러운 배의 과즙 느낌과 프리지아의 꽃향기가 조화된 향입니다.",
+     "things": [
+      "pear"
+     ],
+     "miss": [
+      "꽃"
+     ]
+    },
+    {
+     "model": "openai/gpt-5.6-luna",
+     "ai": "GPT-5.6 Luna",
+     "q": "perfumes-offer-luxurious-scents-affordable-prices-ko",
+     "ask": "합리적인 가격에 고급스러운 향수는?",
+     "week": "2026-09-27",
+     "quote": "배의 달콤함과 프리지어의 산뜻한 꽃향",
+     "things": [
+      "pear"
+     ],
+     "miss": [
+      "꽃"
+     ]
+    }
+   ],
+   "things": [
+    [
+     "pear",
+     2
+    ]
+   ],
+   "miss": [
+    "꽃"
+   ]
+  },
+  {
+   "id": "glow-by-jlo",
+   "brand": "제니퍼 로페즈",
+   "name": "글로우 바이 제이로",
+   "slug": "제니퍼로페즈-글로우-바이-제이로-오-드-뚜왈렛",
+   "said": [
+    {
+     "model": "serpapi/naver-ai-mode",
+     "ai": "Naver AI Tab",
+     "q": "beauty-fragrance-best-scent-family",
+     "ask": "은은한 비누향 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "여자 데일리향수 손예진 향수 살냄새 비누향 은은한향 100ml",
+     "things": [
+      "soap"
+     ],
+     "miss": []
+    },
+    {
+     "model": "serpapi/naver-ai-overview",
+     "ai": "Naver AI Briefing",
+     "q": "beauty-fragrance-best-scent-family",
+     "ask": "은은한 비누향 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "오 드 뚜왈렛은 샤워 직후처럼 깨끗한 향이 나는 비누향으로 추천됩니다.",
+     "things": [
+      "soap"
+     ],
+     "miss": []
+    }
+   ],
+   "things": [
+    [
+     "soap",
+     2
+    ]
+   ],
+   "miss": []
+  },
+  {
+   "id": "알파무드-리치앤위스키",
+   "brand": "",
+   "name": "알파무드 리치앤위스키",
+   "slug": "알파무드-리치앤위스키",
+   "said": [
+    {
+     "model": "serpapi/naver-ai-mode",
+     "ai": "Naver AI Tab",
+     "q": "beauty-fragrance-best-general",
+     "ask": "남자 향수 인기 있는 거 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "오렌지와 레드페퍼로 시작해 바닐라와 샌달우드로 이어져요.",
+     "things": [
+      "pencil",
+      "peel",
+      "vanilla",
+      "incense",
+      "pepper"
+     ],
+     "miss": []
+    }
+   ],
+   "things": [
+    [
+     "pencil",
+     1
+    ],
+    [
+     "peel",
+     1
+    ],
+    [
+     "vanilla",
+     1
+    ],
+    [
+     "incense",
+     1
+    ],
+    [
+     "pepper",
+     1
+    ]
+   ],
+   "miss": []
+  },
+  {
+   "id": "berga-sandal",
+   "brand": "탬버린즈",
+   "name": "버가샌달",
+   "slug": "탬버린즈-버가샌달",
+   "said": [
+    {
+     "model": "serpapi/naver-ai-mode",
+     "ai": "Naver AI Tab",
+     "q": "beauty-fragrance-best-solid-perfume",
+     "ask": "휴대하기 좋은 고체 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "버가샌달은 베르가못과 라임의 상큼함에 샌달우드와 가죽 향이 더해진 제품이에요.",
+     "things": [
+      "peel",
+      "earlgrey",
+      "incense",
+      "wallet"
+     ],
+     "miss": []
+    }
+   ],
+   "things": [
+    [
+     "peel",
+     1
+    ],
+    [
+     "earlgrey",
+     1
+    ],
+    [
+     "incense",
+     1
+    ],
+    [
+     "wallet",
+     1
+    ]
+   ],
+   "miss": []
+  },
+  {
+   "id": "after-bath",
+   "brand": "센녹",
+   "name": "애프터 배스",
+   "slug": "센녹-sennoc-애프터-배스-after-bath",
+   "said": [
+    {
+     "model": "google/gemini-3.5-flash-lite",
+     "ai": "Gemini 3.5 Flash-Lite",
+     "q": "beauty-fragrance-best-scent-family",
+     "ask": "은은한 비누향 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "베르가못의 산뜻함 뒤로 파우더리한 아이리스와 샌들우드가 어우러져, 햇살이 드는 아침에 부드러운 타월로 몸을 감싼 듯한 포근함을 줍니다.",
+     "things": [
+      "earlgrey",
+      "soap",
+      "incense",
+      "powder"
+     ],
+     "miss": [
+      "꽃"
+     ]
+    }
+   ],
+   "things": [
+    [
+     "earlgrey",
+     1
+    ],
+    [
+     "soap",
+     1
+    ],
+    [
+     "incense",
+     1
+    ],
+    [
+     "powder",
+     1
+    ]
+   ],
+   "miss": [
+    "꽃"
+   ]
+  },
+  {
+   "id": "waterlily-tea-dress",
+   "brand": "자라 × 조 러브스",
+   "name": "워터릴리 티 드레스",
+   "slug": "자라-조-러브스-워터릴리-티-드레스",
+   "said": [
+    {
+     "model": "google/gemini-3.7-flash",
+     "ai": "Gemini 3.7 Flash",
+     "q": "perfumes-offer-luxurious-scents-affordable-prices-ko",
+     "ask": "합리적인 가격에 고급스러운 향수는?",
+     "week": "2026-09-27",
+     "quote": "베르가못, 스피어민트, 머스크가 어우러진 싱그럽고 청초한 그린 플로럴.",
+     "things": [
+      "peel",
+      "earlgrey",
+      "towel",
+      "mint"
+     ],
+     "miss": [
+      "꽃"
+     ]
+    }
+   ],
+   "things": [
+    [
+     "peel",
+     1
+    ],
+    [
+     "earlgrey",
+     1
+    ],
+    [
+     "towel",
+     1
+    ],
+    [
+     "mint",
+     1
+    ]
+   ],
+   "miss": [
+    "꽃"
+   ]
+  },
+  {
+   "id": "베르니엘-와일드플라워",
+   "brand": "",
+   "name": "베르니엘 와일드플라워",
+   "slug": "베르니엘-와일드플라워",
+   "said": [
+    {
+     "model": "serpapi/naver-ai-mode",
+     "ai": "Naver AI Tab",
+     "q": "beauty-fragrance-transactional-niche-fragrance",
+     "ask": "10만원대로 살 수 있는 니치 향수 추천해 줘",
+     "week": "2026-10-25",
+     "quote": "플로럴·시트러스·우디·바닐라·화이트 머스크를 경험할 수 있는 남녀 공용 디스커버리 세트예요.",
+     "things": [
+      "pencil",
+      "peel",
+      "towel",
+      "vanilla"
+     ],
+     "miss": [
+      "꽃"
+     ]
+    }
+   ],
+   "things": [
+    [
+     "pencil",
+     1
+    ],
+    [
+     "peel",
+     1
+    ],
+    [
+     "towel",
+     1
+    ],
+    [
+     "vanilla",
+     1
+    ]
+   ],
+   "miss": [
+    "꽃"
+   ]
+  },
+  {
+   "id": "eternity-women",
+   "brand": "캘빈클라인",
+   "name": "이터니티 우먼",
+   "slug": "calvin-klein-eternity-for-women-edp",
+   "said": [
+    {
+     "model": "anthropic/claude-haiku-5.5",
+     "ai": "Claude Haiku 5.5",
+     "q": "beauty-fragrance-best-perfume-types",
+     "ask": "향이 오래가는 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "그린, 프리지아, 시트러스 노트로 시작해 꽃향이 이어지고, 머스크, 샌달우드, 앰버, 패츌리 베이스로 따뜻하게 마무리됩니다.",
+     "things": [
+      "peel",
+      "towel",
+      "incense"
+     ],
+     "miss": [
+      "꽃",
+      "앰버"
+     ]
+    }
+   ],
+   "things": [
+    [
+     "peel",
+     1
+    ],
+    [
+     "towel",
+     1
+    ],
+    [
+     "incense",
+     1
+    ]
+   ],
+   "miss": [
+    "꽃",
+    "앰버"
+   ]
+  },
+  {
+   "id": "버버리-터치-포맨",
+   "brand": "",
+   "name": "버버리 터치 포맨",
+   "slug": "버버리-터치-포맨",
+   "said": [
+    {
+     "model": "serpapi/naver-ai-mode",
+     "ai": "Naver AI Tab",
+     "q": "beauty-fragrance-best-general",
+     "ask": "남자 향수 인기 있는 거 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "꽃향기와 시트러스, 우디, 머스크가 어우러져요.",
+     "things": [
+      "pencil",
+      "peel",
+      "towel"
+     ],
+     "miss": [
+      "꽃"
+     ]
+    }
+   ],
+   "things": [
+    [
+     "pencil",
+     1
+    ],
+    [
+     "peel",
+     1
+    ],
+    [
+     "towel",
+     1
+    ]
+   ],
+   "miss": [
+    "꽃"
+   ]
+  },
+  {
+   "id": "amazing-grace",
+   "brand": "필로소피",
+   "name": "어메이징 그레이스",
+   "slug": "필로소피-어메이징-그레이스-edp",
+   "said": [
+    {
+     "model": "serpapi/google-ai-overview",
+     "ai": "Google AI Overviews",
+     "q": "beauty-fragrance-best-scent-family",
+     "ask": "은은한 비누향 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "연한 레몬워터의 산뜻함 뒤로 보드라운 꽃비누와 머스크 향이 과하지 않게 남아 향수 입문자도 부담 없이 뿌릴 수 있습니다.",
+     "things": [
+      "peel",
+      "towel",
+      "soap"
+     ],
+     "miss": []
+    }
+   ],
+   "things": [
+    [
+     "peel",
+     1
+    ],
+    [
+     "towel",
+     1
+    ],
+    [
+     "soap",
+     1
+    ]
+   ],
+   "miss": []
+  },
+  {
+   "id": "아뜰리에페이-마이스킨-벗-베터",
+   "brand": "",
+   "name": "아뜰리에페이 마이스킨 벗 베터",
+   "slug": "아뜰리에페이-마이스킨-벗-베터",
+   "said": [
+    {
+     "model": "serpapi/naver-ai-mode",
+     "ai": "Naver AI Tab",
+     "q": "beauty-fragrance-best-scent-family",
+     "ask": "은은한 비누향 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "꽃향과 머스크에 시트러스와 과일 향이 더해진 오 드 퍼퓸이에요.",
+     "things": [
+      "peel",
+      "towel",
+      "soap"
+     ],
+     "miss": [
+      "꽃"
+     ]
+    }
+   ],
+   "things": [
+    [
+     "peel",
+     1
+    ],
+    [
+     "towel",
+     1
+    ],
+    [
+     "soap",
+     1
+    ]
+   ],
+   "miss": [
+    "꽃"
+   ]
+  },
+  {
+   "id": "susie-salmon",
+   "brand": "그랑핸드",
+   "name": "수지 살몬",
+   "slug": "그랑핸드-수지-살몬",
+   "said": [
+    {
+     "model": "google/gemini-3.7-flash",
+     "ai": "Gemini 3.7 Flash",
+     "q": "perfumes-offer-luxurious-scents-affordable-prices-ko",
+     "ask": "합리적인 가격에 고급스러운 향수는?",
+     "week": "2026-09-27",
+     "quote": "달콤한 사과·복숭아와 은은한 화이트 플로럴, 부드러운 머스크.",
+     "things": [
+      "towel",
+      "soap",
+      "apple"
+     ],
+     "miss": [
+      "꽃",
+      "과일"
+     ]
+    }
+   ],
+   "things": [
+    [
+     "towel",
+     1
+    ],
+    [
+     "soap",
+     1
+    ],
+    [
+     "apple",
+     1
+    ]
+   ],
+   "miss": [
+    "꽃",
+    "과일"
+   ]
+  },
+  {
+   "id": "ebony-wood",
+   "brand": "자라 × 조 러브스",
+   "name": "에보니 우드",
+   "slug": "자라-조-러브스-에보니-우드",
+   "said": [
+    {
+     "model": "google/gemini-3.7-flash",
+     "ai": "Gemini 3.7 Flash",
+     "q": "perfumes-offer-luxurious-scents-affordable-prices-ko",
+     "ask": "합리적인 가격에 고급스러운 향수는?",
+     "week": "2026-09-27",
+     "quote": "핑크페퍼, 정향(클로브), 흑단목의 스파이시하고 묵직한 우디 바닐라.",
+     "things": [
+      "pencil",
+      "vanilla",
+      "pepper"
+     ],
+     "miss": []
+    }
+   ],
+   "things": [
+    [
+     "pencil",
+     1
+    ],
+    [
+     "vanilla",
+     1
+    ],
+    [
+     "pepper",
+     1
+    ]
+   ],
+   "miss": []
+  },
+  {
+   "id": "케이니치-오그레이스",
+   "brand": "",
+   "name": "케이니치 오그레이스",
+   "slug": "케이니치-오그레이스",
+   "said": [
+    {
+     "model": "serpapi/naver-ai-mode",
+     "ai": "Naver AI Tab",
+     "q": "beauty-fragrance-transactional-niche-fragrance",
+     "ask": "10만원대로 살 수 있는 니치 향수 추천해 줘",
+     "week": "2026-10-25",
+     "quote": "자몽과 오렌지의 상큼함으로 시작해 자스민과 장미를 거쳐 바닐라와 머스크로 이어져요.",
+     "things": [
+      "peel",
+      "towel",
+      "vanilla"
+     ],
+     "miss": [
+      "꽃"
+     ]
+    }
+   ],
+   "things": [
+    [
+     "peel",
+     1
+    ],
+    [
+     "towel",
+     1
+    ],
+    [
+     "vanilla",
+     1
+    ]
+   ],
+   "miss": [
+    "꽃"
+   ]
+  },
+  {
+   "id": "프레드릭엠-우보쥬르",
+   "brand": "",
+   "name": "프레드릭엠 우보쥬르",
+   "slug": "프레드릭엠-우보쥬르",
+   "said": [
+    {
+     "model": "serpapi/naver-ai-mode",
+     "ai": "Naver AI Tab",
+     "q": "beauty-fragrance-transactional-niche-fragrance",
+     "ask": "10만원대로 살 수 있는 니치 향수 추천해 줘",
+     "week": "2026-10-25",
+     "quote": "플로럴·시트러스·우디·머스크",
+     "things": [
+      "pencil",
+      "peel",
+      "towel"
+     ],
+     "miss": [
+      "꽃"
+     ]
+    }
+   ],
+   "things": [
+    [
+     "pencil",
+     1
+    ],
+    [
+     "peel",
+     1
+    ],
+    [
+     "towel",
+     1
+    ]
+   ],
+   "miss": [
+    "꽃"
+   ]
+  },
+  {
+   "id": "acqua-di-gio",
+   "brand": "조르지오 아르마니",
+   "name": "아쿠아 디 지오",
+   "slug": "아쿠아-디-지오",
+   "said": [
+    {
+     "model": "anthropic/claude-haiku-5.5",
+     "ai": "Claude Haiku 5.5",
+     "q": "beauty-fragrance-best-seasonal-fragrance",
+     "ask": "여름에 뿌리기 좋은 시원한 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "시트러스와 바다 노트, 그리고 가벼운 머스크 잔향이 있어 깔끔하고 자극이 적은 여름 향을 원하면 고르기 좋습니다.",
+     "things": [
+      "peel",
+      "towel"
+     ],
+     "miss": [
+      "바다"
+     ]
+    }
+   ],
+   "things": [
+    [
+     "peel",
+     1
+    ],
+    [
+     "towel",
+     1
+    ]
+   ],
+   "miss": [
+    "바다"
+   ]
+  },
+  {
+   "id": "eau-des-sens",
+   "brand": "딥티크",
+   "name": "오 데 썽",
+   "slug": "diptyque-eau-de-sens",
+   "said": [
+    {
+     "model": "google/gemini-3.5-flash-lite",
+     "ai": "Gemini 3.5 Flash-Lite",
+     "q": "beauty-fragrance-best-seasonal-fragrance",
+     "ask": "여름에 뿌리기 좋은 시원한 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "오렌지 나무의 잎, 껍질, 꽃에서 나는 향을 모두 담아 쌉쌀하면서도 비누처럼 깨끗하게 떨어지는 매력적인 시트러스 플로럴 향입니다.",
+     "things": [
+      "peel",
+      "soap"
+     ],
+     "miss": [
+      "꽃"
+     ]
+    }
+   ],
+   "things": [
+    [
+     "peel",
+     1
+    ],
+    [
+     "soap",
+     1
+    ]
+   ],
+   "miss": [
+    "꽃"
+   ]
+  },
+  {
+   "id": "dior-homme-cologne",
+   "brand": "디올",
+   "name": "옴므 코롱",
+   "slug": "디올-옴므-코롱",
+   "said": [
+    {
+     "model": "openai/gpt-6-luna",
+     "ai": "GPT-6 Luna",
+     "q": "beauty-fragrance-best-seasonal-fragrance",
+     "ask": "여름에 뿌리기 좋은 시원한 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "자몽꽃을 중심으로 한 시트러스·머스크 계열이라, 더운 날 가볍고 단정한 느낌을 원할 때 좋아요.",
+     "things": [
+      "peel",
+      "towel"
+     ],
+     "miss": []
+    }
+   ],
+   "things": [
+    [
+     "peel",
+     1
+    ],
+    [
+     "towel",
+     1
+    ]
+   ],
+   "miss": []
+  },
+  {
+   "id": "chance-eau-fraiche",
+   "brand": "샤넬",
+   "name": "샹스 오 프레쉬",
+   "slug": "샤넬-샹스-오-프레쉬",
+   "said": [
+    {
+     "model": "openai/gpt-6-luna",
+     "ai": "GPT-6 Luna",
+     "q": "beauty-fragrance-best-seasonal-fragrance",
+     "ask": "여름에 뿌리기 좋은 시원한 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "시트론으로 시작해 재스민과 우디 노트로 이어져요.",
+     "things": [
+      "pencil",
+      "peel"
+     ],
+     "miss": [
+      "꽃"
+     ]
+    }
+   ],
+   "things": [
+    [
+     "pencil",
+     1
+    ],
+    [
+     "peel",
+     1
+    ]
+   ],
+   "miss": [
+    "꽃"
+   ]
+  },
+  {
+   "id": "polo-blue",
+   "brand": "랄프로렌",
+   "name": "폴로 블루",
+   "slug": "랄프로렌-폴로-블루",
+   "said": [
+    {
+     "model": "serpapi/naver-ai-mode",
+     "ai": "Naver AI Tab",
+     "q": "beauty-fragrance-best-seasonal-fragrance",
+     "ask": "여름에 뿌리기 좋은 시원한 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "오렌지와 베르가못 향이",
+     "things": [
+      "peel",
+      "earlgrey"
+     ],
+     "miss": []
+    }
+   ],
+   "things": [
+    [
+     "peel",
+     1
+    ],
+    [
+     "earlgrey",
+     1
+    ]
+   ],
+   "miss": []
+  },
+  {
+   "id": "bergamote-22",
+   "brand": "르 라보",
+   "name": "베르가못 22",
+   "slug": "르라보-베르가못-22",
+   "said": [
+    {
+     "model": "serpapi/naver-ai-overview",
+     "ai": "Naver AI Briefing",
+     "q": "beauty-fragrance-best-seasonal-fragrance",
+     "ask": "여름에 뿌리기 좋은 시원한 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "베르가못의 시원하고 쌉싸름한 시트러스가 중심이며, 아침 공기 같은 맑고 세련된 분위기를 줍니다.",
+     "things": [
+      "peel",
+      "earlgrey"
+     ],
+     "miss": []
+    }
+   ],
+   "things": [
+    [
+     "peel",
+     1
+    ],
+    [
+     "earlgrey",
+     1
+    ]
+   ],
+   "miss": []
+  },
+  {
+   "id": "virgin-island-water",
+   "brand": "크리드",
+   "name": "버진 아일랜드 워터",
+   "slug": "크리드-버진-아일랜드-워터",
+   "said": [
+    {
+     "model": "serpapi/naver-ai-overview",
+     "ai": "Naver AI Briefing",
+     "q": "beauty-fragrance-best-seasonal-fragrance",
+     "ask": "여름에 뿌리기 좋은 시원한 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "라임과 베르가못으로 시원하게 시작하며 코코넛이 더해져 카리브해 휴양지 같은 이국적인 분위기를 연출합니다.",
+     "things": [
+      "peel",
+      "earlgrey"
+     ],
+     "miss": []
+    }
+   ],
+   "things": [
+    [
+     "peel",
+     1
+    ],
+    [
+     "earlgrey",
+     1
+    ]
+   ],
+   "miss": []
+  },
+  {
+   "id": "orpheon",
+   "brand": "딥티크",
+   "name": "오르페옹 고체 향수",
+   "slug": "diptyque-orphéon-solid",
+   "said": [
+    {
+     "model": "anthropic/claude-haiku-5.5",
+     "ai": "Claude Haiku 5.5",
+     "q": "beauty-fragrance-best-solid-perfume",
+     "ask": "휴대하기 좋은 고체 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "우디하고 파우더리한 분위기를 원하는 분께 어울리며, 차분한 저녁 분위기에 맞춰 쓰기 좋다고 소개됩니다.",
+     "things": [
+      "pencil",
+      "powder"
+     ],
+     "miss": []
+    }
+   ],
+   "things": [
+    [
+     "pencil",
+     1
+    ],
+    [
+     "powder",
+     1
+    ]
+   ],
+   "miss": []
+  },
+  {
+   "id": "karma-solid",
+   "brand": "러쉬",
+   "name": "카마 고체 향수",
+   "slug": "러쉬-카마-솔리드-퍼퓸",
+   "said": [
+    {
+     "model": "openai/gpt-6-luna",
+     "ai": "GPT-6 Luna",
+     "q": "beauty-fragrance-best-solid-perfume",
+     "ask": "휴대하기 좋은 고체 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "오렌지와 파촐리, 소나무가 어우러진 이국적인 향이에요.",
+     "things": [
+      "pencil",
+      "peel"
+     ],
+     "miss": []
+    }
+   ],
+   "things": [
+    [
+     "pencil",
+     1
+    ],
+    [
+     "peel",
+     1
+    ]
+   ],
+   "miss": []
+  },
+  {
+   "id": "botari",
+   "brand": "탬버린즈",
+   "name": "보타리",
+   "slug": "탬버린즈-퍼퓸-밤-보타리",
+   "said": [
+    {
+     "model": "serpapi/naver-ai-mode",
+     "ai": "Naver AI Tab",
+     "q": "beauty-fragrance-best-solid-perfume",
+     "ask": "휴대하기 좋은 고체 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "머스크 향을 좋아한다면 보타리가 잘 맞아요.",
+     "things": [
+      "pencil",
+      "towel"
+     ],
+     "miss": []
+    }
+   ],
+   "things": [
+    [
+     "pencil",
+     1
+    ],
+    [
+     "towel",
+     1
+    ]
+   ],
+   "miss": []
+  },
+  {
+   "id": "le-male",
+   "brand": "장 폴 고티에",
+   "name": "르 말",
+   "slug": "le-male",
+   "said": [
+    {
+     "model": "anthropic/claude-haiku-5.5",
+     "ai": "Claude Haiku 5.5",
+     "q": "beauty-fragrance-best-perfume-types",
+     "ask": "향이 오래가는 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "라벤더, 바닐라, 샌달우드, 앰버 등이 들어간 향으로, 바닐라와 앰버 계열이라 비교적 오래 가는 편입니다.",
+     "things": [
+      "vanilla",
+      "incense"
+     ],
+     "miss": [
+      "앰버",
+      "라벤더"
+     ]
+    }
+   ],
+   "things": [
+    [
+     "vanilla",
+     1
+    ],
+    [
+     "incense",
+     1
+    ]
+   ],
+   "miss": [
+    "앰버",
+    "라벤더"
+   ]
+  },
+  {
+   "id": "eclat-darpege",
+   "brand": "랑방",
+   "name": "에끌라 드 아르페쥬",
+   "slug": "랑방-에끌라-드-아르페쥬",
+   "said": [
+    {
+     "model": "serpapi/naver-ai-mode",
+     "ai": "Naver AI Tab",
+     "q": "beauty-fragrance-best-perfume-types",
+     "ask": "향이 오래가는 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "꽃향기와 머스크 향에 시트러스의 상큼함이 더해진 오드퍼퓸이에요.",
+     "things": [
+      "peel",
+      "towel"
+     ],
+     "miss": [
+      "꽃"
+     ]
+    }
+   ],
+   "things": [
+    [
+     "peel",
+     1
+    ],
+    [
+     "towel",
+     1
+    ]
+   ],
+   "miss": [
+    "꽃"
+   ]
+  },
+  {
+   "id": "fleur-de-peau",
+   "brand": "딥티크",
+   "name": "플레르 드 뽀",
+   "slug": "딥티크-플뢰르-드-포-fleur-de-peau-edp",
+   "said": [
+    {
+     "model": "google/gemini-3.5-flash-lite",
+     "ai": "Gemini 3.5 Flash-Lite",
+     "q": "beauty-fragrance-best-seasonal-fragrance-2",
+     "ask": "겨울에 어울리는 따뜻한 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "포근한 파우더리함과 센슈얼한 머스크가 어우러져 마치 본인의 체온과 자연스럽게 섞이는 듯한 고급스러운 살냄새를 냅니다.",
+     "things": [
+      "towel",
+      "powder"
+     ],
+     "miss": []
+    }
+   ],
+   "things": [
+    [
+     "towel",
+     1
+    ],
+    [
+     "powder",
+     1
+    ]
+   ],
+   "miss": []
+  },
+  {
+   "id": "white-suede",
+   "brand": "톰 포드",
+   "name": "화이트 스웨이드",
+   "slug": "tom-ford-white-suede",
+   "said": [
+    {
+     "model": "google/gemini-3.5-flash-lite",
+     "ai": "Gemini 3.5 Flash-Lite",
+     "q": "beauty-fragrance-best-seasonal-fragrance-2",
+     "ask": "겨울에 어울리는 따뜻한 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "부드러운 스웨이드 가죽 향에 따뜻한 머스크와 장미 향이 더해져 포근하면서도 세련된 매력을 줍니다.",
+     "things": [
+      "towel",
+      "wallet"
+     ],
+     "miss": [
+      "꽃"
+     ]
+    }
+   ],
+   "things": [
+    [
+     "towel",
+     1
+    ],
+    [
+     "wallet",
+     1
+    ]
+   ],
+   "miss": [
+    "꽃"
+   ]
+  },
+  {
+   "id": "warm-cashmere",
+   "brand": "필로소피",
+   "name": "프레쉬 크림 웜 캐시미어",
+   "slug": "필로소피-프레쉬-크림-웜-캐시미어-philosophy-fresh-cream-warm-cashmere",
+   "said": [
+    {
+     "model": "google/gemini-3.5-flash-lite",
+     "ai": "Gemini 3.5 Flash-Lite",
+     "q": "beauty-fragrance-best-seasonal-fragrance-2",
+     "ask": "겨울에 어울리는 따뜻한 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "포근한 바닐라와 따뜻한 캐시미어 우드가 섞여 달콤하면서도 포근한 스웨터 속에 파묻힌 듯한 편안함을 주는 가성비 좋은 겨울 향수입니다.",
+     "things": [
+      "pencil",
+      "vanilla"
+     ],
+     "miss": []
+    }
+   ],
+   "things": [
+    [
+     "pencil",
+     1
+    ],
+    [
+     "vanilla",
+     1
+    ]
+   ],
+   "miss": []
+  },
+  {
+   "id": "bal-dafrique",
+   "brand": "바이레도",
+   "name": "발 다프리크",
+   "slug": "바이레도-발다프리크",
+   "said": [
+    {
+     "model": "serpapi/google-ai-overview",
+     "ai": "Google AI Overviews",
+     "q": "beauty-fragrance-best-seasonal-fragrance-2",
+     "ask": "겨울에 어울리는 따뜻한 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "첫 향은 비교적 가볍게 시작해 우디·머스크 잔향으로 넘어가서, 진한 향수 특유의 답답함을 피하고 싶을 때 좋아요.",
+     "things": [
+      "pencil",
+      "towel"
+     ],
+     "miss": []
+    }
+   ],
+   "things": [
+    [
+     "pencil",
+     1
+    ],
+    [
+     "towel",
+     1
+    ]
+   ],
+   "miss": []
+  },
+  {
+   "id": "cashmere-mist",
+   "brand": "도나 카란",
+   "name": "캐시미어 미스트",
+   "slug": "도나카렌-캐시미어-미스트",
+   "said": [
+    {
+     "model": "serpapi/naver-ai-mode",
+     "ai": "Naver AI Tab",
+     "q": "beauty-fragrance-best-seasonal-fragrance-2",
+     "ask": "겨울에 어울리는 따뜻한 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "가을 화이트 플로럴 우디 머스크 따뜻한 포근한 향",
+     "things": [
+      "pencil",
+      "towel"
+     ],
+     "miss": [
+      "꽃"
+     ]
+    }
+   ],
+   "things": [
+    [
+     "pencil",
+     1
+    ],
+    [
+     "towel",
+     1
+    ]
+   ],
+   "miss": [
+    "꽃"
+   ]
+  },
+  {
+   "id": "orange-bitters",
+   "brand": "조 말론 런던",
+   "name": "오렌지 비터스",
+   "slug": "조말론-오렌지-비터스",
+   "said": [
+    {
+     "model": "serpapi/naver-ai-overview",
+     "ai": "Naver AI Briefing",
+     "q": "beauty-fragrance-best-seasonal-fragrance-2",
+     "ask": "겨울에 어울리는 따뜻한 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "오렌지의 상큼함과 샌달우드, 앰버의 따뜻한 잔향 대비",
+     "things": [
+      "peel",
+      "incense"
+     ],
+     "miss": [
+      "앰버"
+     ]
+    }
+   ],
+   "things": [
+    [
+     "peel",
+     1
+    ],
+    [
+     "incense",
+     1
+    ]
+   ],
+   "miss": [
+    "앰버"
+   ]
+  },
+  {
+   "id": "green-tea",
+   "brand": "엘리자베스 아덴",
+   "name": "그린티",
+   "slug": "elizabeth-arden-green-tea-2",
+   "said": [
+    {
+     "model": "openai/gpt-6-luna",
+     "ai": "GPT-6 Luna",
+     "q": "perfumes-someone-buying-first-fragrance-ko",
+     "ask": "향수 입문자에게 좋은 향수는?",
+     "week": "2026-12-20",
+     "quote": "레몬·베르가못과 녹차 느낌의 상쾌한 향이라 부담이 적어요.",
+     "things": [
+      "peel",
+      "earlgrey"
+     ],
+     "miss": []
+    }
+   ],
+   "things": [
+    [
+     "peel",
+     1
+    ],
+    [
+     "earlgrey",
+     1
+    ]
+   ],
+   "miss": []
+  },
+  {
+   "id": "wulong-cha",
+   "brand": "니샤네",
+   "name": "우롱차",
+   "slug": "nishane-wūlóng-chá",
+   "said": [
+    {
+     "model": "anthropic/claude-haiku-5.5",
+     "ai": "Claude Haiku 5.5",
+     "q": "beauty-fragrance-best-niche-fragrance",
+     "ask": "남들과 다른 독특하고 고급스러운 니치 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "차 향 계열로, 시트러스, 차, 머스크 노트의 상쾌한 향이라 흔한 향수와 확실히 다릅니다.",
+     "things": [
+      "peel",
+      "towel"
+     ],
+     "miss": []
+    }
+   ],
+   "things": [
+    [
+     "peel",
+     1
+    ],
+    [
+     "towel",
+     1
+    ]
+   ],
+   "miss": []
+  },
+  {
+   "id": "millesime-imperial",
+   "brand": "크리드",
+   "name": "밀레지움 임페리얼",
+   "slug": "밀레지움-임페리얼",
+   "said": [
+    {
+     "model": "google/gemini-3.5-flash-lite",
+     "ai": "Gemini 3.5 Flash-Lite",
+     "q": "beauty-fragrance-best-niche-fragrance",
+     "ask": "남들과 다른 독특하고 고급스러운 니치 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "씨 노트(바다 소금), 베르가못, 샌달우드, 아이리스",
+     "things": [
+      "earlgrey",
+      "incense"
+     ],
+     "miss": [
+      "꽃",
+      "바다"
+     ]
+    }
+   ],
+   "things": [
+    [
+     "earlgrey",
+     1
+    ],
+    [
+     "incense",
+     1
+    ]
+   ],
+   "miss": [
+    "꽃",
+    "바다"
+   ]
+  },
+  {
+   "id": "angels-share",
+   "brand": "킬리안",
+   "name": "엔젤스 셰어",
+   "slug": "엔젤스-셰어",
+   "said": [
+    {
+     "model": "google/gemini-3.5-flash-lite",
+     "ai": "Gemini 3.5 Flash-Lite",
+     "q": "beauty-fragrance-best-niche-fragrance",
+     "ask": "남들과 다른 독특하고 고급스러운 니치 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "코니악(Cognac), 시나몬, 오크나무, 통카토마, 바닐라",
+     "things": [
+      "pencil",
+      "vanilla"
+     ],
+     "miss": [
+      "술"
+     ]
+    }
+   ],
+   "things": [
+    [
+     "pencil",
+     1
+    ],
+    [
+     "vanilla",
+     1
+    ]
+   ],
+   "miss": [
+    "술"
+   ]
+  },
+  {
+   "id": "guidance-46",
+   "brand": "아무아쥬",
+   "name": "가이던스 46",
+   "slug": "아모아쥬-가이던스-46-amouage-guidance-46",
+   "said": [
+    {
+     "model": "openai/gpt-6-luna",
+     "ai": "GPT-6 Luna",
+     "q": "beauty-fragrance-best-niche-fragrance",
+     "ask": "남들과 다른 독특하고 고급스러운 니치 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "배와 헤이즐넛의 달콤함에 장미, 유향, 샌들우드가 겹치는 화려하고 관능적인 향입니다.",
+     "things": [
+      "incense",
+      "pear"
+     ],
+     "miss": [
+      "꽃"
+     ]
+    }
+   ],
+   "things": [
+    [
+     "incense",
+     1
+    ],
+    [
+     "pear",
+     1
+    ]
+   ],
+   "miss": [
+    "꽃"
+   ]
+  },
+  {
+   "id": "the-moon",
+   "brand": "프레데릭 말",
+   "name": "더 문",
+   "slug": "frédéric-malle-the-moon",
+   "said": [
+    {
+     "model": "openai/gpt-6-luna",
+     "ai": "GPT-6 Luna",
+     "q": "beauty-fragrance-best-niche-fragrance",
+     "ask": "남들과 다른 독특하고 고급스러운 니치 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "라즈베리·리치의 과일 향에 장미, 우드, 가죽, 인센스가 더해진 짙고 풍성한 향입니다.",
+     "things": [
+      "incense",
+      "wallet"
+     ],
+     "miss": [
+      "꽃",
+      "과일"
+     ]
+    }
+   ],
+   "things": [
+    [
+     "incense",
+     1
+    ],
+    [
+     "wallet",
+     1
+    ]
+   ],
+   "miss": [
+    "꽃",
+    "과일"
+   ]
+  },
+  {
+   "id": "smoking-hot",
+   "brand": "킬리안",
+   "name": "스모킹 핫",
+   "slug": "킬리안-스모킹-핫",
+   "said": [
+    {
+     "model": "serpapi/naver-ai-mode",
+     "ai": "Naver AI Tab",
+     "q": "beauty-fragrance-best-niche-fragrance",
+     "ask": "남들과 다른 독특하고 고급스러운 니치 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "나무 향에 스파이시함을 더한 선택이에요.",
+     "things": [
+      "pencil",
+      "pepper"
+     ],
+     "miss": [
+      "꽃",
+      "앰버"
+     ]
+    }
+   ],
+   "things": [
+    [
+     "pencil",
+     1
+    ],
+    [
+     "pepper",
+     1
+    ]
+   ],
+   "miss": [
+    "꽃",
+    "앰버"
+   ]
+  },
+  {
+   "id": "eau-duelle",
+   "brand": "딥티크",
+   "name": "오 듀엘르",
+   "slug": "eau-duelle",
+   "said": [
+    {
+     "model": "serpapi/naver-ai-overview",
+     "ai": "Naver AI Briefing",
+     "q": "beauty-fragrance-best-niche-fragrance",
+     "ask": "남들과 다른 독특하고 고급스러운 니치 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "흔한 달달함 대신 어른스러운 스파이시 바닐라가 조화를 이루어 고급스러운 느낌을 줍니다.",
+     "things": [
+      "vanilla",
+      "pepper"
+     ],
+     "miss": []
+    }
+   ],
+   "things": [
+    [
+     "vanilla",
+     1
+    ],
+    [
+     "pepper",
+     1
+    ]
+   ],
+   "miss": []
+  },
+  {
+   "id": "weekend-for-men",
+   "brand": "버버리",
+   "name": "위크엔드 포맨",
+   "slug": "버버리-위크앤드-포맨",
+   "said": [
+    {
+     "model": "serpapi/naver-ai-mode",
+     "ai": "Naver AI Tab",
+     "q": "beauty-fragrance-best-general",
+     "ask": "남자 향수 인기 있는 거 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "시트러스와 머스크 향이 어우러져 깔끔한 향을 찾는 분께",
+     "things": [
+      "peel",
+      "towel"
+     ],
+     "miss": []
+    }
+   ],
+   "things": [
+    [
+     "peel",
+     1
+    ],
+    [
+     "towel",
+     1
+    ]
+   ],
+   "miss": []
+  },
+  {
+   "id": "colonia",
+   "brand": "아쿠아 디 파르마",
+   "name": "콜로니아",
+   "slug": "아쿠아-디-파르마-콜로니아",
+   "said": [
+    {
+     "model": "serpapi/naver-ai-overview",
+     "ai": "Naver AI Briefing",
+     "q": "beauty-fragrance-best-general",
+     "ask": "남자 향수 인기 있는 거 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "레몬과 베르가못 중심의 클래식하고 단정한 향",
+     "things": [
+      "peel",
+      "earlgrey"
+     ],
+     "miss": []
+    }
+   ],
+   "things": [
+    [
+     "peel",
+     1
+    ],
+    [
+     "earlgrey",
+     1
+    ]
+   ],
+   "miss": []
+  },
+  {
+   "id": "infusion-diris",
+   "brand": "프라다",
+   "name": "인퓨전 디리스",
+   "slug": "프라다-infusion-d-iris",
+   "said": [
+    {
+     "model": "anthropic/claude-haiku-5.5",
+     "ai": "Claude Haiku 5.5",
+     "q": "beauty-fragrance-best-scent-family",
+     "ask": "은은한 비누향 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "한 포럼에서는 elegant, powdery, soft and one of the best luxury soap style scents ever made이라고 평가됩니다.",
+     "things": [
+      "soap",
+      "powder"
+     ],
+     "miss": []
+    }
+   ],
+   "things": [
+    [
+     "soap",
+     1
+    ],
+    [
+     "powder",
+     1
+    ]
+   ],
+   "miss": []
+  },
+  {
+   "id": "떼시스-화이트솝",
+   "brand": "",
+   "name": "떼시스 화이트솝",
+   "slug": "떼시스-화이트솝",
+   "said": [
+    {
+     "model": "serpapi/naver-ai-mode",
+     "ai": "Naver AI Tab",
+     "q": "beauty-fragrance-best-scent-family",
+     "ask": "은은한 비누향 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "우디 머스크 계열이며",
+     "things": [
+      "pencil",
+      "towel"
+     ],
+     "miss": []
+    }
+   ],
+   "things": [
+    [
+     "pencil",
+     1
+    ],
+    [
+     "towel",
+     1
+    ]
+   ],
+   "miss": []
+  },
+  {
+   "id": "pure5-화이트-머스크-코튼",
+   "brand": "",
+   "name": "PURE5 화이트 머스크 코튼",
+   "slug": "pure5-화이트-머스크-코튼",
+   "said": [
+    {
+     "model": "serpapi/naver-ai-mode",
+     "ai": "Naver AI Tab",
+     "q": "beauty-fragrance-best-scent-family",
+     "ask": "은은한 비누향 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "포근한 머스크와 파우더리한 향이 특징입니다.",
+     "things": [
+      "towel",
+      "powder"
+     ],
+     "miss": []
+    }
+   ],
+   "things": [
+    [
+     "towel",
+     1
+    ],
+    [
+     "powder",
+     1
+    ]
+   ],
+   "miss": []
+  },
+  {
+   "id": "비욘드-딥-모이스처-스무딩-바디미스트",
+   "brand": "",
+   "name": "비욘드 딥 모이스처 스무딩 바디미스트",
+   "slug": "비욘드-딥-모이스처-스무딩-바디미스트",
+   "said": [
+    {
+     "model": "serpapi/naver-ai-overview",
+     "ai": "Naver AI Briefing",
+     "q": "beauty-fragrance-best-scent-family",
+     "ask": "은은한 비누향 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "베이비파우더와 머스크향이 섞인 포근한 살냄새 느낌을 주며, 향수처럼 사용하기 좋습니다.",
+     "things": [
+      "towel",
+      "powder"
+     ],
+     "miss": []
+    }
+   ],
+   "things": [
+    [
+     "towel",
+     1
+    ],
+    [
+     "powder",
+     1
+    ]
+   ],
+   "miss": []
+  },
+  {
+   "id": "멀컷-스테이퍼풀-버니쉬",
+   "brand": "",
+   "name": "멀컷 스테이퍼풀 버니쉬",
+   "slug": "멀컷-스테이퍼풀-버니쉬",
+   "said": [
+    {
+     "model": "anthropic/claude-sonnet-5",
+     "ai": "Claude Sonnet 5",
+     "q": "perfumes-offer-luxurious-scents-affordable-prices-ko",
+     "ask": "합리적인 가격에 고급스러운 향수는?",
+     "week": "2026-09-27",
+     "quote": "80ml 대용량에 2만원대 가격으로 뛰어난 가성비를 자랑하며, 머스크와 우디향이 돋보이는 가을·겨울용 향수입니다.",
+     "things": [
+      "pencil",
+      "towel"
+     ],
+     "miss": []
+    }
+   ],
+   "things": [
+    [
+     "pencil",
+     1
+    ],
+    [
+     "towel",
+     1
+    ]
+   ],
+   "miss": []
+  },
+  {
+   "id": "bois-de-balincourt",
+   "brand": "메종 루이 마리",
+   "name": "No.04 부아 드 발린코트",
+   "slug": "메종-루이-마리-no-04-부아-드-발린코트",
+   "said": [
+    {
+     "model": "google/gemini-3.7-flash",
+     "ai": "Gemini 3.7 Flash",
+     "q": "perfumes-offer-luxurious-scents-affordable-prices-ko",
+     "ask": "합리적인 가격에 고급스러운 향수는?",
+     "week": "2026-09-27",
+     "quote": "샌달우드, 시더우드, 앰버가 조화된 깊고 스모키한 우디 향.",
+     "things": [
+      "pencil",
+      "incense"
+     ],
+     "miss": [
+      "앰버"
+     ]
+    }
+   ],
+   "things": [
+    [
+     "pencil",
+     1
+    ],
+    [
+     "incense",
+     1
+    ]
+   ],
+   "miss": [
+    "앰버"
+   ]
+  },
+  {
+   "id": "6am",
+   "brand": "SW19",
+   "name": "6am",
+   "slug": "6am",
+   "said": [
+    {
+     "model": "serpapi/google-ai-mode",
+     "ai": "Google AI Mode",
+     "q": "beauty-fragrance-transactional-niche-fragrance",
+     "ask": "10만원대로 살 수 있는 니치 향수 추천해 줘",
+     "week": "2026-10-25",
+     "quote": "베르가못과 클로리세이지, 은은한 머스크가 어우러져 새벽 숲의 촉촉하고 상쾌한 풀잎 향을 냅니다.",
+     "things": [
+      "earlgrey",
+      "towel"
+     ],
+     "miss": [
+      "허브"
+     ]
+    }
+   ],
+   "things": [
+    [
+     "earlgrey",
+     1
+    ],
+    [
+     "towel",
+     1
+    ]
+   ],
+   "miss": [
+    "허브"
+   ]
+  },
+  {
+   "id": "클로브-앤-바닐라",
+   "brand": "",
+   "name": "클로브 앤 바닐라",
+   "slug": "클로브-앤-바닐라",
+   "said": [
+    {
+     "model": "serpapi/google-ai-mode",
+     "ai": "Google AI Mode",
+     "q": "beauty-fragrance-transactional-niche-fragrance",
+     "ask": "10만원대로 살 수 있는 니치 향수 추천해 줘",
+     "week": "2026-10-25",
+     "quote": "따뜻하고 스파이시한 클로브 노트에 부드러운 바닐라가 감싸 안듯 은은하게 퍼져 가을·겨울에 특히 잘 어울립니다.",
+     "things": [
+      "vanilla",
+      "pepper"
+     ],
+     "miss": []
+    }
+   ],
+   "things": [
+    [
+     "vanilla",
+     1
+    ],
+    [
+     "pepper",
+     1
+    ]
+   ],
+   "miss": []
+  },
+  {
+   "id": "midnight",
+   "brand": "SW19",
+   "name": "Midnight",
+   "slug": "sw19-midnight",
+   "said": [
+    {
+     "model": "serpapi/google-ai-mode",
+     "ai": "Google AI Mode",
+     "q": "beauty-fragrance-transactional-niche-fragrance",
+     "ask": "10만원대로 살 수 있는 니치 향수 추천해 줘",
+     "week": "2026-10-25",
+     "quote": "샌달우드와 머스크 조합으로 포근하고 신비로운 잔향이 남는 젠더리스 향수입니다.",
+     "things": [
+      "towel",
+      "incense"
+     ],
+     "miss": []
+    }
+   ],
+   "things": [
+    [
+     "towel",
+     1
+    ],
+    [
+     "incense",
+     1
+    ]
+   ],
+   "miss": []
+  },
+  {
+   "id": "케이니치-다크블루",
+   "brand": "",
+   "name": "케이니치 다크블루",
+   "slug": "케이니치-다크블루",
+   "said": [
+    {
+     "model": "serpapi/naver-ai-mode",
+     "ai": "Naver AI Tab",
+     "q": "beauty-fragrance-transactional-niche-fragrance",
+     "ask": "10만원대로 살 수 있는 니치 향수 추천해 줘",
+     "week": "2026-10-25",
+     "quote": "그린·시트러스·우디 계열이 결합돼 산뜻하면서도 무게감을 원하는 경우에 잘 맞아요.",
+     "things": [
+      "pencil",
+      "peel"
+     ],
+     "miss": []
+    }
+   ],
+   "things": [
+    [
+     "pencil",
+     1
+    ],
+    [
+     "peel",
+     1
+    ]
+   ],
+   "miss": []
+  },
+  {
+   "id": "chance-eau-tendre",
+   "brand": "샤넬",
+   "name": "샹스 오 땅드르",
+   "slug": "chanel-chance-eau-tendre",
+   "said": [
+    {
+     "model": "anthropic/claude-haiku-5.5",
+     "ai": "Claude Haiku 5.5",
+     "q": "beauty-fragrance-best-seasonal-fragrance",
+     "ask": "여름에 뿌리기 좋은 시원한 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "자몽과 자스민 노트로 산뜻하고 깔끔한 느낌을 줍니다.",
+     "things": [
+      "peel"
+     ],
+     "miss": [
+      "꽃"
+     ]
+    }
+   ],
+   "things": [
+    [
+     "peel",
+     1
+    ]
+   ],
+   "miss": [
+    "꽃"
+   ]
+  },
+  {
+   "id": "pamplemousse-rose",
+   "brand": "에르메스",
+   "name": "오 드 팜플무스 로즈",
+   "slug": "에르메스-오-드-팜플무스-로즈",
+   "said": [
+    {
+     "model": "google/gemini-3.5-flash-lite",
+     "ai": "Gemini 3.5 Flash-Lite",
+     "q": "beauty-fragrance-best-seasonal-fragrance",
+     "ask": "여름에 뿌리기 좋은 시원한 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "속칭 '에르메스의 포카리'라고 불리는 자몽 계열 코롱.",
+     "things": [
+      "peel"
+     ],
+     "miss": [
+      "꽃"
+     ]
+    }
+   ],
+   "things": [
+    [
+     "peel",
+     1
+    ]
+   ],
+   "miss": [
+    "꽃"
+   ]
+  },
+  {
+   "id": "록시땅-버베나-오-드-뚜왈렛",
+   "brand": "",
+   "name": "록시땅 버베나 오 드 뚜왈렛",
+   "slug": "록시땅-버베나-오-드-뚜왈렛",
+   "said": [
+    {
+     "model": "google/gemini-3.5-flash-lite",
+     "ai": "Gemini 3.5 Flash-Lite",
+     "q": "beauty-fragrance-best-seasonal-fragrance",
+     "ask": "여름에 뿌리기 좋은 시원한 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "레몬을 연상시키는 싱그러운 허브 향의 정석.",
+     "things": [
+      "peel"
+     ],
+     "miss": [
+      "허브"
+     ]
+    }
+   ],
+   "things": [
+    [
+     "peel",
+     1
+    ]
+   ],
+   "miss": [
+    "허브"
+   ]
+  },
+  {
+   "id": "summer-tales",
+   "brand": "탬버린즈",
+   "name": "썸머테일스",
+   "slug": "탬버린즈-썸머테일스",
+   "said": [
+    {
+     "model": "google/gemini-3.5-flash-lite",
+     "ai": "Gemini 3.5 Flash-Lite",
+     "q": "beauty-fragrance-best-seasonal-fragrance",
+     "ask": "여름에 뿌리기 좋은 시원한 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "싱그러운 그린 노트와 은방울꽃, 차분한 시더우드가 어우러져 여름철 숲속을 걷는 듯한 청량하고 깊이 있는 여운을 남깁니다.",
+     "things": [
+      "pencil"
+     ],
+     "miss": [
+      "꽃"
+     ]
+    }
+   ],
+   "things": [
+    [
+     "pencil",
+     1
+    ]
+   ],
+   "miss": [
+    "꽃"
+   ]
+  },
+  {
+   "id": "you-solid",
+   "brand": "글로시에",
+   "name": "유 고체 향수",
+   "slug": "glossier-you-solid-2",
+   "said": [
+    {
+     "model": "anthropic/claude-haiku-5.5",
+     "ai": "Claude Haiku 5.5",
+     "q": "beauty-fragrance-best-solid-perfume",
+     "ask": "휴대하기 좋은 고체 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "앰브록스, 머스크, 아이리스 등을 중심으로 한 포근한 스킨 센트 계열로 소개되어 있습니다.",
+     "things": [
+      "towel"
+     ],
+     "miss": [
+      "꽃",
+      "앰버"
+     ]
+    }
+   ],
+   "things": [
+    [
+     "towel",
+     1
+    ]
+   ],
+   "miss": [
+    "꽃",
+    "앰버"
+   ]
+  },
+  {
+   "id": "evening-glow",
+   "brand": "탬버린즈",
+   "name": "이브닝글로우",
+   "slug": "탬버린즈-이브닝글로우",
+   "said": [
+    {
+     "model": "serpapi/naver-ai-mode",
+     "ai": "Naver AI Tab",
+     "q": "beauty-fragrance-best-solid-perfume",
+     "ask": "휴대하기 좋은 고체 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "레몬과 장미, 라즈베리 향을 중심으로 고른 제품이에요.",
+     "things": [
+      "peel"
+     ],
+     "miss": [
+      "꽃",
+      "과일"
+     ]
+    }
+   ],
+   "things": [
+    [
+     "peel",
+     1
+    ]
+   ],
+   "miss": [
+    "꽃",
+    "과일"
+   ]
+  },
+  {
+   "id": "밀크바오밥-솔리드-퍼퓸-오-디어",
+   "brand": "",
+   "name": "밀크바오밥 솔리드 퍼퓸 오 디어",
+   "slug": "밀크바오밥-솔리드-퍼퓸-오-디어",
+   "said": [
+    {
+     "model": "serpapi/naver-ai-mode",
+     "ai": "Naver AI Tab",
+     "q": "beauty-fragrance-best-solid-perfume",
+     "ask": "휴대하기 좋은 고체 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "8g / 고체향수 화이트머스크향",
+     "things": [
+      "towel"
+     ],
+     "miss": [
+      "꽃"
+     ]
+    }
+   ],
+   "things": [
+    [
+     "towel",
+     1
+    ]
+   ],
+   "miss": [
+    "꽃"
+   ]
+  },
+  {
+   "id": "라임유-ch24-femme",
+   "brand": "",
+   "name": "라임유 CH24 Femme",
+   "slug": "라임유-ch24-femme",
+   "said": [
+    {
+     "model": "serpapi/naver-ai-overview",
+     "ai": "Naver AI Briefing",
+     "q": "beauty-fragrance-best-solid-perfume",
+     "ask": "휴대하기 좋은 고체 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "복숭아, 피오니, 머스크 (부드럽/차분)",
+     "things": [
+      "towel"
+     ],
+     "miss": [
+      "꽃",
+      "과일"
+     ]
+    }
+   ],
+   "things": [
+    [
+     "towel",
+     1
+    ]
+   ],
+   "miss": [
+    "꽃",
+    "과일"
+   ]
+  },
+  {
+   "id": "baccarat-rouge-540",
+   "brand": "메종 프란시스 커정",
+   "name": "바카라 루쥬 540",
+   "slug": "baccarat-rouge-540-2",
+   "said": [
+    {
+     "model": "google/gemini-3.5-flash-lite",
+     "ai": "Gemini 3.5 Flash-Lite",
+     "q": "beauty-fragrance-best-perfume-types",
+     "ask": "향이 오래가는 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "특유의 달달함과 메탈릭한 우디함, 앰버그리스(암브록산) 계열의 조합으로 지속력과 발향력이 괴물 같은 수준입니다.",
+     "things": [
+      "pencil"
+     ],
+     "miss": [
+      "앰버"
+     ]
+    }
+   ],
+   "things": [
+    [
+     "pencil",
+     1
+    ]
+   ],
+   "miss": [
+    "앰버"
+   ]
+  },
+  {
+   "id": "paradoxe-intense",
+   "brand": "프라다",
+   "name": "파라독스 인텐스",
+   "slug": "프라다-파라독스-인텐스",
+   "said": [
+    {
+     "model": "openai/gpt-6-luna",
+     "ai": "GPT-6 Luna",
+     "q": "beauty-fragrance-best-perfume-types",
+     "ask": "향이 오래가는 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "플로럴·앰버·우디 계열.",
+     "things": [
+      "pencil"
+     ],
+     "miss": [
+      "꽃",
+      "앰버"
+     ]
+    }
+   ],
+   "things": [
+    [
+     "pencil",
+     1
+    ]
+   ],
+   "miss": [
+    "꽃",
+    "앰버"
+   ]
+  },
+  {
+   "id": "mon-guerlain",
+   "brand": "겔랑",
+   "name": "몽 겔랑",
+   "slug": "겔랑-몽-겔랑-오-드-퍼퓸",
+   "said": [
+    {
+     "model": "serpapi/google-ai-overview",
+     "ai": "Google AI Overviews",
+     "q": "beauty-fragrance-best-perfume-types",
+     "ask": "향이 오래가는 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "라벤더·바닐라 계열로 단정하고 포근한 잔향을 원할 때 잘 맞습니다.",
+     "things": [
+      "vanilla"
+     ],
+     "miss": [
+      "라벤더"
+     ]
+    }
+   ],
+   "things": [
+    [
+     "vanilla",
+     1
+    ]
+   ],
+   "miss": [
+    "라벤더"
+   ]
+  },
+  {
+   "id": "다니엘트루스-오일퍼퓸",
+   "brand": "",
+   "name": "다니엘트루스 오일퍼퓸",
+   "slug": "다니엘트루스-오일퍼퓸",
+   "said": [
+    {
+     "model": "serpapi/naver-ai-mode",
+     "ai": "Naver AI Tab",
+     "q": "beauty-fragrance-best-perfume-types",
+     "ask": "향이 오래가는 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "작약꽃으로 시작해 무화과를 거쳐 화이트 머스크로 이어지는 꽃향기 중심의 오일 향수예요.",
+     "things": [
+      "towel"
+     ],
+     "miss": [
+      "꽃",
+      "무화과",
+      "허브"
+     ]
+    }
+   ],
+   "things": [
+    [
+     "towel",
+     1
+    ]
+   ],
+   "miss": [
+    "꽃",
+    "무화과",
+    "허브"
+   ]
+  },
+  {
+   "id": "포-허-오-드-퍼퓸",
+   "brand": "",
+   "name": "포 허 오 드 퍼퓸",
+   "slug": "포-허-오-드-퍼퓸",
+   "said": [
+    {
+     "model": "serpapi/naver-ai-mode",
+     "ai": "Naver AI Tab",
+     "q": "beauty-fragrance-best-perfume-types",
+     "ask": "향이 오래가는 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "머스크 향으로 시작해 흰 꽃다발 향과 캐시메란 향으로 이어지는 꽃향기 중심의 오드퍼퓸입니다.",
+     "things": [
+      "towel"
+     ],
+     "miss": [
+      "꽃"
+     ]
+    }
+   ],
+   "things": [
+    [
+     "towel",
+     1
+    ]
+   ],
+   "miss": [
+    "꽃"
+   ]
+  },
+  {
+   "id": "miutine",
+   "brand": "미우미우",
+   "name": "미우틴",
+   "slug": "miu-miu-miutine-intense",
+   "said": [
+    {
+     "model": "anthropic/claude-haiku-5.5",
+     "ai": "Claude Haiku 5.5",
+     "q": "beauty-fragrance-best-seasonal-fragrance-2",
+     "ask": "겨울에 어울리는 따뜻한 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "블랙베리 같은 잼 느낌의 노트로 시작해 꽃 향이 중심을 잡고, 바닐라 베이스가 피부에 남아 따뜻함과 깊이를 더한다고 소개됩니다.",
+     "things": [
+      "vanilla"
+     ],
+     "miss": [
+      "꽃",
+      "과일"
+     ]
+    }
+   ],
+   "things": [
+    [
+     "vanilla",
+     1
+    ]
+   ],
+   "miss": [
+    "꽃",
+    "과일"
+   ]
+  },
+  {
+   "id": "labdanum-18",
+   "brand": "르 라보",
+   "name": "라브다넘 18",
+   "slug": "le-labo-labdanum-18",
+   "said": [
+    {
+     "model": "anthropic/claude-haiku-5.5",
+     "ai": "Claude Haiku 5.5",
+     "q": "beauty-fragrance-best-seasonal-fragrance-2",
+     "ask": "겨울에 어울리는 따뜻한 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "따뜻한 피부 같은 파우더리함에 살짝 매운 앰버가 섞여 있어 코트나 목도리와 잘 맞습니다.",
+     "things": [
+      "powder"
+     ],
+     "miss": [
+      "앰버"
+     ]
+    }
+   ],
+   "things": [
+    [
+     "powder",
+     1
+    ]
+   ],
+   "miss": [
+    "앰버"
+   ]
+  },
+  {
+   "id": "myrrh-tonka",
+   "brand": "조 말론 런던",
+   "name": "머르 앤 통카",
+   "slug": "jo-malone-myrrh-tonka",
+   "said": [
+    {
+     "model": "openai/gpt-6-luna",
+     "ai": "GPT-6 Luna",
+     "q": "beauty-fragrance-best-seasonal-fragrance-2",
+     "ask": "겨울에 어울리는 따뜻한 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "머르의 따뜻한 발삼 향에 통카빈의 아몬드·바닐라 향이 어우러져 포근하고 차분해요.",
+     "things": [
+      "vanilla"
+     ],
+     "miss": []
+    }
+   ],
+   "things": [
+    [
+     "vanilla",
+     1
+    ]
+   ],
+   "miss": []
+  },
+  {
+   "id": "로렌조-빌로레시-떵-드-네쥬-오-드-뚜왈렛",
+   "brand": "",
+   "name": "로렌조 빌로레시 떵 드 네쥬 오 드 뚜왈렛",
+   "slug": "로렌조-빌로레시-떵-드-네쥬-오-드-뚜왈렛",
+   "said": [
+    {
+     "model": "serpapi/google-ai-overview",
+     "ai": "Google AI Overviews",
+     "q": "beauty-fragrance-best-seasonal-fragrance-2",
+     "ask": "겨울에 어울리는 따뜻한 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "눈 내리는 계절감과 어울리는 파우더리한 무드를 찾는다면 후보로 넣어볼 만해요.",
+     "things": [
+      "powder"
+     ],
+     "miss": []
+    }
+   ],
+   "things": [
+    [
+     "powder",
+     1
+    ]
+   ],
+   "miss": []
+  },
+  {
+   "id": "twilly",
+   "brand": "에르메스",
+   "name": "트윌리 데르메스",
+   "slug": "에르메스-트윌리-데르메스",
+   "said": [
+    {
+     "model": "serpapi/google-ai-overview",
+     "ai": "Google AI Overviews",
+     "q": "beauty-fragrance-best-seasonal-fragrance-2",
+     "ask": "겨울에 어울리는 따뜻한 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "스파이시한 포인트가 있는 겨울 향수를 원할 때 분위기 전환용으로 어울려요.",
+     "things": [
+      "pepper"
+     ],
+     "miss": []
+    }
+   ],
+   "things": [
+    [
+     "pepper",
+     1
+    ]
+   ],
+   "miss": []
+  },
+  {
+   "id": "you-doux",
+   "brand": "글로시에",
+   "name": "유 듀스",
+   "slug": "glossier-you",
+   "said": [
+    {
+     "model": "serpapi/naver-ai-mode",
+     "ai": "Naver AI Tab",
+     "q": "beauty-fragrance-best-seasonal-fragrance-2",
+     "ask": "겨울에 어울리는 따뜻한 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "정품 글로시에 유 듀스 Glossier You Doux 향수 50ml 따뜻한 우디 겨울 살냄새",
+     "things": [
+      "pencil"
+     ],
+     "miss": []
+    }
+   ],
+   "things": [
+    [
+     "pencil",
+     1
+    ]
+   ],
+   "miss": []
+  },
+  {
+   "id": "vanilla-scotch",
+   "brand": "조 말론 런던",
+   "name": "바닐라 스카치",
+   "slug": "조말론-바닐라-스카치-코롱",
+   "said": [
+    {
+     "model": "serpapi/naver-ai-overview",
+     "ai": "Naver AI Briefing",
+     "q": "beauty-fragrance-best-seasonal-fragrance-2",
+     "ask": "겨울에 어울리는 따뜻한 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "달콤한 바닐라와 스카치 위스키의 깊고 따뜻한 조화",
+     "things": [
+      "vanilla"
+     ],
+     "miss": [
+      "술"
+     ]
+    }
+   ],
+   "things": [
+    [
+     "vanilla",
+     1
+    ]
+   ],
+   "miss": [
+    "술"
+   ]
+  },
+  {
+   "id": "la-vie-est-belle",
+   "brand": "랑콤",
+   "name": "라 비 에 벨",
+   "slug": "lancôme-la-vie-est-belle",
+   "said": [
+    {
+     "model": "anthropic/claude-haiku-5.5",
+     "ai": "Claude Haiku 5.5",
+     "q": "perfumes-someone-buying-first-fragrance-ko",
+     "ask": "향수 입문자에게 좋은 향수는?",
+     "week": "2026-12-20",
+     "quote": "달콤한 바닐라·이리스 계열로 여성 입문용에 자주 언급되며, 일상 및 저녁 모두 무난합니다.",
+     "things": [
+      "vanilla"
+     ],
+     "miss": [
+      "꽃"
+     ]
+    }
+   ],
+   "things": [
+    [
+     "vanilla",
+     1
+    ]
+   ],
+   "miss": [
+    "꽃"
+   ]
+  },
+  {
+   "id": "blackberry-bay",
+   "brand": "조 말론 런던",
+   "name": "블랙베리 앤 베이",
+   "slug": "블랙베리-앤-베이",
+   "said": [
+    {
+     "model": "serpapi/google-ai-overview",
+     "ai": "Google AI Overviews",
+     "q": "perfumes-someone-buying-first-fragrance-ko",
+     "ask": "향수 입문자에게 좋은 향수는?",
+     "week": "2026-12-20",
+     "quote": "톡 쏘는 블랙베리 과즙에 신선한 월계수 잎과 시더우드가 더해진 생기 있는 향",
+     "things": [
+      "pencil"
+     ],
+     "miss": [
+      "과일"
+     ]
+    }
+   ],
+   "things": [
+    [
+     "pencil",
+     1
+    ]
+   ],
+   "miss": [
+    "과일"
+   ]
+  },
+  {
+   "id": "do-son",
+   "brand": "딥티크",
+   "name": "도 손",
+   "slug": "딥티크-도손-오-드-뚜왈렛",
+   "said": [
+    {
+     "model": "serpapi/google-ai-overview",
+     "ai": "Google AI Overviews",
+     "q": "perfumes-someone-buying-first-fragrance-ko",
+     "ask": "향수 입문자에게 좋은 향수는?",
+     "week": "2026-12-20",
+     "quote": "튜베로즈와 오렌지 플라워, 머스크가 조화를 이루는 부드러운 꽃향기",
+     "things": [
+      "towel"
+     ],
+     "miss": [
+      "꽃"
+     ]
+    }
+   ],
+   "things": [
+    [
+     "towel",
+     1
+    ]
+   ],
+   "miss": [
+    "꽃"
+   ]
+  },
+  {
+   "id": "terre-dhermes",
+   "brand": "에르메스",
+   "name": "떼르 데르메스",
+   "slug": "에르메스-떼르-데르메스",
+   "said": [
+    {
+     "model": "serpapi/naver-ai-mode",
+     "ai": "Naver AI Tab",
+     "q": "perfumes-someone-buying-first-fragrance-ko",
+     "ask": "향수 입문자에게 좋은 향수는?",
+     "week": "2026-12-20",
+     "quote": "나무 향을 좋아한다면 먼저 맡아볼 만해요.",
+     "things": [
+      "pencil"
+     ],
+     "miss": []
+    }
+   ],
+   "things": [
+    [
+     "pencil",
+     1
+    ]
+   ],
+   "miss": []
+  },
+  {
+   "id": "로에베-아이레-수틸레사",
+   "brand": "",
+   "name": "로에베 아이레 수틸레사",
+   "slug": "로에베-아이레-수틸레사",
+   "said": [
+    {
+     "model": "serpapi/naver-ai-mode",
+     "ai": "Naver AI Tab",
+     "q": "perfumes-someone-buying-first-fragrance-ko",
+     "ask": "향수 입문자에게 좋은 향수는?",
+     "week": "2026-12-20",
+     "quote": "배의 달콤함으로 시작해 은방울꽃과 자스민으로 이어지며, 무겁지 않은 꽃향을 찾는 분께 어울립니다.",
+     "things": [
+      "pear"
+     ],
+     "miss": [
+      "꽃"
+     ]
+    }
+   ],
+   "things": [
+    [
+     "pear",
+     1
+    ]
+   ],
+   "miss": [
+    "꽃"
+   ]
+  },
+  {
+   "id": "oud-palao",
+   "brand": "딥티크",
+   "name": "우드 팔라오",
+   "slug": "diptyque-oud-palao",
+   "said": [
+    {
+     "model": "anthropic/claude-haiku-5.5",
+     "ai": "Claude Haiku 5.5",
+     "q": "beauty-fragrance-best-niche-fragrance",
+     "ask": "남들과 다른 독특하고 고급스러운 니치 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "우드 향을 부드럽게 입문할 수 있는 제품으로, 장미와 바닐라가 어우러집니다.",
+     "things": [
+      "vanilla"
+     ],
+     "miss": [
+      "꽃"
+     ]
+    }
+   ],
+   "things": [
+    [
+     "vanilla",
+     1
+    ]
+   ],
+   "miss": [
+    "꽃"
+   ]
+  },
+  {
+   "id": "bois-dascese",
+   "brand": "나오미 굿서",
+   "name": "부아 다세즈",
+   "slug": "naomi-goodsir-bois-d-ascèse",
+   "said": [
+    {
+     "model": "openai/gpt-6-luna",
+     "ai": "GPT-6 Luna",
+     "q": "beauty-fragrance-best-niche-fragrance",
+     "ask": "남들과 다른 독특하고 고급스러운 니치 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "훈연 향·위스키·담배·인센스가 어우러져, 오래된 예배당과 장작 연기를 떠올리게 하는 향이에요.",
+     "things": [
+      "incense"
+     ],
+     "miss": [
+      "술",
+      "담배 잎"
+     ]
+    }
+   ],
+   "things": [
+    [
+     "incense",
+     1
+    ]
+   ],
+   "miss": [
+    "술",
+    "담배 잎"
+   ]
+  },
+  {
+   "id": "squid",
+   "brand": "줄로지스트",
+   "name": "스퀴드",
+   "slug": "squid",
+   "said": [
+    {
+     "model": "openai/gpt-6-luna",
+     "ai": "GPT-6 Luna",
+     "q": "beauty-fragrance-best-niche-fragrance",
+     "ask": "남들과 다른 독특하고 고급스러운 니치 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "바닷물의 짠 기운과 잉크, 인센스를 표현한 독특한 향입니다.",
+     "things": [
+      "incense"
+     ],
+     "miss": [
+      "바다"
+     ]
+    }
+   ],
+   "things": [
+    [
+     "incense",
+     1
+    ]
+   ],
+   "miss": [
+    "바다"
+   ]
+  },
+  {
+   "id": "디에스앤더가-디베이저-오-드-퍼퓸",
+   "brand": "",
+   "name": "디에스앤더가 디베이저 오 드 퍼퓸",
+   "slug": "디에스앤더가-디베이저-오-드-퍼퓸",
+   "said": [
+    {
+     "model": "serpapi/google-ai-overview",
+     "ai": "Google AI Overviews",
+     "q": "beauty-fragrance-best-niche-fragrance",
+     "ask": "남들과 다른 독특하고 고급스러운 니치 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "갓 꺾은 무화과 나무의 풋풋한 잎사귀와 코코넛 밀크, 우디가 조화를 이루어 힙하고 감각적인 인상을 남깁니다.",
+     "things": [
+      "pencil"
+     ],
+     "miss": [
+      "꽃",
+      "무화과"
+     ]
+    }
+   ],
+   "things": [
+    [
+     "pencil",
+     1
+    ]
+   ],
+   "miss": [
+    "꽃",
+    "무화과"
+   ]
+  },
+  {
+   "id": "더-타임",
+   "brand": "",
+   "name": "더 타임",
+   "slug": "더-타임-the-time",
+   "said": [
+    {
+     "model": "serpapi/naver-ai-overview",
+     "ai": "Naver AI Briefing",
+     "q": "beauty-fragrance-best-niche-fragrance",
+     "ask": "남들과 다른 독특하고 고급스러운 니치 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "차분하고 고급스러운 홍차 향",
+     "things": [
+      "earlgrey"
+     ],
+     "miss": []
+    }
+   ],
+   "things": [
+    [
+     "earlgrey",
+     1
+    ]
+   ],
+   "miss": []
+  },
+  {
+   "id": "업-투-더-문",
+   "brand": "",
+   "name": "업 투 더 문",
+   "slug": "업-투-더-문-up-to-the-moon",
+   "said": [
+    {
+     "model": "serpapi/naver-ai-overview",
+     "ai": "Naver AI Briefing",
+     "q": "beauty-fragrance-best-niche-fragrance",
+     "ask": "남들과 다른 독특하고 고급스러운 니치 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "달콤하면서도 파우더리한 잔향",
+     "things": [
+      "powder"
+     ],
+     "miss": []
+    }
+   ],
+   "things": [
+    [
+     "powder",
+     1
+    ]
+   ],
+   "miss": []
+  },
+  {
+   "id": "another-13",
+   "brand": "르 라보",
+   "name": "어나더 13",
+   "slug": "le-labo-another-13",
+   "said": [
+    {
+     "model": "serpapi/naver-ai-overview",
+     "ai": "Naver AI Briefing",
+     "q": "beauty-fragrance-best-niche-fragrance",
+     "ask": "남들과 다른 독특하고 고급스러운 니치 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "개성 있고 몽환적인 머스크향으로, 주변에서 \"이거 뭐지?\"라는 말을 자주 들을 수 있는 트렌디한 향입니다.",
+     "things": [
+      "towel"
+     ],
+     "miss": []
+    }
+   ],
+   "things": [
+    [
+     "towel",
+     1
+    ]
+   ],
+   "miss": []
+  },
+  {
+   "id": "메르세데스벤츠-맨",
+   "brand": "",
+   "name": "메르세데스벤츠 맨",
+   "slug": "메르세데스벤츠-맨",
+   "said": [
+    {
+     "model": "anthropic/claude-haiku-5.5",
+     "ai": "Claude Haiku 5.5",
+     "q": "beauty-fragrance-best-general",
+     "ask": "남자 향수 인기 있는 거 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "세련된 보틀 디자인과 성숙한 아로마틱 우디 향이 특징이며, 30~40대 직장이나 선물용으로 추천됩니다.",
+     "things": [
+      "pencil"
+     ],
+     "miss": []
+    }
+   ],
+   "things": [
+    [
+     "pencil",
+     1
+    ]
+   ],
+   "miss": []
+  },
+  {
+   "id": "불리-1803-오-뒤-플랑비",
+   "brand": "",
+   "name": "불리 1803 오 뒤 플랑비",
+   "slug": "불리-1803-오-뒤-플랑비",
+   "said": [
+    {
+     "model": "google/gemini-3.5-flash-lite",
+     "ai": "Gemini 3.5 Flash-Lite",
+     "q": "beauty-fragrance-best-scent-family",
+     "ask": "은은한 비누향 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "목욕탕 수증기 같은 촉촉하고 몽환적인 비누향",
+     "things": [
+      "soap"
+     ],
+     "miss": []
+    }
+   ],
+   "things": [
+    [
+     "soap",
+     1
+    ]
+   ],
+   "miss": []
+  },
+  {
+   "id": "레르드사봉-센슈얼-터치",
+   "brand": "",
+   "name": "레르드사봉 센슈얼 터치",
+   "slug": "레르드사봉-센슈얼-터치",
+   "said": [
+    {
+     "model": "openai/gpt-6-luna",
+     "ai": "GPT-6 Luna",
+     "q": "beauty-fragrance-best-scent-family",
+     "ask": "은은한 비누향 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "부드럽고 포근한 비누향.",
+     "things": [
+      "soap"
+     ],
+     "miss": []
+    }
+   ],
+   "things": [
+    [
+     "soap",
+     1
+    ]
+   ],
+   "miss": []
+  },
+  {
+   "id": "pure-soap",
+   "brand": "클린",
+   "name": "퓨어 솝",
+   "slug": "클린-퓨어-솝",
+   "said": [
+    {
+     "model": "openai/gpt-6-luna",
+     "ai": "GPT-6 Luna",
+     "q": "beauty-fragrance-best-scent-family",
+     "ask": "은은한 비누향 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "말 그대로 깨끗한 비누 느낌을 원할 때 좋아요.",
+     "things": [
+      "soap"
+     ],
+     "miss": []
+    }
+   ],
+   "things": [
+    [
+     "soap",
+     1
+    ]
+   ],
+   "miss": []
+  },
+  {
+   "id": "아브릴마땅-플로럴-허그",
+   "brand": "",
+   "name": "아브릴마땅 플로럴 허그",
+   "slug": "아브릴마땅-플로럴-허그",
+   "said": [
+    {
+     "model": "serpapi/naver-ai-mode",
+     "ai": "Naver AI Tab",
+     "q": "beauty-fragrance-best-scent-family",
+     "ask": "은은한 비누향 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "꽃향과 머스크가 어우러지",
+     "things": [
+      "towel"
+     ],
+     "miss": [
+      "꽃"
+     ]
+    }
+   ],
+   "things": [
+    [
+     "towel",
+     1
+    ]
+   ],
+   "miss": [
+    "꽃"
+   ]
+  },
+  {
+   "id": "르브아제-라방드솝",
+   "brand": "",
+   "name": "르브아제 라방드솝",
+   "slug": "르브아제-라방드솝",
+   "said": [
+    {
+     "model": "serpapi/naver-ai-overview",
+     "ai": "Naver AI Briefing",
+     "q": "beauty-fragrance-best-scent-family",
+     "ask": "은은한 비누향 향수 추천해 줘",
+     "week": "2026-12-20",
+     "quote": "깨끗하게 씻은 피부에 부드러운 라벤더 로션을 바른 듯한 향과 은은한 클린 머스크가 어우러져 포근한 살결 느낌을 남깁니다.",
+     "things": [
+      "towel"
+     ],
+     "miss": [
+      "라벤더"
+     ]
+    }
+   ],
+   "things": [
+    [
+     "towel",
+     1
+    ]
+   ],
+   "miss": [
+    "라벤더"
+   ]
+  },
+  {
+   "id": "not-a-perfume",
+   "brand": "줄리엣 해즈 어 건",
+   "name": "낫 어 퍼퓸",
+   "slug": "juliette-has-a-gun-not-a-perfume-2",
+   "said": [
+    {
+     "model": "openai/gpt-5.6-luna",
+     "ai": "GPT-5.6 Luna",
+     "q": "perfumes-offer-luxurious-scents-affordable-prices-ko",
+     "ask": "합리적인 가격에 고급스러운 향수는?",
+     "week": "2026-09-27",
+     "quote": "깨끗한 머스크와 살냄새에 가까운 은은한 향",
+     "things": [
+      "towel"
+     ],
+     "miss": []
+    }
+   ],
+   "things": [
+    [
+     "towel",
+     1
+    ]
+   ],
+   "miss": []
+  },
+  {
+   "id": "3pm",
+   "brand": "SW19",
+   "name": "3pm",
+   "slug": "3pm",
+   "said": [
+    {
+     "model": "google/gemini-3.6-flash",
+     "ai": "Gemini 3.6 Flash",
+     "q": "beauty-fragrance-transactional-niche-fragrance",
+     "ask": "10만원대로 살 수 있는 니치 향수 추천해 줘",
+     "week": "2026-10-25",
+     "quote": "햇살 가득한 오후 3시의 푸른 풀잎, 맑은 얼그레이 티와 상큼한 리치 향.",
+     "things": [
+      "earlgrey"
+     ],
+     "miss": [
+      "허브",
+      "과일"
+     ]
+    }
+   ],
+   "things": [
+    [
+     "earlgrey",
+     1
+    ]
+   ],
+   "miss": [
+    "허브",
+    "과일"
+   ]
+  },
+  {
+   "id": "gaiac-flower",
+   "brand": "논픽션",
+   "name": "가이악 플라워",
+   "slug": "nonfiction-gaiac-flower",
+   "said": [
+    {
+     "model": "google/gemini-3.6-flash",
+     "ai": "Gemini 3.6 Flash",
+     "q": "beauty-fragrance-transactional-niche-fragrance",
+     "ask": "10만원대로 살 수 있는 니치 향수 추천해 줘",
+     "week": "2026-10-25",
+     "quote": "야생화의 순수함과 차분한 우디가 섞인 스모키 퓨어 플로럴 향.",
+     "things": [
+      "pencil"
+     ],
+     "miss": [
+      "꽃"
+     ]
+    }
+   ],
+   "things": [
+    [
+     "pencil",
+     1
+    ]
+   ],
+   "miss": [
+    "꽃"
+   ]
+  },
+  {
+   "id": "slow-september",
+   "brand": "센녹",
+   "name": "슬로우 셉템버",
+   "slug": "sennok-slow-september",
+   "said": [
+    {
+     "model": "serpapi/google-ai-mode",
+     "ai": "Google AI Mode",
+     "q": "beauty-fragrance-transactional-niche-fragrance",
+     "ask": "10만원대로 살 수 있는 니치 향수 추천해 줘",
+     "week": "2026-10-25",
+     "quote": "차분하고 따스한 우디 플로럴 계열로, 자극적이지 않고 오랜 시간 은은한 잔향을 즐길 수 있습니다.",
+     "things": [
+      "pencil"
+     ],
+     "miss": [
+      "꽃"
+     ]
+    }
+   ],
+   "things": [
+    [
+     "pencil",
+     1
+    ]
+   ],
+   "miss": [
+    "꽃"
+   ]
+  }
+ ],
+ "facts": {
+  "answers": 70,
+  "admits": 0,
+  "recs": 62,
+  "goSmell": 33
+ },
+ "stages": {
+  "towel": [
+   2,
+   18
+  ],
+  "peel": [
+   13,
+   4
+  ],
+  "pencil": [
+   0,
+   18
+  ],
+  "soap": [
+   0,
+   6
+  ],
+  "earlgrey": [
+   3,
+   0
+  ],
+  "apple": [
+   2,
+   0
+  ],
+  "incense": [
+   0,
+   8
+  ],
+  "mint": [
+   1,
+   0
+  ],
+  "pepper": [
+   2,
+   5
+  ],
+  "vanilla": [
+   1,
+   10
+  ],
+  "chestnut": [
+   0,
+   1
+  ],
+  "wallet": [
+   0,
+   2
+  ],
+  "pear": [
+   1,
+   0
+  ],
+  "powder": [
+   0,
+   4
+  ]
+ },
+ "questions": [
+  {
+   "slug": "beauty-fragrance-best-seasonal-fragrance",
+   "text": "여름에 뿌리기 좋은 시원한 향수 추천해 줘"
+  },
+  {
+   "slug": "beauty-fragrance-best-solid-perfume",
+   "text": "휴대하기 좋은 고체 향수 추천해 줘"
+  },
+  {
+   "slug": "beauty-fragrance-best-perfume-types",
+   "text": "향이 오래가는 향수 추천해 줘"
+  },
+  {
+   "slug": "beauty-fragrance-best-seasonal-fragrance-2",
+   "text": "겨울에 어울리는 따뜻한 향수 추천해 줘"
+  },
+  {
+   "slug": "perfumes-someone-buying-first-fragrance-ko",
+   "text": "향수 입문자에게 좋은 향수는?"
+  },
+  {
+   "slug": "beauty-fragrance-best-niche-fragrance",
+   "text": "남들과 다른 독특하고 고급스러운 니치 향수 추천해 줘"
+  },
+  {
+   "slug": "beauty-fragrance-best-general",
+   "text": "남자 향수 인기 있는 거 추천해 줘"
+  },
+  {
+   "slug": "beauty-fragrance-best-scent-family",
+   "text": "은은한 비누향 향수 추천해 줘"
+  },
+  {
+   "slug": "perfume-brands-highly-regarded-ko",
+   "text": "가장 높이 평가받는 향수 브랜드는?"
+  },
+  {
+   "slug": "beauty-fragrance-transactional-perfume-types",
+   "text": "향수 디스커버리 세트 괜찮은 브랜드 뭐야?"
+  },
+  {
+   "slug": "perfumes-offer-luxurious-scents-affordable-prices-ko",
+   "text": "합리적인 가격에 고급스러운 향수는?"
+  },
+  {
+   "slug": "beauty-fragrance-transactional-niche-fragrance",
+   "text": "10만원대로 살 수 있는 니치 향수 추천해 줘"
+  }
+ ]
+}
