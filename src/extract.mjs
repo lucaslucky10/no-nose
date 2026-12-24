@@ -20,7 +20,7 @@ function spots(text, name) {
   return [...text.matchAll(re)].map(m => [m.index, m.index + m[0].length]);
 }
 // "흔한 레몬 대신", "비누보다는"처럼 아니라고 말한 낱말은 세지 않는다
-const denied = (t, end) => /^\s*(향|냄새)?\s*((이?나|·|\/)\s*\S{1,6}\s*)?(대신|보다|없이|이 아니|가 아니)/.test(t.slice(end, end + 18));
+const denied = (t, end) => /^\s*(향|냄새)?\s*((이?나|·|\/)\s*\S{1,6}\s*)?(대신|보다|없이|이 아니|가 아니|이?\s*거의 없|과는 결이 달|이 부담|이 나는지)/.test(t.slice(end, end + 18));
 // 그 향수를 설명하는 줄이 아니라 고르는 법을 안내하는 줄
 const ADVICE = /알려주|예산|고를 때|고려해 볼|선택 시|선택하는|선택 팁|취향별로|좁혀|선호하시|어떤 분위기|상황별|\?\s*$|^\s*[-•]?\s*(고려 사항|참고 사항|유의 사항|추천 대상)|\[\[|\]\(\)/;
 const LABEL = /^\s*[-•]?\s*(향|특징|설명|주요|노트|추천|이미지|매력|가격|용량)/;
@@ -43,6 +43,8 @@ const CUT = /^(처럼|부터|또는|까지|보다는?|[와과] 같은|등[의은
 // 쇼핑몰 상품 제목을 그대로 옮긴 것과 끝이 잘린 문장
 const GOODS = /승무원|명품 수제|\d\+\d|롱래스팅|(향수|비누향|우디향|살냄새|퍼퓸|샌달우드).*\d+ ?ml( |$)(?!.*[.요다]$)|\d+ ?ml .*(향수|비누향|살냄새|머스크향|우디향)$|(어우러지|더했|되었|하였)$/;
 const other = (s, k) => NAMES.some(n => n[0] !== k?.[0] && n[1] !== k?.[1] && n[1].length > 2 && s.includes(n[1])) || NAMES.some(n => n[0] !== k?.[0] && n[2].length > 3 && !Object.keys(words(n[2])).length && !/^오 드|머스크|로즈|피오니|매그놀리아|네롤리|프리지아/.test(n[2]) && /[가-힣]{2}/.test(n[2]) && n[2] !== k?.[2] && !k?.[2]?.includes(n[2]) && s.includes(n[2]));
+// '카모 - (선물포장) …'처럼 다른 향수 이름으로 시작하는 소제목
+const head = (l, k) => { const t = l.replace(/^[\s•\-]+/, '').split(/\s+[-–(]|\s*[:：]/)[0].trim(); return t.length > 1 && NAMES.some(n => n[0] !== k?.[0] && n[2] === t); };
 function sentence(seg) {
   const parts = seg.split(/(?<=[.!?])\s+|\n/).map(tidy).filter(s => s.length > 5);
   const best = parts.map(p => [Object.keys(words(p)).length, p]).sort((a, b) => b[0] - a[0])[0];
@@ -75,17 +77,18 @@ export function extract(api) {
           const nl = text.lastIndexOf('\n', next?.s ?? 0), row = text.slice(text.lastIndexOf('\n', p.s) + 1, p.e).trimStart().startsWith('|');
           if (next && nl > p.e) seg = seg.slice(0, nl - p.e);
           if (row) seg = seg.split('\n')[0].split('|').slice(0, 2).join(' ');
-          let lines = seg.split('\n').filter((l, i) => i === 0 || !ADVICE.test(l)); if (ADVICE.test(lines[0]) && /\?|알려주|\[\[|\]\(\)/.test(lines[0])) continue;
+          let lines = seg.split('\n').filter((l, i) => i === 0 || !ADVICE.test(l)); { const i = lines.findIndex((l, i) => i > 0 && !/[.요다]\s*$/.test(l) && (other(l, k) || head(l, k))); if (i > 0) lines = lines.slice(0, i); } // 다른 향수의 소제목이 나오면 거기서 끝 if (ADVICE.test(lines[0]) && /\?|알려주|\[\[|\]\(\)/.test(lines[0])) continue;
           const last = lines.at(-1).trim(); if (lines.length > 1 && last.length < 46 && !LABEL.test(last) && !/[.요다]$/.test(last)) lines.pop();
           seg = lines.join('\n');
           // 한 줄에 여러 향수를 견주는 문장은 그 향수 몫의 마디까지만 본다
           if (next && !/\n/.test(text.slice(p.e, next.s))) seg = seg.replace(/(,|이고|며|고,)\s*[^,]{0,14}$/, '');
-          const hit = words(seg); if (!Object.keys(hit).length) continue;
+          // 같은 칸에 있어도 다른 향수를 말하는 문장의 냄새는 세지 않는다
+          const hit = words(seg.split(/(?<=[.!?])\s+|\n/).filter(s => !other(s, k) && !/(다면|하면|라면|때는?)\s*$/.test(s) && !WRONG.some(([id, t]) => id === key && s.includes(t))).join('\n')); if (!Object.keys(hit).length) continue;
           const quote = sentence(seg); if (!quote || CUT.test(quote) || GOODS.test(quote) || other(quote, k) || WRONG.some(([id, t]) => id === key && quote.includes(t))) continue;
           const P = out.get(key) ?? { id: k ? key : shortName(e.name).toLowerCase().replace(/[^0-9a-z가-힣]+/g, '-'), brand: k?.[1] ?? '', name: k?.[2] ?? shortName(e.name), slug: e.slug, said: [] };
           const prev = P.said.find(s => s.model === a.model_id && s.q === r.question.slug);
           const rec = { model: a.model_id, ai: label[a.model_id], q: r.question.slug, ask: r.question.text, week: a.week_start, quote, things: Object.keys(hit), miss: MISSING.filter(([, re]) => re.test(seg)).map(m => m[0]) };
-          if (!prev) P.said.push(rec); else if (rec.things.length > prev.things.length) Object.assign(prev, rec);
+          if (!prev) P.said.push(rec); else { const things = [...new Set([...prev.things, ...rec.things])], miss = [...new Set([...prev.miss, ...rec.miss])]; Object.assign(prev, rec.things.length > prev.things.length ? rec : {}, { things, miss }); } // 한 답에서 두 번 말했으면 냄새는 합치고 더 자세한 문장을 남긴다
           out.set(key, P);
         }
       }

@@ -16,7 +16,7 @@ const facets = c => line(FACET + mirror(FACET), 3, c);
 
 // 아무아쥬: 해 모양 메달. 여성은 골 진 돔 뚜껑과 넓은 병, 남성은 단검 자루처럼 양옆으로 벌어진 뚜껑과 좁은 병
 const sun = (y, r, f, ray) => [line(ring(12, r + 5, 100, y).map(([a, b], i) => { const [u, v] = ring(12, r + 10, 100, y)[i]; return `M${a.toFixed(1)} ${b.toFixed(1)}L${u.toFixed(1)} ${v.toFixed(1)}`; }).join(''), 4, ray), near(oval(100, y, r), f, 3.5), line(oval(100, y, r - 7), 2)];
-const khanjar = (cap, light, gem, body, inside, medal, c, name) => [
+export const khanjar = (cap, light, gem, body, inside, medal, c, name) => [
   shape('M57 19Q100 6 143 19L141 38Q122 42 122 72H78Q78 42 59 38z', cap), fill('M88 16H104V74H92V44z', light), line('M83 15L90 42V62M117 15L110 42V62M79 63H121', 3), near(oval(100, 27, 4.5), gem, 2.5),
   shape(rect(41, 74, 118, 174, 5), body), inside, sun(148, 17, medal, medal), text('AMOUAGE', 100, 198, 14, { ...ser, w: 72, b: 700, c }), text(name, 100, 214, 8.5, { ...ser, w: name.length * 6, c })];
 

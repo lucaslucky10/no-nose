@@ -397,11 +397,22 @@ export const NAMES = [
   ['dirty-solid','러쉬','더티 고체 향수',/러쉬 더티|^더티( 11그램)?$/,["대표적인 '더티'",'더티']],
 ];
 // 향수 하나가 아니라 브랜드·가게·세트·생활용품인 이름
-export const NOT_PERFUME = /^(러쉬|러쉬 코리아|탬버린즈|nonfiction|딥티크|르 라보|byredo|creed|chanel|dior|kilian|amouage|bdk|guerlain|hermès|lalique|mancera|montale|xerjoff|tom ford|sw19|센녹|랑방|이솝|자라|조 ?말론|조 러브스|그랑핸드|입생로랑|로에베|세르주 루텐|줄리엣 해즈 어 건|펜할리곤스|산타마리아 노벨라|acqua di parma|frederic malle|frédéric malle|maison francis kurkdjian|프란시스 커정|메종 루이 마리|본투스탠드아웃|에센셜 퍼퓸|essential parfums|디에스 앤 두르가|셀린느|나나파인트|고요이|로얄워터|헤네시|크리글러|오르메|올리브영|lf mall|카카오톡 선물하기|니샤네|마티에르 프르미에르|로이비|인센프|시와 \(siwa\))$|collection|컬렉션|fragrance line|디스커버리|샴푸|섬유향수|엑스클루시프|라르 & 라/i;
+export const NOT_PERFUME = /^(러쉬|러쉬 코리아|탬버린즈|nonfiction|딥티크|르 라보|byredo|creed|chanel|dior|kilian|amouage|bdk|guerlain|hermès|lalique|mancera|montale|xerjoff|tom ford|sw19|센녹|랑방|이솝|자라|조 ?말론|조 러브스|그랑핸드|입생로랑|로에베|세르주 루텐|줄리엣 해즈 어 건|펜할리곤스|산타마리아 노벨라|acqua di parma|frederic malle|frédéric malle|maison francis kurkdjian|프란시스 커정|메종 루이 마리|본투스탠드아웃|에센셜 퍼퓸|essential parfums|디에스 앤 두르가|셀린느|나나파인트|고요이|로얄워터|헤네시|크리글러|오르메|올리브영|lf mall|카카오톡 선물하기|니샤네|마티에르 프르미에르|로이비|인센프|시와 \(siwa\)|maison crivelli)$|collection|컬렉션|fragrance line|디스커버리|샴푸|섬유향수|엑스클루시프|라르 & 라/i;
 // AI가 이름을 잘못 적은 향수: 용량, 가격, 향 설명을 실제 상품과 맞춰 보고 고쳤다. 향수 쪽에 원래 적힌 이름을 밝힌다
 export const MISNAMED = { 'mumchit-bunny-soap': '멀컷 스테이퍼풀 버니쉬' };
 // 사람이 읽어 보고 다른 향수 이야기이거나 일반론이라 뺀 문장: [향수, 문장의 일부]
 export const WRONG = [
+  ['youssoful-moritz', '라페르'],
+  ['la-vie-est-belle', '갓데스'], ['la-vie-est-belle', '생강과 라벤더'],
+  ['liber-between-clouds', '리브르'],
+  ['smoking-hot', '꽃향기를 좋아한다면'],
+  ['afternoon-delight', '부담스럽다면'],
+  ['weekend-for-men', '그린티는'],
+  ['jardin-sur-le-nil', '떼 유롱'],
+  ['susie-salmon', '마린 오키드'],
+  ['noir-extreme', '프리지아'],
+  ['merveilles', '플로럴·아쿠아'], ['russelove', '로즈 아이보'],
+  ['sensle-mute', '제이멜라'], ['daisy', '블러시 스웨이드'], ['lecelle-french-lemon', '향의 비중'],
   ['orpheon-edp', '데이트·근거리 대화'],
   ['dirty-solid', '향 계열부터 고르기'],
   ['dirty-solid', '솔리드 퍼퓸: 플로럴'],

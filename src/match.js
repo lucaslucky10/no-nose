@@ -12,6 +12,13 @@ export function rank(perfumes, picks) {
   list.sort((a, b) => b.hit.length - a.hit.length || (anyLike ? a.rest - b.rest : 0) || b.p.c - a.p.c || b.p.t.length - a.p.t.length);
   return { list, dropped };
 }
+// 다음에 맡을 물건: 1) 지금 맨 앞에 있는 향수들을 가장 반에 가깝게 가르는 것  2) 더 가를 것이 없으면 맨 위 세 향수에 든, 아직 안 맡은 것  3) 그것도 없으면 끝('')
+export function nextThing(perfumes, picks, ids) {
+  const { list } = rank(perfumes, picks), open = ids.filter(id => !(id in picks)), has = (x, id) => x.p.t.some(t => t[0] === id);
+  const most = list[0]?.hit?.length ?? 0, lead = list.filter(x => (x.hit?.length ?? 0) === most), top = list.slice(0, 3);
+  const best = f => open.reduce((a, id) => { const n = f(id); return n > a[1] ? [id, n] : a; }, ['', 0])[0];
+  return best(id => { const k = lead.filter(x => has(x, id)).length; return Math.min(k, lead.length - k); }) || best(id => top.filter(x => has(x, id)).length);
+}
 export const encode = picks => ['y', 'n'].map((k, i) => k + '=' + Object.keys(picks).filter(id => picks[id] === (i ? -1 : 1)).join('.')).join('&');
 export function decode(hash, known) {
   const q = new URLSearchParams(hash.replace(/^#/, '')), out = {};

@@ -35,7 +35,7 @@ const oakmoss = [
   text('501', 100, 76, 13, { w: 26 }), text('Oakmoss', 103, 146, 9, { w: 38, r: -90, a: 'start' }), text("A'ddict", 100, 223, 22, { w: 62, f: 'serif' })];
 
 // 아뜰리에페이(새 병): 연노랑 버섯 뚜껑, 뿌연 유리 토막, 앞면 그림 라벨과 노란 아래 띠
-const faye = (name, w, sky, scene) => [
+export const faye = (name, w, sky, scene) => [
   shape('M72 52Q60 49 60 33Q60 12 84 12H116Q140 12 140 33Q140 49 128 52z', '#f3e586'), fill('M74 34Q74 20 90 20H104Q92 24 84 36z', '#fdf8cf'), shape(rect(70, 52, 60, 33), '#f3e586'),
   shape(box(85, 118, 163, 3), '#eef3f2'), fill(box(96, 100, 142), sky), scene, fill(box(222, 100, 16), '#f7eda4'), line(box(96, 100, 142), 3.5), line('M50 222h100', 3),
   text('ATELIER FAYE', 100, 114, 13, { w: 86, f: 'serif', b: 700 }), text(name, 100, 122, 5.5, { w: w * .62, f: 'serif', b: 700 }), text('EAU DE PARFUM', 100, 233, 6, { w: 50, f: 'serif' })];
