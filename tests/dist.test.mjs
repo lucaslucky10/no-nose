@@ -1,5 +1,5 @@
 // 만든 페이지 검사: 제목, 설명, 미리 보기 그림, 주소, 출처 링크, 측정 주, 키 노출, 말투
-import fs from 'node:fs'; import path from 'node:path'; import test from 'node:test'; import assert from 'node:assert/strict'; import { rank, encode, decode } from '../src/match.js';
+import fs from 'node:fs'; import path from 'node:path'; import test from 'node:test'; import assert from 'node:assert/strict'; import { rank, encode, decode } from '../src/match.js'; import { NAMES, MISNAMED } from '../src/names.mjs';
 const files = fs.globSync('dist/**/index.html'), P = files.map(f => ({ f, s: fs.readFileSync(f, 'utf8') })), one = (s, re) => s.match(re)?.[1];
 const body = s => s.replace(/<(script|style|svg)[\s\S]*?<\/\1>/g, ' ').replace(/<[^>]+>/g, ' ');
 test('페이지마다 제목과 설명이 다르고 그림이 있다', () => {
@@ -16,6 +16,7 @@ test('그린 병이 모두 제대로 된 그림이고, 모양을 모르는 향�
     const s = fs.readFileSync(f, 'utf8'); n++; assert.doesNotMatch(s, /\bNaN\b|undefined|gradient|filter|<image|<script|opacity|href/i, p.id); assert.ok(s.length < 9000, `${p.id} ${s.length}`); assert.match(page, /class="drawn"[^>]*alt="[^"]+ 병을 그린 그림"/, p.id); assert.match(page, /실물 사진을 보고 그린 병이에요/, p.id); assert.ok(home.includes(`bottles/${encodeURIComponent(p.id)}.svg`), p.id); }
   assert.equal(n, seen.size - [...seen.keys()].filter(id => !PS.some(p => p.id === id)).length); assert.ok(n > 0);
 });
+test('AI가 이름을 잘못 적은 향수는 원래 적힌 이름을 밝힌다', () => { for (const [id, was] of Object.entries(MISNAMED)) { assert.ok(NAMES.some(n => n[0] === id && n[3].test(was)), id); const f = `dist/p/${id}/index.html`; if (fs.existsSync(f)) assert.ok(fs.readFileSync(f, 'utf8').includes(`‘${was}’라고 잘못 적었어요`), id); } });
 test('키와 답변 원문이 나가지 않는다', () => { const key = process.env.GENRANK_API_KEY; for (const f of [...fs.globSync('dist/**/*.{html,js,json}'), ...fs.globSync('{src,scripts,tests,docs,.github}/**/*.{js,mjs,py,yml,md}'), 'README.md', 'data/perfumes.json']) { const s = fs.readFileSync(f, 'utf8'); if (key) assert.ok(!s.includes(key), f); assert.ok(!/"response_text"/.test(s) || /mjs$/.test(f), f); } assert.match(fs.readFileSync('.gitignore', 'utf8'), /raw_results\.json/); });
 test('빈말, 이모지, 그라데이션이 없다', () => { const ours = P.map(p => body(p.s.replace(/<blockquote>[\s\S]*?<\/blockquote>/g, ''))).join('\n'); assert.doesNotMatch(ours, /AI 기반|한눈에|스마트한|혁신|손쉽게|완벽한|맞춤형|\p{Extended_Pictographic}/u); assert.doesNotMatch(fs.readFileSync('src/style.css', 'utf8'), /gradient|box-shadow|backdrop/); });
 test('줄 세우기 규칙', () => {

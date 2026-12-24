@@ -2,7 +2,7 @@
 import fs from 'node:fs'; import path from 'node:path';
 import { THINGS, KIN } from './src/things.mjs'; import { defs, eyes, mouth } from './src/art.mjs';
 import { row, src, h, day, icon, url, full, bottle, drawn, grid, shop, look, blank, GR } from './src/view.js'; import { rank } from './src/match.js';
-import { stage, byTime, changes } from './src/order.js';
+import { stage, byTime, changes } from './src/order.js'; import { MISNAMED } from './src/names.mjs';
 const SITE = (process.env.SITE_URL ?? 'http://localhost:4173').replace(/\/$/, '');
 const D = JSON.parse(fs.readFileSync('data/perfumes.json', 'utf8')), F = D.facts, N = D.perfumes.length, S = D.stages;
 import { svg } from './src/bottles/kit.mjs'; const DRAW = {}; // 실물을 보고 그린 병
@@ -72,7 +72,7 @@ for (const raw of D.perfumes) {
 <div class="look">${s.d ? `<figure>${drawn(s, base, `${full(p)} 병을 그린 그림`)}<figcaption>실물 사진을 보고 그린 병이에요. 실제와 조금 다를 수 있어요.</figcaption></figure>` : ''}<figure class="lay">${bottle(s, T, true)}<figcaption>${both ? '위에 있는 냄새가 먼저 나고, 아래에 있는 냄새가 오래 남아요.' : p.things.length > 1 ? `AI가 말한 냄새 ${p.things.length}가지를 한 층씩 쌓았어요.` : `${T[p.things[0][0]].name} 냄새 하나로 설명한 향수예요.`}${s.d ? '' : ' 실제 병 모양은 찾지 못했어요.'}</figcaption></figure></div></header>
 ${p.things.map(([id, n], i) => { const t = T[id], can = p.said.filter(x => x.things.includes(id)), q = can.find(x => !used.has(x)) ?? can[0]; used.add(q); return `<section class="band" style="--c:${t.bg}"><a href="${url(base, 't', id)}" aria-label="${t.name}로 맡아 보는 향수 모두 보기">${i ? icon(id) : eyes + icon(id) + mouth}</a><div>${stage(S[id]) ? `<p class="st">${stage(S[id])}</p>` : ''}<h2>${t.name}</h2><p>${t.how}</p><p>AI ${ais.length}곳 중 ${n}곳이 ‘${t.word}’ 쪽으로 설명했어요. ${KIN[t.kin]}. ${t.why}${t.src ? ` <a href="${t.src}">근거(위키백과)</a>` : ''}</p></div><div class="q"><blockquote>${h(q.quote)}</blockquote>${src({ ai: q.ai, w: q.week, q: q.q, slug: p.slug }, base)}</div></section>`; }).join('')}
 ${p.miss.length ? `<section class="wide"><h2>집에서 못 맡는 냄새</h2><p class="rs">AI는 ${p.miss.join(', ')} 냄새도 난다고 했어요. 대신할 물건을 찾지 못했으니 매장에서 확인하세요.</p></section>` : ''}
-<section class="wide"><h2>AI가 한 말</h2>${ais.length > 1 ? `<p class="rs">${new Set(views(p)).size === 1 ? `AI ${ais.length}곳이 모두 같은 냄새를 말했어요.` : `AI ${ais.length}곳의 말이 서로 달라요.`} 색이 있는 칸이 그 AI가 말한 냄새예요.</p>${grid(p, T, base)}` : ''}<table class="said"><tbody>${p.said.map(x => `<tr><td><blockquote>${h(x.quote)}</blockquote>${src({ ai: x.ai, w: x.week, q: x.q, slug: p.slug }, base)}<span>${x.things.map(icon).join('')}</span></td></tr>`).join('')}</tbody></table></section>
+<section class="wide"><h2>AI가 한 말</h2>${MISNAMED[p.id] ? `<p class="rs">AI는 이 향수를 ‘${h(MISNAMED[p.id])}’라고 잘못 적었어요. 용량과 가격, 향 설명이 맞는 실제 상품의 이름으로 고쳤어요.</p>` : ''}${ais.length > 1 ? `<p class="rs">${new Set(views(p)).size === 1 ? `AI ${ais.length}곳이 모두 같은 냄새를 말했어요.` : `AI ${ais.length}곳의 말이 서로 달라요.`} 색이 있는 칸이 그 AI가 말한 냄새예요.</p>${grid(p, T, base)}` : ''}<table class="said"><tbody>${p.said.map(x => `<tr><td><blockquote>${h(x.quote)}</blockquote>${src({ ai: x.ai, w: x.week, q: x.q, slug: p.slug }, base)}<span>${x.things.map(icon).join('')}</span></td></tr>`).join('')}</tbody></table></section>
 <section class="wide"><h2>냄새가 겹치는 향수</h2><ol>${near.map(x => row({ p: x.p }, T, base)).join('')}</ol><p style="margin-top:26px"><a href="${base}#result">내가 좋아하는 냄새로 고르기</a></p></section>${foot(base)}` });
 }
 for (const t of things) {
