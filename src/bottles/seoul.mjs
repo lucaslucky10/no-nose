@@ -1,11 +1,11 @@
 // 탬버린즈, 메종 마르지엘라 레플리카, 논픽션, 센녹, SW19, 포맨트, 그랑핸드
 import { rect, box, trap, oval, poly, shoulder, shape, fill, line, text, INK, GLASS, SILVER, BLACK, PAPER } from './kit.mjs';
-const SHINE = '#8d8798', IVORY = '#f4f1e4', r1 = v => +v.toFixed(1);
+export const SHINE = '#8d8798', IVORY = '#f4f1e4', r1 = v => +v.toFixed(1);
 // 라벨: 글자가 옆 색에 닿지 않게 색을 덜 어긋나게 놓는다. d는 시작점 다음의 상대 좌표 윤곽
-const tag = (x, y, d, f = PAPER, w = 3.5) => [fill(`M${x + 3.4} ${y - 2.4}${d}`, f), w && line(`M${x} ${y}${d}`, w)];
+export const tag = (x, y, d, f = PAPER, w = 3.5) => [fill(`M${x + 3.4} ${y - 2.4}${d}`, f), w && line(`M${x} ${y}${d}`, w)];
 
 // 탬버린즈: 안쪽 액체 칸 바닥이 둥글고 앞유리가 아래로 휘어 벌어지는 각병, 위쪽 절반을 덮는 흰 라벨. 뚜껑은 향마다 다르다
-const tam = (y, w, name, o) => {
+export const tam = (y, w, name, o) => {
   const L = 100 - w / 2, R = 100 + w / 2, m = y + 80, i = o.side === BLACK ? 17 : 12, k = i + 8; // i: 옆 유리 두께
   return [shape(trap(y, w - 5, 248 - y, w), o.side), o.foot && fill(poly([L + 1, 214], [R - 1, 214], [R, 248], [L, 248]), o.foot),
     tag(L + i, y + 20, `h${w - 2 * i}v60q0 ${222 - m} ${i - 5} ${242 - m}h${10 - w}q${i - 5}-20 ${i - 5} ${m - 242}z`, o.pane, 0), o.foot && fill(rect(L + 7, 222, w - 11, 20), o.foot),
@@ -14,7 +14,7 @@ const tam = (y, w, name, o) => {
     tag(L + 8, y + 12, `h${w - 16}v68h${16 - w}z`, o.paper), text('TAMBURINS', 100, y + 32, 15, { w: w - 32, b: 700 }), text(name, 100, y + 65, 8, { w: name.length * 5.4, b: 700 }), text('PERFUME', 100, y + 73, 5, { w: 23 })];
 };
 // 버가샌달: 옆면이 보이는 짙은 풀빛 유리, 주사위 같은 검은 뚜껑, 연초록 액체
-const berga = [
+export const berga = [
   shape(poly([54, 15], [124, 12], [146, 18], [146, 70], [124, 76], [54, 76]), BLACK), line('M124 18V70', 2.5, SHINE), line('M80 80v5M116 80v5', 4),
   shape(poly([36, 88], [130, 88], [164, 92], [164, 238], [130, 248], [36, 248]), '#5d7262'), fill(poly([133, 90], [164, 94], [164, 238], [133, 246]), '#3f5046'),
   fill('M47 96H120V170Q120 222 126 242H40Q47 222 47 170z', '#d9ead0'), fill('M57 162H110V206q0 12-12 12H69q-12 0-12-12z', '#a9cf97'),
@@ -22,7 +22,7 @@ const berga = [
   tag(42, 100, 'h82v68h-82z'), text('TAMBURINS', 83, 120, 14, { w: 67, b: 700 }), text('BERGA SANDAL', 83, 153, 7.5, { w: 52, b: 700 }), text('PERFUME', 83, 161, 5, { w: 22 })];
 
 // 메종 마르지엘라 레플리카: 어깨가 비스듬한 원통, 흰 실을 감은 목, 뚜껑 없이 드러난 은색 분무구, 약병 같은 큰 흰 천 라벨, 두꺼운 유리 바닥
-const replica = (name, juice, w) => [
+export const replica = (name, juice, w) => [
   shape('M87 12h26q-6 9-2 19H89q4-10-2-19z', SILVER, 5), line('M100 20v10', 3), shape(trap(31, 32, 10, 42), SILVER, 4), shape(box(41, 50, 21, 4), IVORY, 5), line('M79 48h42M79 55h42', 1.6, '#a39d8e'),
   shape('M80 63H120L145 75Q152 79 152 87V238q0 10-10 10H58q-10 0-10-10V87Q48 79 55 75z', GLASS), fill('M74 69H126L143 77Q149 80 149 88V222H51V88Q51 80 57 77z', juice), line('M52 85Q100 91 148 85', 2.5), line('M51 224Q100 230 149 224', 3),
   tag(56, 93, 'h88v122h-88z'), line(rect(60, 97, 80, 114), 1),
@@ -31,30 +31,30 @@ const replica = (name, juice, w) => [
   line('M64 147.5h72M64 161h72M64 175h72M64 189h72', 1, '#8f8a86'), text('Maison Margiela', 100, 201, 9, { w: 60, f: 'serif' }), text('PARIS', 100, 208, 5, { w: 15, f: 'serif' })];
 
 // 논픽션: 바닥이 둥근 두꺼운 원통, 검은 원통 뚜껑, 반원과 네모를 이은 라벨. NONFICTION이 반원을 따라 돈다(상탈 크림은 위, 가이악 플라워는 아래)
-const ring = (cy, r, s) => [...'NONFICTION'].map((c, i) => { const d = (i - 4.5) * 20.5, t = d * Math.PI / 180; return text(c, r1(100 + r * Math.sin(t)), r1(cy - s * r * Math.cos(t)), 11, { f: 'serif', r: Math.round(s * d) }); });
-const non = (label, juice, body) => [
+export const ring = (cy, r, s) => [...'NONFICTION'].map((c, i) => { const d = (i - 4.5) * 20.5, t = d * Math.PI / 180; return text(c, r1(100 + r * Math.sin(t)), r1(cy - s * r * Math.cos(t)), 11, { f: 'serif', r: Math.round(s * d) }); });
+export const non = (label, juice, body) => [
   shape(box(12, 60, 58, 3), BLACK), line('M80 22v38', 3, SHINE), line('M82 74h36', 4),
   shape(shoulder(78, 108, 170, 9, 26), GLASS), fill('M51 92H149V212H51z', juice), line('M50 90h100', 2.5), line('M49 217Q100 225 151 217', 3), tag(...label), body];
-const santal = non([62, 135, 'a38 38 0 0 1 76 0v69q0 5-5 5h-66q-5 0-5-5z'], '#e9ebd3', [
+export const santal = non([62, 135, 'a38 38 0 0 1 76 0v69q0 5-5 5h-66q-5 0-5-5z'], '#e9ebd3', [
   line('M66 146v-11a34 34 0 0 1 68 0v11', 1.5), ring(135, 22.5, 1), line('M82 202H68V150h64v52h-14', 1.5),
   text('SANTAL', 100, 166, 13, { w: 46, f: 'serif' }), text('CREAM', 100, 179, 13, { w: 43, f: 'serif' }), text('100ml — 3.4fl', 100, 190, 7.5, { w: 50, f: 'serif' }), text('Perfume', 100, 204.5, 9, { w: 31, f: 'serif' })]);
-const gaiac = non([62, 100, 'h76v64a38 38 0 0 1-76 0z'], '#cfd3ae', [
+export const gaiac = non([62, 100, 'h76v64a38 38 0 0 1-76 0z'], '#cfd3ae', [
   line('M66 154v10a34 34 0 0 0 68 0v-10', 1.5), ring(164, 30.5, -1), line('M82 147H68V105h64v42h-14', 1.5),
   text('GAIAC', 100, 119, 13, { w: 38, f: 'serif' }), text('FLOWER', 100, 131, 13, { w: 50, f: 'serif' }), text('100ml — 3.4fl', 100, 141, 7.5, { w: 50, f: 'serif' }), text('Perfume', 100, 150, 9, { w: 31, f: 'serif' })]);
 
 // 센녹: 정사각에 가까운 투명 각병, 하얀 공 뚜껑, 앞면을 거의 덮는 흰 라벨에 아주 굵은 향 이름
-const sennok = (juice, words) => [
+export const sennok = (juice, words) => [
   shape(oval(100, 51, 39), PAPER), fill('M141 42A38 38 0 0 1 76 76A48 48 0 0 0 141 42z', '#dcdae2'), line('M75 44Q79 30 92 25', 3, '#c9c4cf'), line('M86 92h28', 5),
   shape(rect(23, 97, 154, 151, 3), GLASS), tag(33, 107, 'h134v123q0 7-7 7h-120q-7 0-7-7z', juice, 2.5),
   tag(42, 112, 'h116v120h-116z', PAPER, 0), words.map(([s, w], i) => text(s, 100, 136 + i * 20, 23, { w, b: 900 })), text('SENNOK', 100, 217, 8.5, { w: 34, b: 900 }), text('PERFUME', 100, 224, 5, { w: 20 }), line('M84 229h32', 1)];
 
 // SW19: 투명 각병, 원통 뚜껑, 아치 모양 흰 라벨의 가장자리를 따라 글이 한 바퀴 돌아 안쪽으로 감긴다
-const G = { A: [0, 0, 1, 3, 2, 0, 1.6, 1, .4, 1], T: [0, 3, 2, 3, 1, 3, 1, 0], R: [0, 0, 0, 3, 2, 3, 2, 1.6, 0, 1.4, 2, 0], N: [0, 0, 0, 3, 2, 0, 2, 3], S: [2, 2.7, 1, 3, 0, 2.2, 2, .9, 1, 0, 0, .3], I: [1, 0, 1, 3], O: [0, 0, 0, 3, 2, 3, 2, 0, 0, 0], L: [0, 3, 0, 0, 2, 0], C: [2, 3, 0, 3, 0, 0, 2, 0], E: [2, 3, 0, 3, 0, 1.5, 1.7, 1.5, 0, 1.5, 0, 0, 2, 0], V: [0, 3, 1, 0, 2, 3], M: [0, 0, 0, 3, 1, 1, 2, 3, 2, 0] };
-const arc = (s, r, from, step, cy = 147) => [...s].map((c, i) => { // 좁고 긴 글자를 획으로 그려 호 위에 세운다
+export const G = { A: [0, 0, 1, 3, 2, 0, 1.6, 1, .4, 1], T: [0, 3, 2, 3, 1, 3, 1, 0], R: [0, 0, 0, 3, 2, 3, 2, 1.6, 0, 1.4, 2, 0], N: [0, 0, 0, 3, 2, 0, 2, 3], S: [2, 2.7, 1, 3, 0, 2.2, 2, .9, 1, 0, 0, .3], I: [1, 0, 1, 3], O: [0, 0, 0, 3, 2, 3, 2, 0, 0, 0], L: [0, 3, 0, 0, 2, 0], C: [2, 3, 0, 3, 0, 0, 2, 0], E: [2, 3, 0, 3, 0, 1.5, 1.7, 1.5, 0, 1.5, 0, 0, 2, 0], V: [0, 3, 1, 0, 2, 3], M: [0, 0, 0, 3, 1, 1, 2, 3, 2, 0] };
+export const arc = (s, r, from, step, cy = 147) => [...s].map((c, i) => { // 좁고 긴 글자를 획으로 그려 호 위에 세운다
   const p = G[c]; if (!p) return ''; let d = '', X, Y;
   for (let k = 0; k < p.length; k += 2) { const t = (from + i * step + (p[k] - 1) * 68 / r) * Math.PI / 180, q = r + p[k + 1] * 2.2, x = r1(100 + q * Math.sin(t)), y = r1(cy - q * Math.cos(t)); d += k ? `l${r1(x - X)} ${r1(y - Y)}` : `M${x} ${y}`; X = x; Y = y; }
   return d; }).join('').replace(/ -/g, '-').replace(/([^\d.])0\./g, '$1.');
-const sw = (hour, cap, juice, c = INK) => [
+export const sw = (hour, cap, juice, c = INK) => [
   shape(box(12, 70, 70, 3), cap), line('M77 22v48', 3, cap === BLACK ? SHINE : '#c9c4cf'), line('M84 86h32', 5),
   shape(rect(38, 91, 124, 157, 3), GLASS), tag(47, 113, 'h106l-3 118q-1 6-7 6h-86q-6 0-7-6z', juice, 0), line('M71 113H46L50 231q1 6 7 6H143q6 0 7-6L154 113H129', 2.5),
   tag(56, 147, 'a44 44 0 0 1 88 0v83h-88z'), line(arc('A TRANSITIONAL SCENT', 33, -54, 7.3) + arc('OVER TIME', 22, -66, 10.6), 1.1, c),
@@ -62,14 +62,14 @@ const sw = (hour, cap, juice, c = INK) => [
   text('SW19', 100, 177, 18, { w: 40, b: 700, c }), text(hour, 100, 191, 13, { w: hour.length * 6.4, b: 700, c }), line('M89 200h22M87 205h26', 1.2, c)];
 
 // 포맨트: 낮고 넓은 검은 원통, 모자처럼 넓은 뚜껑과 잘록한 목, 앞면을 덮는 흰 라벨의 큰 FORMENT
-const forment = [
+export const forment = [
   shape('M60 53H140q-7 5-7 13V103H67V66q0-8-7-13z', BLACK), shape(box(13, 100, 40, 5), BLACK), line('M61 21v22', 3, SHINE), line('M75 66v28', 3, SHINE), line('M54 52h92', 2, SHINE),
   shape(shoulder(100, 172, 148, 8, 24), BLACK), line('M24 237H176', 2, SHINE), tag(24, 109, 'h152v118h-152z', PAPER, 3),
   text('FORMENT', 100, 145, 32, { w: 134, b: 700 }), text('Cotton Hug', 100, 208, 11, { w: 52 }), text('SIGNATURE PERFUME', 100, 217, 5.5, { w: 55, b: 700 })];
 
 // 그랑핸드 수지 살몬: 가늘고 긴 투명 분무병, 반투명 덮개 속 분무구, 올이 보이는 삼베 천에 타자기 글씨를 찍은 라벨
-const weave = y => `M60 ${y}` + 'l5 5 5-5'.repeat(8);
-const susie = [
+export const weave = y => `M60 ${y}` + 'l5 5 5-5'.repeat(8);
+export const susie = [
   shape(trap(12, 32, 56, 39), '#dbe5f0', 5), fill(rect(94, 24, 13, 42), PAPER), line('M93 66V38h4V26h9v12h3V66', 2.5), shape(box(67, 46, 22, 3), '#dbe5f0', 5), line('M79 75h42M79 81h42', 2),
   shape(shoulder(92, 90, 156, 24, 12), GLASS), fill(shoulder(104, 80, 140, 14, 8), '#f3ecc9'), line('M62 104h76', 2.5), line('M100 95v17', 2.5),
   tag(55, 116, 'h90v118h-90z', '#dcc08c', 0), tag(55, 134, 'h90v82h-90z', '#f3e8cf', 0), line('M55 116h90M55 234h90', 3), line(weave(119) + weave(125) + weave(219) + weave(225), 1.5, '#8f6c38'),

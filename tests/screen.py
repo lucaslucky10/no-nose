@@ -60,6 +60,8 @@ def limits(new):
     pg.click('.reset'); pg.click('.no'); pg.wait_for_timeout(950); pg.reload(); pg.wait_for_timeout(200); yield '받은 링크를 보다가 내가 고르면 저장됨', '싫어요 깎은 연필' in pg.inner_text('#rs')
     pg.goto(U + '#y=towel'); pg.reload(); pg.click('.reset'); yield '받은 링크를 봐도 내 결과가 남음', '싫어요 깎은 연필' in pg.inner_text('#rs'); pg.goto(U + '#y=pencil'); pg.reload(); pg.wait_for_timeout(200)
     pg.fill('#find', '상 탈'); n = pg.locator('#all li:visible').count(); yield f'이름 찾기 {n}개', 0 < n < 6
+    pg.fill('#find', ''); first = pg.locator('#all li:visible').count(); pg.click('#abc [data-l="ㅂ"]'); some = pg.eval_on_selector_all('#all li:not([hidden])', 'e=>e.map(x=>x.dataset.l)'); yield f'처음에는 자주 나온 {first}개, 첫 글자를 누르면 그 글자 {len(some)}개만', first == 30 and len(some) > 0 and set(some) == {'ㅂ'}
+    pg.click('#abc [data-l=""]'); yield '모두 누르면 전부 보임', pg.locator('#all li:visible').count() == len(D['perfumes'])
     pg.fill('#find', '없는향수'); yield '찾는 향수가 없을 때', '나오지 않았어요' in pg.inner_text('#cnt')
     pg.evaluate("()=>{Object.defineProperty(navigator,'clipboard',{value:{writeText:()=>Promise.reject(1)},configurable:true})}"); pg.click('.memo'); pg.wait_for_timeout(100); m = pg.input_value('#memo'); yield '복사가 막혀도 메모가 보임', pg.is_visible('#memo') and m.startswith('시향할 향수') and '#y=pencil' in m
     pg.goto(U + '#y='); pg.reload(); pick(pg, 'x' * 14); yield '모두 집에 없어도 멈추지 않음', '다 맡았어요' in pg.inner_text('.say') and pg.locator('#top li.big').count() == 3

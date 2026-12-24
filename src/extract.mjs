@@ -1,6 +1,6 @@
 // API 답변 원문 → 향수마다 냄새 낱말과 근거 문장. 새 주의 응답을 넣어도 같은 규칙으로 돈다.
 import { THINGS, MISSING } from './things.mjs';
-import { NAMES, NOT_PERFUME } from './names.mjs';
+import { NAMES, NOT_PERFUME, WRONG } from './names.mjs';
 const GENERIC = /^(edp|edt|오드|퍼퓸|뚜왈렛|향수|고체|솔리드|오드퍼퓸|parfum|eau|de|for|the|바디미스트|\d+(ml|g)?.*)$/i;
 export const clean = t => t.replace(/\[([^\]]*)\]\([^)\s]*\)/g, '$1').replace(/https?:\/\/[^\s)\]]+/g, '').replace(/\[\d+(?:,\s*\d+)*\]/g, '')
   .replace(/\\([()\-~\[\]])/g, '$1').replace(/[*#`_]+/g, '').replace(/\((?:[\w-]+\.)+[a-z]{2,}(?:\.[a-z]{2})?\)/g, '').replace(/[ \t]+/g, ' ');
@@ -8,11 +8,11 @@ export const clean = t => t.replace(/\[([^\]]*)\]\([^)\s]*\)/g, '$1').replace(/h
 const esc = s => [...s.replace(/\s+/g, '')].map(c => c.replace(/[.*+?^${}()|[\]\\]/, '\\$&')).join('\\s*');
 const known = name => NAMES.find(n => n[3].test(name));
 function aliases(name) {
-  const k = known(name); if (k) return k[4].map(s => s.replace(/\\/g, ''));
+  const k = known(name); if (k?.[4]) return k[4].map(s => s.replace(/\\/g, ''));
   const base = name.replace(/\(.*?\)/g, '').replace(/\[.*?\]/g, '').trim();
   const cut = base.split(/\s+/).filter(w => !GENERIC.test(w)).join(' ');
   const rest = cut.split(' ').slice(1).join(' ');
-  return [...new Set([name, base, cut, rest.length > 3 ? rest : ''])].filter(s => s.length > 1);
+  return [...new Set([name, base, cut, rest.length > 3 ? rest : '', ...(k ? [k[1] + ' ' + k[2], ...(k[5] ?? [])] : [])])].filter(s => s.length > 1);
 }
 function spots(text, name) {
   const list = aliases(name).sort((x, y) => y.length - x.length); if (!list.length) return [];
@@ -30,19 +30,26 @@ export function words(seg) {
   return hit;
 }
 function tidy(s) {
-  s = s.replace(/\s+/g, ' ').trim();
+  // 문장 끝의 인용 번호, 가격과 별점, 링크 안내, 출처 표시를 뗀다
+  s = s.replace(/\s+/g, ' ').trim().replace(/(?<=[가-힣)”"])\s\d(?=\s*(?:[→+.,]|$))/g, '').replace(/^>\s*/, '').replace(/^₩[\d,]+\s*—\s*/, '').replace(/^\d\.\d★\s*\([\d,]+ reviews\)\s*—\s*/, '').replace(/^[^—.]{1,14}\s—\s(?=.{20})/, '')
+    .replace(/^.{0,24}제품의 상세 페이지로 이동합니다\.?\)?\s*[:：]?\s*/, '').replace(/\s*\(출처[^)]*\)/g, '').replace(/^["“]([^"”]+)["”]$/, '$1').replace(/\s+([.,])/g, '$1');
   for (let i = 0; i < 4; i++) s = s.replace(/^[\s\-–—:：•|,.*()]+/, '').replace(/^\([^)]{0,60}\)\s*/, '')
     .replace(/^(남성용[^)]*\)|[A-Za-z][^:：()]{0,50}\))\s*[:：]?\s*/, '')
-    .replace(/^(오 드 (퍼퓸|뚜왈렛|코롱)|오드퍼퓸|코롱|EDP|EDT|\d+ml|향의 특징|향 ?특징|특징|설명|추천 이유|추천 향|매력|이미지|노트|주요 노트)(\s*\([^)]*\))?\s*[:：—-]\s*/, '').replace(/^(은|는|이|가|의)\s+/, '').replace(/^[^()]{0,12}\)\s*[:：]\s*/, '').replace(/^추천 포인트\s*[:：]\s*/, '');
+    .replace(/^(오 드 (퍼퓸|뚜왈렛|코롱)|오드퍼퓸|코롱|EDP|EDT|\d+ml|향의 특징|향조 ?특징|향 ?특징|향의 느낌|향 느낌|향 계열|향조|핵심 노트|분위기|느낌|느낌상|계열|특징|설명|추천 이유|추천 향|매력|이미지|노트|주요 노트)(\s*\([^)]*\))?\s*[:：—-]\s*/, '').replace(/^(은|는|이|가|의)\s+/, '').replace(/^[^()]{0,12}\)\s*[:：]\s*/, '').replace(/^추천 포인트\s*[:：]\s*/, '');
   return s.replace(/[\s\-–—:•|,]+$/, '').trim();
 }
+// 다른 향수를 설명한 문장이거나 앞이 잘린 문장이면 근거로 쓰지 않는다
+const CUT = /^(처럼|부터|또는|까지|보다는?|[와과] 같은|등[의은도]? |도 |나 |이나 )/;
+// 쇼핑몰 상품 제목을 그대로 옮긴 것과 끝이 잘린 문장
+const GOODS = /승무원|명품 수제|\d\+\d|롱래스팅|(향수|비누향|우디향|살냄새|퍼퓸|샌달우드).*\d+ ?ml( |$)(?!.*[.요다]$)|\d+ ?ml .*(향수|비누향|살냄새|머스크향|우디향)$|(어우러지|더했|되었|하였)$/;
+const other = (s, k) => NAMES.some(n => n[0] !== k?.[0] && n[1] !== k?.[1] && n[1].length > 2 && s.includes(n[1])) || NAMES.some(n => n[0] !== k?.[0] && n[2].length > 3 && !Object.keys(words(n[2])).length && !/^오 드|머스크|로즈|피오니|매그놀리아|네롤리|프리지아/.test(n[2]) && /[가-힣]{2}/.test(n[2]) && n[2] !== k?.[2] && !k?.[2]?.includes(n[2]) && s.includes(n[2]));
 function sentence(seg) {
   const parts = seg.split(/(?<=[.!?])\s+|\n/).map(tidy).filter(s => s.length > 5);
   const best = parts.map(p => [Object.keys(words(p)).length, p]).sort((a, b) => b[0] - a[0])[0];
   if (!best || !best[0]) return null;
   return best[1];
 }
-// '브랜드 솔리드 퍼퓸'처럼 향이 여러 개인 제품군 이름은 향수 하나로 치지 않는다
+// 이름 사전에 없는 향수는 AI 두 곳 이상이 설명했을 때만 넣는다. '브랜드 솔리드 퍼퓸'처럼 향이 여러 개인 제품군 이름은 향수 하나로 치지 않는다
 const LINE = /^\S+\s+(솔리드|고체|퍼퓸|오드|오 드)\s*(퍼퓸|향수|밤)?$/;
 const shortName = n => n.replace(/\s*\d+(ml|g)\b.*$/, '').replace(/\s*\([^)]*\)?$/, '').replace(/\s*[-–]\s*/g, ' ').replace(/ 공식 EDP$/, '').trim();
 export function extract(api) {
@@ -74,7 +81,7 @@ export function extract(api) {
           // 한 줄에 여러 향수를 견주는 문장은 그 향수 몫의 마디까지만 본다
           if (next && !/\n/.test(text.slice(p.e, next.s))) seg = seg.replace(/(,|이고|며|고,)\s*[^,]{0,14}$/, '');
           const hit = words(seg); if (!Object.keys(hit).length) continue;
-          const quote = sentence(seg); if (!quote) continue;
+          const quote = sentence(seg); if (!quote || CUT.test(quote) || GOODS.test(quote) || other(quote, k) || WRONG.some(([id, t]) => id === key && quote.includes(t))) continue;
           const P = out.get(key) ?? { id: k ? key : shortName(e.name).toLowerCase().replace(/[^0-9a-z가-힣]+/g, '-'), brand: k?.[1] ?? '', name: k?.[2] ?? shortName(e.name), slug: e.slug, said: [] };
           const prev = P.said.find(s => s.model === a.model_id && s.q === r.question.slug);
           const rec = { model: a.model_id, ai: label[a.model_id], q: r.question.slug, ask: r.question.text, week: a.week_start, quote, things: Object.keys(hit), miss: MISSING.filter(([, re]) => re.test(seg)).map(m => m[0]) };
@@ -85,7 +92,7 @@ export function extract(api) {
     }
   }
   const byWeek = Object.groupBy(answers, x => x.a.week_start), weekly = Object.fromEntries(Object.entries(byWeek).map(([w, xs]) => [w, { facts: facts(xs), stages: stages(xs) }]));
-  return { ...total([...out.values()].filter(P => P.brand || !LINE.test(P.name)), weekly), questions: api.results.filter(r => r.question.categories.includes(cat)).map(r => ({ slug: r.question.slug, text: r.question.text })) };
+  return { ...total([...out.values()].filter(P => P.brand || (!LINE.test(P.name) && new Set(P.said.map(s => seat(s.model))).size > 1)), weekly), questions: api.results.filter(r => r.question.categories.includes(cat)).map(r => ({ slug: r.question.slug, text: r.question.text })) };
 }
 // 같은 AI의 새 버전은 같은 곳으로 센다
 export const seat = model => (/^anthropic/.test(model) ? 'Claude' : /^google/.test(model) ? 'Gemini' : /^openai/.test(model) ? 'ChatGPT' : ({ 'serpapi/google-ai-overview': 'Google AI Overviews', 'serpapi/google-ai-mode': 'Google AI Mode', 'serpapi/naver-ai-mode': 'Naver AI Tab', 'serpapi/naver-ai-overview': 'Naver AI Briefing', 'serpapi/bing-copilot': 'Microsoft Copilot' })[model] ?? model);

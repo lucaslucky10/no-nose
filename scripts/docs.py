@@ -2,11 +2,12 @@
 import sys, base64
 from concurrent.futures import ThreadPoolExecutor
 from playwright.sync_api import sync_playwright
-U = 'http://127.0.0.1:4173/'
+# 결과 그림에 사이트 주소가 찍히므로, 주소는 실제 사이트로 두고 내용은 내 컴퓨터의 서버에서 가져온다
+U, LOCAL = 'https://lucaslucky10.github.io/no-nose/', 'http://127.0.0.1:4173/'
 def shot(job):
     name, path, pick, sel = job
     with sync_playwright() as p:
-        b = p.chromium.launch(channel='msedge' if sys.platform == 'win32' else None); pg = b.new_page(viewport={'width': 390, 'height': 844}, device_scale_factor=1.5); pg.goto(U + path); pg.wait_for_timeout(700)
+        b = p.chromium.launch(channel='msedge' if sys.platform == 'win32' else None); pg = b.new_page(viewport={'width': 390, 'height': 844}, device_scale_factor=1.5); pg.route(U + '**', lambda r: r.fulfill(response=pg.request.get(r.request.url.replace(U, LOCAL)))); pg.goto(U + path); pg.wait_for_timeout(700)
         for c in pick: pg.click(c); pg.wait_for_timeout(950)
         if name == 'card':
             pg.click('.draw'); pg.wait_for_selector('#card:not([hidden])'); pg.wait_for_timeout(400)

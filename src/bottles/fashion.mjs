@@ -1,21 +1,21 @@
 // 디올, 샤넬, 에르메스, 프라다, 크리드, 몽블랑, 버버리
 import { rect, box, trap, oval, shoulder, shape, fill, line, text, INK, GLASS, SILVER, BLACK, PAPER } from './kit.mjs';
-const GRAY = '#8d8798';                                              // 검은 병 위의 밝은 선
-const mirror = d => d.replace(/([A-Z])([^A-Zz]*)/g, (_, c, s) => c + s.trim().split(/[ ,]+/).map((v, i) => i % 2 ? v : 200 - v).join(' ')); // 좌우 뒤집기(절대 좌표만)
+export const GRAY = '#8d8798';                                              // 검은 병 위의 밝은 선
+export const mirror = d => d.replace(/([A-Z])([^A-Zz]*)/g, (_, c, s) => c + s.trim().split(/[ ,]+/).map((v, i) => i % 2 ? v : 200 - v).join(' ')); // 좌우 뒤집기(절대 좌표만)
 // 작은 조각은 색 판을 먹선에 바짝 붙인다(다 어긋나면 뭉개져 보인다)
-const near = (d, f, w = 0, x = 3.5, y = -3) => [fill(d.replace(/([MLHVQCA])([^A-Za-z]*)/g, (_, c, s) => c + s.trim().split(/[ ,]+/).map((v, i) => +(+v + (c === 'H' ? x : c === 'V' ? y : c === 'A' ? [0, 0, 0, 0, 0, x, y][i % 7] : i % 2 ? y : x)).toFixed(1)).join(' ')), f), w && line(d, w)];
+export const near = (d, f, w = 0, x = 3.5, y = -3) => [fill(d.replace(/([MLHVQCA])([^A-Za-z]*)/g, (_, c, s) => c + s.trim().split(/[ ,]+/).map((v, i) => +(+v + (c === 'H' ? x : c === 'V' ? y : c === 'A' ? [0, 0, 0, 0, 0, x, y][i % 7] : i % 2 ? y : x)).toFixed(1)).join(' ')), f), w && line(d, w)];
 // 소바쥬 계열: 가로 홈이 세 줄 난 검은 원통 뚜껑, 바닥이 둥근 원통
-const drum = (y, w) => { const l = 100 - w / 2, r = 100 + w / 2; return `M${l} ${y + 10}Q${l} ${y} ${l + 10} ${y}H${r - 10}Q${r} ${y} ${r} ${y + 10}V232Q${r} 242 ${r - 12} 244Q100 252 ${l + 12} 244Q${l} 242 ${l} 232z`; };
-const ridged = (w, h) => [shape(box(12, w, h, 4), BLACK), [1, 2, 3].map(i => line(`M${100 - w / 2 + 5} ${12 + h * i / 4 - 2}h${w - 14}`, 3, GRAY)), line(`M${100 - w / 2 + 6} ${6 + h}h${w - 15}`, 3, SILVER)];
+export const drum = (y, w) => { const l = 100 - w / 2, r = 100 + w / 2; return `M${l} ${y + 10}Q${l} ${y} ${l + 10} ${y}H${r - 10}Q${r} ${y} ${r} ${y + 10}V232Q${r} 242 ${r - 12} 244Q100 252 ${l + 12} 244Q${l} 242 ${l} 232z`; };
+export const ridged = (w, h) => [shape(box(12, w, h, 4), BLACK), [1, 2, 3].map(i => line(`M${100 - w / 2 + 5} ${12 + h * i / 4 - 2}h${w - 14}`, 3, GRAY)), line(`M${100 - w / 2 + 6} ${6 + h}h${w - 15}`, 3, SILVER)];
 // 샹스: 은테 두른 동그란 납작병, 속이 비치는 네모 뚜껑
-const chance = (juice, pale, name) => [
+export const chance = (juice, pale, name) => [
   shape(box(24, 50, 50, 2), GLASS, 5), near(box(38, 18, 36, 3), SILVER, 3), line('M91 50h18', 2.5), near(box(74, 32, 13), SILVER, 5), line('M94 78v5M106 78v5', 2.5),
   shape('M67 248A86 84 0 1 1 133 248z', '#d3d9dc'), shape('M70 237A74 72 0 1 1 130 237z', pale, 3.5), fill('M49 119Q100 130 151 119A74 72 0 0 1 130 237H70A74 72 0 0 1 49 119z', juice), line('M49 119Q100 130 151 119', 3), line('M100 90v57', 2.5),
   text('CHANCE', 100, 168, 15, { w: 58, b: 700, c: '#ffffff' }), text('CHANEL', 100, 184, 15, { w: 58, b: 700 }), text(name, 100, 224, 8, { w: 56, c: '#8a5a3c' })];
 // 크리드: 위로 벌어진 뚜껑, 비스듬한 어깨, X자로 엇갈린 밑줄, 받침 테
-const creed = (cap, glass, inside, foot = glass) => [
+export const creed = (cap, glass, inside, foot = glass) => [
   shape('M71 19Q100 8 129 19C129 42 119 54 119 80H81C81 54 71 42 71 19z', cap), shape('M82 89Q80 97 62 102L44 108Q38 110 38 118V236H162V118Q162 110 156 108L138 102Q120 97 118 89z', glass), near(box(80, 40, 9, 3), foot, 4), inside, near(rect(33, 236, 134, 12, 5), foot, 5)];
-const creedMark = c => [text('CREED', 100, 132, 20, { w: 78, f: 'serif', b: 700, c }), line('M62 133Q86 146 138 152M138 133Q114 146 62 152', 3, c)];
+export const creedMark = c => [text('CREED', 100, 132, 20, { w: 78, f: 'serif', b: 700, c }), line('M62 133Q86 146 138 152M138 133Q114 146 62 152', 3, c)];
 export default {
   // 거의 검은 남색의 낮고 굵은 원통, 앞면의 가는 네모 테
   'sauvage-elixir': [ridged(70, 78), shape(drum(90, 128), '#1f2744'), near(rect(125, 105, 17, 107), '#2f4c8c'), line(rect(50, 104, 100, 108), 2.5, '#7c8cb8'),

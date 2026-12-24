@@ -1,22 +1,22 @@
 // 국내 데일리 향수, 고체 향수, 미스트
 import { rect, box, trap, oval, poly, shoulder, shape, fill, line, text, INK, GLASS, SILVER, GOLD, BLACK, PAPER } from './kit.mjs';
-const SHINE = '#8d8798', STEEL = '#8b8f9b', n = v => +v.toFixed(1);
+export const SHINE = '#8d8798', STEEL = '#8b8f9b', n = v => +v.toFixed(1);
 // 기울인 타원
-const tilt = (cx, cy, rx, ry, deg) => { const a = deg * Math.PI / 180, x = +(rx * 1.001 * Math.cos(a)).toFixed(2), y = +(rx * 1.001 * Math.sin(a)).toFixed(2); return `M${+(cx - x).toFixed(2)} ${+(cy - y).toFixed(2)}a${rx} ${ry} ${deg} 1 0 ${+(2 * x).toFixed(2)} ${+(2 * y).toFixed(2)}a${rx} ${ry} ${deg} 1 0 ${+(-2 * x).toFixed(2)} ${+(-2 * y).toFixed(2)}z`; };
+export const tilt = (cx, cy, rx, ry, deg) => { const a = deg * Math.PI / 180, x = +(rx * 1.001 * Math.cos(a)).toFixed(2), y = +(rx * 1.001 * Math.sin(a)).toFixed(2); return `M${+(cx - x).toFixed(2)} ${+(cy - y).toFixed(2)}a${rx} ${ry} ${deg} 1 0 ${+(2 * x).toFixed(2)} ${+(2 * y).toFixed(2)}a${rx} ${ry} ${deg} 1 0 ${+(-2 * x).toFixed(2)} ${+(-2 * y).toFixed(2)}z`; };
 // 옆구리가 살짝 부른 병: 위·가운데·아래 너비가 다르다
-const barrel = (y, top, mid, bot, h, r, rb) => { const t = top / 2, b = bot / 2, c = mid - (top + bot) / 4, B = y + h, m = y + h / 2, p = t - (c - t) * r / (h / 2 - r), q = b - (c - b) * rb / (h / 2 - rb); return `M${n(100 - p + r)} ${y}H${n(100 + p - r)}Q${n(100 + p)} ${y} ${n(100 + t)} ${y + r}Q${n(100 + c)} ${m} ${n(100 + b)} ${B - rb}Q${n(100 + q)} ${B} ${n(100 + q - rb)} ${B}H${n(100 - q + rb)}Q${n(100 - q)} ${B} ${n(100 - b)} ${B - rb}Q${n(100 - c)} ${m} ${n(100 - t)} ${y + r}Q${n(100 - p)} ${y} ${n(100 - p + r)} ${y}z`; };
+export const barrel = (y, top, mid, bot, h, r, rb) => { const t = top / 2, b = bot / 2, c = mid - (top + bot) / 4, B = y + h, m = y + h / 2, p = t - (c - t) * r / (h / 2 - r), q = b - (c - b) * rb / (h / 2 - rb); return `M${n(100 - p + r)} ${y}H${n(100 + p - r)}Q${n(100 + p)} ${y} ${n(100 + t)} ${y + r}Q${n(100 + c)} ${m} ${n(100 + b)} ${B - rb}Q${n(100 + q)} ${B} ${n(100 + q - rb)} ${B}H${n(100 - q + rb)}Q${n(100 - q)} ${B} ${n(100 - b)} ${B - rb}Q${n(100 - c)} ${m} ${n(100 - t)} ${y + r}Q${n(100 - p)} ${y} ${n(100 - p + r)} ${y}z`; };
 // 거울 같은 은색 원통 뚜껑: 어두운 세로 띠가 비친다
-const chrome = (w, h, dark = [.42, .22]) => [shape(box(12, w, h, 3), SILVER), fill(rect(100 - w / 2 + w * dark[0], 12, w * dark[1], h), STEEL)];
+export const chrome = (w, h, dark = [.42, .22]) => [shape(box(12, w, h, 3), SILVER), fill(rect(100 - w / 2 + w * dark[0], 12, w * dark[1], h), STEEL)];
 
 // 케이니치: 네모반듯한 두꺼운 유리, 안쪽 칸은 아래로 좁아지며 둥글다. 검은 원통 뚜껑, 위쪽 흰 라벨
-const kniche = (name, w, juice) => [
+export const kniche = (name, w, juice) => [
   fill(box(66, 46, 14), GLASS), shape(box(12, 60, 57, 3), BLACK), line('M80 22v37', 3, SHINE), line('M78 71v6M122 71v6', 4),
   shape(box(79, 98, 169, 4), GLASS), fill('M57 92H143L137 214Q136 230 121 230H79Q64 230 63 214z', juice), line('M57 90H143L137 214Q136 230 121 230H79Q64 230 63 214z', 3),
   shape(box(102, 66, 84), PAPER, 3), line(box(107, 56, 74), 1.5), line('M96 192L86 222', 2),
   text('K.NICHE', 100, 126, 14, { w: 48, f: 'serif', b: 700 }), text(name, 100, 157, 8.5, { w, f: 'serif' }), text('PERFUME', 100, 166, 5, { w: 20, f: 'serif' })];
 
-const fan = (x, y, sx, sy) => `M${x} ${y}l${sx * 13} ${sy * 4}M${x} ${y}l${sx * 10} ${sy * 10}M${x} ${y}l${sx * 4} ${sy * 13}`;
-const scallop = (cx, cy, r, k, out) => { let d = ''; for (let i = 0; i <= k; i++) { const a = i / k * 2 * Math.PI, m = (i - .5) / k * 2 * Math.PI; d += i ? `Q${n(cx + out * Math.cos(m))} ${n(cy + out * Math.sin(m))} ${n(cx + r * Math.cos(a))} ${n(cy + r * Math.sin(a))}` : `M${n(cx + r)} ${cy}`; } return d + 'z'; };
+export const fan = (x, y, sx, sy) => `M${x} ${y}l${sx * 13} ${sy * 4}M${x} ${y}l${sx * 10} ${sy * 10}M${x} ${y}l${sx * 4} ${sy * 13}`;
+export const scallop = (cx, cy, r, k, out) => { let d = ''; for (let i = 0; i <= k; i++) { const a = i / k * 2 * Math.PI, m = (i - .5) / k * 2 * Math.PI; d += i ? `Q${n(cx + out * Math.cos(m))} ${n(cy + out * Math.sin(m))} ${n(cx + r * Math.cos(a))} ${n(cy + r * Math.sin(a))}` : `M${n(cx + r)} ${cy}`; } return d + 'z'; };
 
 export default {
   // 옆구리가 부른 네모 유리병, 갈색 금속 뚜껑, 옛날 위스키 라벨(모서리 부챗살, 반원, 가로 이름판, 아래 별 도장)

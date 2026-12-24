@@ -93,12 +93,16 @@ function sound() { // 숨 들이마시는 소리 두 번
     for (const d of [0, .32]) { const t = ac.currentTime + d, s = ac.createBufferSource(), f = ac.createBiquadFilter(), g = ac.createGain(); s.buffer = b; f.type = 'bandpass'; f.frequency.setValueAtTime(900, t); f.frequency.linearRampToValueAtTime(2400, t + .2); g.gain.value = .12; s.connect(f).connect(g).connect(ac.destination); s.start(t); }
   } catch { /* 소리가 안 나도 괜찮다 */ }
 }
-const find = $('#find'), rows = $$('#all li');
-find.oninput = () => {
+// 선반: 이름을 넣으면 전체에서 찾고, 비우면 고른 첫 글자(처음에는 자주 나온 향수)만 보인다
+const find = $('#find'), rows = $$('#all li'), abc = $$('#abc button'); let part = 'often';
+function shelf() {
   const q = find.value.replace(/\s/g, '').toLowerCase(); let n = 0;
-  for (const r of rows) { const ok = r.dataset.k.includes(q); r.hidden = !ok; n += ok; }
-  $('#cnt').textContent = !q ? `${rows.length}개` : n ? `${n}개 찾음` : `‘${find.value.trim()}’은 이번 주 AI 답에 나오지 않았어요. 브랜드 이름만 넣어 보세요.`;
-};
+  for (const r of rows) { const ok = q ? r.dataset.k.includes(q) : !part || (part === 'often' ? 'often' in r.dataset : r.dataset.l === part); r.hidden = !ok; n += ok; }
+  for (const b of abc) b.setAttribute('aria-pressed', !q && b.dataset.l === part);
+  $('#cnt').textContent = q ? (n ? `${n}개 찾음` : `‘${find.value.trim()}’은 지금까지 모은 AI 답에 나오지 않았어요. 브랜드 이름만 넣어 보세요.`) : n < rows.length ? `${rows.length}개 중 ${n}개` : `${n}개`;
+}
+find.oninput = shelf;
+$('#abc').onclick = e => { const b = e.target.closest('button'); if (b) { part = b.dataset.l; find.value = ''; shelf(); } };
 document.onkeydown = e => { if (e.target.matches('input,textarea,select') || e.metaKey || e.ctrlKey) return; if (e.key === 'ArrowRight') answer(1); if (e.key === 'ArrowLeft') answer(-1); };
 
 // 새 답을 받아 왔는지 알려 주는 파일. 느리거나 실패해도 위 기능은 그대로 쓸 수 있다.
@@ -108,10 +112,10 @@ async function status() {
   try {
     const once = async () => { const x = await fetch('status.json', { cache: 'no-cache', signal: end }); if (!x.ok) throw new Error(x.status); return x; };
     const r = await once().catch(async e => { if (end.aborted) throw e; await new Promise(ok => setTimeout(ok, 1200)); return once(); }); // 잠깐 끊긴 것일 수 있어 한 번 더
-    const s = await r.json(); el.textContent = s.ok ? el.dataset.ok : `${s.message} 지금은 ${day(D.week)} 주 답을 보여 드려요.`; el.classList.toggle('warn', !s.ok);
-  } catch { el.textContent = `새 답이 있는지 확인하지 못했어요. ${day(D.week)} 주 답을 보여 드려요.`; el.classList.add('warn'); } finally { clearTimeout(slow); }
+    const s = await r.json(); el.textContent = s.ok ? el.dataset.ok : `${s.message} 지금은 ${day(D.week)} 주까지의 답을 보여 드려요.`; el.classList.toggle('warn', !s.ok);
+  } catch { el.textContent = `새 답이 있는지 확인하지 못했어요. ${day(D.week)} 주까지의 답을 보여 드려요.`; el.classList.add('warn'); } finally { clearTimeout(slow); }
 }
-draw();
+draw(); shelf();
 const had = Object.values(picks).filter(Boolean).length, fresh = old.ids ? D.perfumes.filter(p => !old.ids.includes(p.id)).length : 0, first = next();
 if (isGuest) { say.textContent = '다른 사람이 맡아 본 결과예요.'; $('.reset').textContent = '나도 맡아 보기'; }
 else if (had) say.textContent = old.week !== D.week && fresh ? `지난번에 맡은 ${had}개를 기억해요. 그 뒤로 향수 ${fresh}개가 새로 들어왔어요.` : `지난번에 맡은 ${had}개를 기억하고 있어요. 이어서 맡아 보세요.`;

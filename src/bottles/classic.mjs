@@ -1,25 +1,25 @@
 // 오래 사랑받은 향수: 아쿠아 디 파르마, 입생로랑, 돌체앤가바나, 아르마니, 다비도프, 고티에, 랑방, 랑콤, 겔랑, 미우미우 …
 import { rect, box, trap, oval, shape, fill, line, text, GLASS, SILVER, GOLD, BLACK, PAPER } from './kit.mjs';
-const NAVY = '#1f2c6b', DIM = '#8d8798';
-const strap = (d, w = 6, c = GOLD) => [line(d, w + 6), line(d, w, c)];              // 먹선을 두른 띠(먼저 그린 선을 덮는다)
-const band = (y, h, a, b, s = 4, cx = 100) => `M${cx - a} ${y}Q${cx} ${y + s} ${cx + a} ${y}L${cx + b} ${y + h}Q${cx} ${y + h + s} ${cx - b} ${y + h}z`; // 몸통을 도는 줄
-const shield = (y, s, cx = 100) => `M${cx - s} ${y}h${2 * s}v${s}q0 ${s} ${-s} ${s * 1.5}q${-s} ${-s * .5} ${-s} ${-s * 1.5}z`;
-const times = (n, f) => Array.from({ length: n }, (_, i) => f(i)).join('');
+export const NAVY = '#1f2c6b', DIM = '#8d8798';
+export const strap = (d, w = 6, c = GOLD) => [line(d, w + 6), line(d, w, c)];              // 먹선을 두른 띠(먼저 그린 선을 덮는다)
+export const band = (y, h, a, b, s = 4, cx = 100) => `M${cx - a} ${y}Q${cx} ${y + s} ${cx + a} ${y}L${cx + b} ${y + h}Q${cx} ${y + h + s} ${cx - b} ${y + h}z`; // 몸통을 도는 줄
+export const shield = (y, s, cx = 100) => `M${cx - s} ${y}h${2 * s}v${s}q0 ${s} ${-s} ${s * 1.5}q${-s} ${-s * .5} ${-s} ${-s * 1.5}z`;
+export const times = (n, f) => Array.from({ length: n }, (_, i) => f(i)).join('');
 
 // 아쿠아 디 파르마: 아래로 살짝 좁아지는 원통, 위가 조금 넓은 큰 원통 뚜껑, 앞면의 흰 네모 라벨
-const parma = (cap, ring, body, base, label) => [
+export const parma = (cap, ring, body, base, label) => [
   shape('M64 17Q100 7 136 17L133 80H67z', cap), line('M65 21Q100 31 135 21', 3, cap === BLACK ? DIM : '#7f8fe0'),
   shape('M39 85Q100 77 161 85L157 236Q156 243 146 244Q100 252 54 244Q44 243 43 236z', body), fill('M39 85Q100 77 161 85V93Q100 107 39 93z', ring), fill('M43 226Q100 236 157 226V236Q156 243 146 244Q100 252 54 244Q44 243 43 236z', base),
   line('M42 93Q100 107 158 93', 3), shape(rect(57, 112, 86, 110), PAPER, 4), ...label];
-const parmaName = c => [text('ACQUA', 100, 131, 14, { w: 56, b: 700, c }), text('DI', 100, 142, 9, { b: 700, c }), text('PARMA', 100, 155, 14, { w: 56, b: 700, c })];
-const blu = (a, b, c) => parma('#2a3aa6', '#2f6fd0', '#2fa4de', '#1f6fc4', [parmaName(NAVY), text('Blu Mediterraneo', 100, 170, 9.5, { w: 70, f: 'serif', i: 1, c: NAVY }),
+export const parmaName = c => [text('ACQUA', 100, 131, 14, { w: 56, b: 700, c }), text('DI', 100, 142, 9, { b: 700, c }), text('PARMA', 100, 155, 14, { w: 56, b: 700, c })];
+export const blu = (a, b, c) => parma('#2a3aa6', '#2f6fd0', '#2fa4de', '#1f6fc4', [parmaName(NAVY), text('Blu Mediterraneo', 100, 170, 9.5, { w: 70, f: 'serif', i: 1, c: NAVY }),
   line(shield(177, 5), 3, NAVY), line('M100 178v9', 3, NAVY), text(a, 100, 205, 9, { w: a.length * 6, b: 700, c }), text(b, 100, 215, 8, { w: b.length * 5, b: 700, c })]);
 
 // 등나무 엮음: 가로 올이 세로 살을 하나 걸러 넘어간다
-const over = 'm8 0q10.5-7 21 0'; // 살 위로 볼록하게 넘어가는 올
-const strands = times(10, r => `M25 ${131 + r * 11.5}${r % 2 ? `q10-7 21 0${over.repeat(3)}m8 0q12-7 25 0` : `h7${over.repeat(4)}m8 0q6-5 15-1`}`);
-const ribs = times(10, r => `M${r % 2 ? 50 : 36} ${124 + r * 11.5}v9${'m29-9v9'.repeat(r % 2 ? 3 : 4)}`);
-const WICKER = 'M78 84Q76 100 54 107Q22 115 20 134' + 'q-6 5.5 0 11'.repeat(9) + 'Q20 248 36 248H164Q180 248 180 233' + 'q6-5.5 0-11'.repeat(9) + 'Q178 115 146 107Q124 100 122 84z';
+export const over = 'm8 0q10.5-7 21 0'; // 살 위로 볼록하게 넘어가는 올
+export const strands = times(10, r => `M25 ${131 + r * 11.5}${r % 2 ? `q10-7 21 0${over.repeat(3)}m8 0q12-7 25 0` : `h7${over.repeat(4)}m8 0q6-5 15-1`}`);
+export const ribs = times(10, r => `M${r % 2 ? 50 : 36} ${124 + r * 11.5}v9${'m29-9v9'.repeat(r % 2 ? 3 : 4)}`);
+export const WICKER = 'M78 84Q76 100 54 107Q22 115 20 134' + 'q-6 5.5 0 11'.repeat(9) + 'Q20 248 36 248H164Q180 248 180 233' + 'q6-5.5 0-11'.repeat(9) + 'Q178 115 146 107Q124 100 122 84z';
 
 export default {
   'mirto-di-panarea': blu('MIRTO', 'di PANAREA', '#9a4f86'),
